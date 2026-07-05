@@ -1,6 +1,9 @@
+from PySide6.QtGui import QAction
+
 from PySide6.QtWidgets import QHeaderView
 from PySide6.QtWidgets import (
-
+    QToolBar,
+    QSplitter,
     QMainWindow,
     QWidget,
     QLabel,
@@ -25,12 +28,49 @@ class MainWindow(QMainWindow):
         self.service = EtsyService()
 
         self.setWindowTitle("Etsy Research Studio")
+        # ===========================
+        # Menu Bar
+        # ===========================
+
+        menu = self.menuBar()
+
+        file_menu = menu.addMenu("File")
+        search_menu = menu.addMenu("Search")
+        database_menu = menu.addMenu("Database")
+        reports_menu = menu.addMenu("Reports")
+        tools_menu = menu.addMenu("Tools")
+        help_menu = menu.addMenu("Help")
+
         self.resize(1100, 700)
 
         central = QWidget()
         self.setCentralWidget(central)
 
         layout = QVBoxLayout()
+        central.setLayout(layout)
+        # ===========================
+        # Status Bar
+        # ===========================
+
+        self.statusBar().showMessage(
+            "Ready | Database: Unknown | Provider: Offline"
+        )
+
+        # ===========================
+        # Toolbar
+        # ===========================
+
+        toolbar = QToolBar("Main Toolbar")
+        self.addToolBar(toolbar)
+
+        search_action = QAction("Search", self)
+        toolbar.addAction(search_action)
+
+        export_action = QAction("Export", self)
+        toolbar.addAction(export_action)
+
+        reports_action = QAction("Reports", self)
+        toolbar.addAction(reports_action)
 
         # ----------------------------
         # Keyword
