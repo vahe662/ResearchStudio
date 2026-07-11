@@ -4,15 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="90381a49-fb45-48c8-8d85-92c131c3b3ec" name="Changes" comment="Version 1.0&#10;&#10;✓ GUI working&#10;✓ SQLite database&#10;✓ Scrape.do provider&#10;✓ Etsy parser&#10;✓ Search table working">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ROADMAP.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/controllers/search_controller.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/architecture.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ui/pages/dashboard_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ui/pages/search_page.py" afterDir="false" />
+    <list default="true" id="90381a49-fb45-48c8-8d85-92c131c3b3ec" name="Changes" comment="Version 1.1 - Project Architecture&#10;&#10;- Added controllers&#10;- Added pages structure&#10;- Added documentation&#10;- Added roadmap&#10;- Improved UI foundation">
+      <change afterPath="$PROJECT_DIR$/analysis/attribute_detector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analysis/filter_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/providers/mock_provider.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/config/table_columns.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/pages/research_page.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/widgets/research_panel.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/widgets/results_table.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/widgets/search_panel.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/etsy_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/services/etsy_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ui/main_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/main_window.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/pages/search_page.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,7 +45,9 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.etsy_service.executor&quot;: &quot;Run&quot;,
     &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main_window.executor&quot;: &quot;Run&quot;,
     &quot;Python.providers.executor&quot;: &quot;Run&quot;,
     &quot;Python.test_provider.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
@@ -65,10 +71,35 @@
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio" />
+      <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio\ui\pages" />
       <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio\ui" />
     </key>
   </component>
   <component name="RunManager" selected="Python.main">
+    <configuration name="etsy_service" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="EtsyResearchStudio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/services" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/services/etsy_service.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="EtsyResearchStudio" />
       <option name="ENV_FILES" value="" />
@@ -85,6 +116,30 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main_window" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="EtsyResearchStudio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ui" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio\ui\pages\main_window.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -120,6 +175,8 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.main" />
+        <item itemvalue="Python.main_window" />
+        <item itemvalue="Python.etsy_service" />
         <item itemvalue="Python.test_provider" />
       </list>
     </recent_temporary>
@@ -147,7 +204,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783221860972</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Version 1.1 - Project Architecture&#10;&#10;- Added controllers&#10;- Added pages structure&#10;- Added documentation&#10;- Added roadmap&#10;- Improved UI foundation">
+      <option name="closed" value="true" />
+      <created>1783235215415</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783235215415</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -155,6 +220,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Version 1.0&#10;&#10;✓ GUI working&#10;✓ SQLite database&#10;✓ Scrape.do provider&#10;✓ Etsy parser&#10;✓ Search table working" />
-    <option name="LAST_COMMIT_MESSAGE" value="Version 1.0&#10;&#10;✓ GUI working&#10;✓ SQLite database&#10;✓ Scrape.do provider&#10;✓ Etsy parser&#10;✓ Search table working" />
+    <MESSAGE value="Version 1.1 - Project Architecture&#10;&#10;- Added controllers&#10;- Added pages structure&#10;- Added documentation&#10;- Added roadmap&#10;- Improved UI foundation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Version 1.1 - Project Architecture&#10;&#10;- Added controllers&#10;- Added pages structure&#10;- Added documentation&#10;- Added roadmap&#10;- Improved UI foundation" />
   </component>
 </project>
