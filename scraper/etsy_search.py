@@ -1,62 +1,32 @@
-import json
-import urllib.parse
-
 import requests
 from bs4 import BeautifulSoup
 
-from config import SCRAPE_DO_TOKEN
 
+class EtsyListingScraper:
 
-def search(keyword, pages=1):
-    """
-    Search Etsy and return a list of products.
-    """
+    def __init__(self, provider):
+        self.provider = provider
 
-    target = f"https://www.etsy.com/search?q={keyword.replace(' ', '+')}"
+    def scrape(self, listing_url):
 
-    encoded = urllib.parse.quote(target, safe="")
+        print(f"Downloading: {listing_url}")
 
-    url = (
-        f"https://api.scrape.do/"
-        f"?token={SCRAPE_DO_TOKEN}"
-        f"&url={encoded}"
-        f"&super=true"
-    )
+        html = self.provider.get(listing_url)
 
-    response = requests.get(url, timeout=60)
+        soup = BeautifulSoup(html, "html.parser")
 
-    soup = BeautifulSoup(response.text, "html.parser")
+        result = {
+            "listing_url": listing_url,
+            "title": "",
+            "price": 0.0,
+            "rating": 0.0,
+            "review_count": 0,
+            "shop": "",
+            "bestseller": False,
+            "etsy_pick": False,
+            "description": "",
+            "ingredients": [],
+            "html": html,
+        }
 
-    products = []
-
-    for script in soup.find_all("script", type="application/ld+json"):
-
-        try:
-
-            data = json.loads(script.string)
-
-            if data.get("@type") != "ItemList":
-                continue
-
-            for item in data["itemListElement"]:
-
-                product = item["item"]
-
-                products.append({
-
-                    "title": product.get("name"),
-
-                    "price": product.get("offers", {}).get("price"),
-
-                    "shop": product.get("brand", {}).get("name"),
-
-                    "url": product.get("url"),
-
-                    "image": product.get("image")
-
-                })
-
-        except Exception:
-            pass
-
-    return products
+        return result

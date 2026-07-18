@@ -1,3 +1,4 @@
+from PySide6.QtCore import Signal, Qt
 from PySide6.QtWidgets import (
     QTableWidget,
     QTableWidgetItem,
@@ -7,10 +8,14 @@ from PySide6.QtWidgets import (
 
 class ResultsTable(QTableWidget):
 
+    productSelected = Signal(object)
+
     def __init__(self):
         super().__init__()
 
         self.setup_table()
+
+        self.itemSelectionChanged.connect(self.on_selection_changed)
 
     def setup_table(self):
 
@@ -46,11 +51,10 @@ class ResultsTable(QTableWidget):
 
         for row, product in enumerate(products):
 
-            self.setItem(
-                row,
-                0,
-                QTableWidgetItem(product.title)
-            )
+            item = QTableWidgetItem(product.title)
+            item.setData(Qt.UserRole, product)
+
+            self.setItem(row, 0, item)
 
             self.setItem(
                 row,
@@ -81,3 +85,15 @@ class ResultsTable(QTableWidget):
                 5,
                 QTableWidgetItem(product.listing_id)
             )
+
+    def on_selection_changed(self):
+
+        item = self.item(self.currentRow(), 0)
+
+        if item is None:
+            return
+
+        product = item.data(Qt.UserRole)
+
+        if product is not None:
+            self.productSelected.emit(product)

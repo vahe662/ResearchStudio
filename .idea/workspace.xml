@@ -4,10 +4,36 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="90381a49-fb45-48c8-8d85-92c131c3b3ec" name="Changes" comment="EtsyResearchStudio_v0.2.2&#10;✅ Enter-to-search&#10;✅ Progress bar&#10;✅ Green progress&#10;✅ Double-click opens Etsy&#10;✅ 6-column results table&#10;✅ Better search handling">
-      <change afterPath="$PROJECT_DIR$/ui/widgets/listing_details_panel.py" afterDir="false" />
+    <list default="true" id="90381a49-fb45-48c8-8d85-92c131c3b3ec" name="Changes" comment="v0.3.0-alpha&#10;✅ ResultsTable widget&#10;✅ Progress bar&#10;✅ Enter-to-search&#10;✅ Double-click Etsy&#10;✅ Cleaner architecture">
+      <change afterPath="$PROJECT_DIR$/analysis/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analysis/ingredient_database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analysis/ingredient_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/analysis/keyword_analyzer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/etsy_models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/parsers/ingredient_parser.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/ingredient_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/keyword_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/listing_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scraper/etsy_listing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/ingredient_learning_window.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workers/listing_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workers/listing_loader.py.pyi" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ui/main_window.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/listing_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/database/listing_repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/listing.py" beforeDir="false" afterPath="$PROJECT_DIR$/etsy_models/listing.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parsers/etsy_listing.py" beforeDir="false" afterPath="$PROJECT_DIR$/parsers/etsy_listing.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parsers/etsy_search.py" beforeDir="false" afterPath="$PROJECT_DIR$/parsers/etsy_search.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/providers/direct.py" beforeDir="false" afterPath="$PROJECT_DIR$/providers/direct.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/providers/mock_provider.py" beforeDir="false" afterPath="$PROJECT_DIR$/providers/mock_provider.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/providers/scrapedo.py" beforeDir="false" afterPath="$PROJECT_DIR$/providers/scrapedo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scraper/etsy_search.py" beforeDir="false" afterPath="$PROJECT_DIR$/scraper/etsy_search.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/etsy_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/services/etsy_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/widgets/listing_details_panel.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/widgets/listing_details_panel.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ui/widgets/results_table.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/widgets/results_table.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -18,12 +44,28 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Python Stub" />
         <option value="Python Script" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "vahe662"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/vahe662/EtsyResearchStudio.git",
+    "accountId": "a80eea02-89d0-4b42-9743-29564e50b2a7"
+  }
+}]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
@@ -56,7 +98,8 @@
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.intentionPowerPack&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -64,6 +107,7 @@
       <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio\ models" />
       <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio" />
       <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio\ui\pages" />
       <recent name="C:\dav\PythonProject3\PythonProject\EtsyResearchStudio\ui" />
@@ -239,7 +283,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783744890010</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="v0.3.0-alpha&#10;✅ ResultsTable widget&#10;✅ Progress bar&#10;✅ Enter-to-search&#10;✅ Double-click Etsy&#10;✅ Cleaner architecture">
+      <option name="closed" value="true" />
+      <created>1783835293667</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783835293667</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -249,6 +301,18 @@
     <MESSAGE value="Version 1.0&#10;&#10;✓ GUI working&#10;✓ SQLite database&#10;✓ Scrape.do provider&#10;✓ Etsy parser&#10;✓ Search table working" />
     <MESSAGE value="Version 1.1 - Project Architecture&#10;&#10;- Added controllers&#10;- Added pages structure&#10;- Added documentation&#10;- Added roadmap&#10;- Improved UI foundation" />
     <MESSAGE value="EtsyResearchStudio_v0.2.2&#10;✅ Enter-to-search&#10;✅ Progress bar&#10;✅ Green progress&#10;✅ Double-click opens Etsy&#10;✅ 6-column results table&#10;✅ Better search handling" />
-    <option name="LAST_COMMIT_MESSAGE" value="EtsyResearchStudio_v0.2.2&#10;✅ Enter-to-search&#10;✅ Progress bar&#10;✅ Green progress&#10;✅ Double-click opens Etsy&#10;✅ 6-column results table&#10;✅ Better search handling" />
+    <MESSAGE value="v0.3.0-alpha&#10;✅ ResultsTable widget&#10;✅ Progress bar&#10;✅ Enter-to-search&#10;✅ Double-click Etsy&#10;✅ Cleaner architecture" />
+    <option name="LAST_COMMIT_MESSAGE" value="v0.3.0-alpha&#10;✅ ResultsTable widget&#10;✅ Progress bar&#10;✅ Enter-to-search&#10;✅ Double-click Etsy&#10;✅ Cleaner architecture" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/ parsers/etsy_search.py</url>
+          <line>1</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

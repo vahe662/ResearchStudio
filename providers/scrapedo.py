@@ -18,9 +18,17 @@ class ScrapeDoProvider:
             f"&url={encoded}"
             f"&super=true"
         )
-
         response = requests.get(request_url, timeout=60)
 
         print("HTTP Status:", response.status_code)
 
+        with open("etsy_response.html", "w", encoding="utf-8") as f:
+            f.write(response.text)
+
         return response.text
+
+       # response = requests.get(request_url, timeout=60)
+
+        #print("HTTP Status:", response.status_code)
+
+        #return response.text

@@ -1,4 +1,4 @@
-from models.listing import Listing
+from etsy_models.listing import Listing
 
 
 class MockProvider:
