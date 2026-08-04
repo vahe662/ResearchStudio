@@ -1,9 +1,14 @@
 from parsers.ingredient_parser import IngredientParser
 import json
 import re
+import logging
+import traceback
+import time
+from ui.debug.debug_manager import DebugManager
 
 from bs4 import BeautifulSoup
 
+logger = logging.getLogger(__name__)
 
 class EtsyListingParser:
 
@@ -66,306 +71,271 @@ class EtsyListingParser:
 
     # ---------------------------------------------------------
 
-    def parse(self, html):
+    def parse(self, html, listing_id=None):
+        try:
+            soup = BeautifulSoup(html, "html.parser")
 
-        print("######## LISTING PARSER ########")
+            result = {
+                "title": "",
+                "price": 0.0,
+                "price_min": 0.0,
+                "price_max": 0.0,
+                "currency": "",
+                "rating": 0.0,
+                "review_count": 0,
+                "shop": "",
+                "bestseller": False,
+                "etsy_pick": False,
+                "description": "",
+                "image_url": "",
+                "ingredients": [],
+                "materials": []
+            }
 
-        soup = BeautifulSoup(html, "html.parser")
+            scripts = soup.select('script[type="application/ld+json"]')
 
-        result = {
-
-            "title": "",
-
-            "price": 0.0,
-            "price_min": 0.0,
-            "price_max": 0.0,
-            "currency": "",
-
-            "rating": 0.0,
-            "review_count": 0,
-
-            "shop": "",
-
-            "bestseller": False,
-            "etsy_pick": False,
-
-            "description": "",
-
-            "image_url": "",
-
-            "ingredients": [],
-            "materials": []
-
-        }
-
-        scripts = soup.select('script[type="application/ld+json"]')
-
-        for script in scripts:
-
-            try:
-
-                if not script.string:
-                    continue
-
-                data = json.loads(script.string)
-
-                types = data.get("@type")
-
-                if isinstance(types, list):
-
-                    if "Product" not in types:
+            for script in scripts:
+                try:
+                    if not script.string:
                         continue
 
-                else:
+                    raw_data = None
+                    start_json = time.perf_counter()
+                    if listing_id:
+                        DebugManager.instance().listings().parse_started(listing_id)
+                    try:
+                        raw_data = json.loads(script.string)
+                    finally:
+                        duration = time.perf_counter() - start_json
+                        DebugManager.instance().performance().record_duration("JSON Parse", duration)
+                        if listing_id:
+                            DebugManager.instance().listings().parse_finished(listing_id)
 
-                    if types != "Product":
+                    if not raw_data:
                         continue
 
-                offers = data.get("offers")
+                    # Handle list of objects or single object
+                    if isinstance(raw_data, list):
+                        items = raw_data
+                    elif isinstance(raw_data, dict) and "@graph" in raw_data:
+                        items = raw_data["@graph"]
+                    else:
+                        items = [raw_data]
 
-                if not offers:
-                    continue
+                    product_data = None
+                    for data in items:
+                        if not isinstance(data, dict):
+                            continue
+                            
+                        types = data.get("@type")
+                        
+                        # Handle multiple types or single type
+                        if isinstance(types, list):
+                            if "Product" not in types:
+                                continue
+                        else:
+                            if types != "Product":
+                                continue
 
-                # ---------------------------------
-                # TITLE
-                # ---------------------------------
+                        logger.debug("Found Product in LD+JSON")
+                        product_data = data
+                        break
+                    
+                    if not product_data:
+                        continue
+                        
+                    data = product_data
+                    offers = data.get("offers")
 
-                result["title"] = data.get("name", "")
+                    if not offers:
+                        logger.debug("No offers found in LD+JSON")
+                        continue
 
-                # ---------------------------------
-                # PRICE
-                # ---------------------------------
+                    # ---------------------------------
+                    # TITLE
+                    # ---------------------------------
+                    result["title"] = self.clean_text(data.get("name", ""))
 
-                prices = []
+                    # ---------------------------------
+                    # PRICE
+                    # ---------------------------------
+                    logger.debug("Extracting price")
+                    prices = []
 
-                if isinstance(offers, dict):
+                    if isinstance(offers, dict):
+                        result["currency"] = offers.get("priceCurrency", "")
+                        for key in ("price", "lowPrice", "highPrice"):
+                            value = offers.get(key)
+                            if value not in (None, ""):
+                                try:
+                                    prices.append(float(value))
+                                except Exception:
+                                    pass
 
-                    result["currency"] = offers.get(
-                        "priceCurrency",
-                        ""
-                    )
-
-                    for key in (
-                        "price",
-                        "lowPrice",
-                        "highPrice"
-                    ):
-
-                        value = offers.get(key)
-
-                        if value not in (None, ""):
-
+                    elif isinstance(offers, list):
+                        for offer in offers:
                             try:
-                                prices.append(float(value))
+                                currency = offer.get("priceCurrency")
+                                if currency and not result["currency"]:
+                                    result["currency"] = currency
+                                value = offer.get("price")
+                                if value is not None:
+                                    prices.append(float(value))
                             except Exception:
                                 pass
 
-                elif isinstance(offers, list):
+                    prices = sorted(set(prices))
+                    if prices:
+                        result["price_min"] = prices[0]
+                        result["price_max"] = prices[-1]
+                        result["price"] = prices[0]
 
-                    for offer in offers:
+                    # ---------------------------------
+                    # SHOP
+                    # ---------------------------------
+                    logger.debug("Extracting shop")
+                    brand = data.get("brand", {})
+                    if isinstance(brand, dict):
+                        result["shop"] = brand.get("name", "")
+                    if not result["shop"]:
+                        seller = data.get("seller", {})
+                        if isinstance(seller, dict):
+                            result["shop"] = seller.get("name", "")
 
+                    # ---------------------------------
+                    # RATING
+                    # ---------------------------------
+                    logger.debug("Extracting rating")
+                    aggregate = data.get("aggregateRating", {})
+                    if aggregate:
                         try:
-
-                            currency = offer.get(
-                                "priceCurrency"
-                            )
-
-                            if (
-                                currency
-                                and not result["currency"]
-                            ):
-                                result["currency"] = currency
-
-                            value = offer.get("price")
-
-                            if value is not None:
-                                prices.append(float(value))
-
+                            result["rating"] = float(aggregate.get("ratingValue", 0))
                         except Exception:
-                            pass
+                            result["rating"] = 0.0
+                        try:
+                            result["review_count"] = int(aggregate.get("reviewCount", 0))
+                        except Exception:
+                            result["review_count"] = 0
 
-                prices = sorted(set(prices))
+                    # ---------------------------------
+                    # DESCRIPTION
+                    # ---------------------------------
+                    result["description"] = data.get("description", "")
+                    
+                    # ---------------------------------
+                    # IMAGE
+                    # ---------------------------------
+                    logger.debug("Extracting image")
+                    images = data.get("image", [])
+                    image_urls = []
+                    if isinstance(images, list):
+                        for img in images:
+                            if isinstance(img, dict):
+                                u = img.get("contentUrl") or img.get("contentURL") or ""
+                                if u: image_urls.append(u)
+                            elif isinstance(img, str):
+                                image_urls.append(img)
+                    elif isinstance(images, str):
+                        image_urls.append(images)
+                    if image_urls:
+                        result["image_url"] = image_urls[0]
+                        result["image_urls"] = image_urls
 
-                if prices:
+                    # ---------------------------------
+                    # MATERIALS
+                    # ---------------------------------
+                    logger.debug("Extracting materials")
+                    result["materials"] = self.extract_materials(data)
 
-                    result["price_min"] = prices[0]
-                    result["price_max"] = prices[-1]
-                    result["price"] = prices[0]
-
-                # ---------------------------------
-                # SHOP
-                # ---------------------------------
-
-                brand = data.get("brand", {})
-
-                if isinstance(brand, dict):
-                    result["shop"] = brand.get("name", "")
-
-                if not result["shop"]:
-
-                    seller = data.get("seller", {})
-
-                    if isinstance(seller, dict):
-                        result["shop"] = seller.get("name", "")
-
-                # ---------------------------------
-                # RATING
-                # ---------------------------------
-
-                aggregate = data.get(
-                    "aggregateRating",
-                    {}
-                )
-
-                if aggregate:
-
+                    # ---------------------------------
+                    # INGREDIENTS
+                    # ---------------------------------
+                    logger.debug("Extracting ingredients")
+                    material = data.get("material", "")
+                    start_ingr = time.perf_counter()
+                    if listing_id:
+                        DebugManager.instance().listings().ingredient_parse_started(listing_id)
                     try:
-                        result["rating"] = float(
-                            aggregate.get(
-                                "ratingValue",
-                                0
+                        result["ingredients"] = (
+                            IngredientParser().extract(
+                                result["description"],
+                                material
                             )
                         )
-                    except Exception:
-                        result["rating"] = 0.0
+                    except Exception as e:
+                        logger.error(f"Error in IngredientParser().extract: {e}")
+                        # Don't raise, just continue with empty ingredients
+                    finally:
+                        duration = time.perf_counter() - start_ingr
+                        DebugManager.instance().performance().record_duration("Ingredient Parse", duration)
+                        if listing_id:
+                            DebugManager.instance().listings().ingredient_parse_finished(listing_id)
+                    
+                    # ---------------------------------
+                    # BADGES
+                    # ---------------------------------
+                    logger.debug("Extracting badges")
+                    badge_text = soup.get_text(" ", strip=True).lower()
+                    if "bestseller" in badge_text:
+                        result["bestseller"] = True
 
-                    try:
-                        result["review_count"] = int(
-                            aggregate.get(
-                                "reviewCount",
-                                0
-                            )
-                        )
-                    except Exception:
-                        result["review_count"] = 0
+                    etsy_pick_selectors = [
+                        '[data-testid*="etsy"]',
+                        '[data-testid*="pick"]',
+                        '[aria-label*="Etsy"]',
+                        '[aria-label*="Pick"]',
+                    ]
 
-                # ---------------------------------
-                # DESCRIPTION
-                # ---------------------------------
+                    for selector in etsy_pick_selectors:
+                        element = soup.select_one(selector)
+                        if element:
+                            text = element.get_text(" ", strip=True).lower()
+                            if "etsy" in text and "pick" in text:
+                                result["etsy_pick"] = True
+                                break
 
-                result["description"] = data.get(
-                    "description",
-                    ""
-                )
-                # ---------------------------------
-                # IMAGE
-                # ---------------------------------
-
-                images = data.get("image", [])
-
-                if isinstance(images, list) and images:
-
-                    first = images[0]
-
-                    if isinstance(first, dict):
-                        result["image_url"] = first.get(
-                            "contentUrl",
-                            first.get("contentURL", "")
-                        )
-
-                    elif isinstance(first, str):
-                        result["image_url"] = first
-
-                # ---------------------------------
-                # MATERIALS
-                # ---------------------------------
-
-                result["materials"] = self.extract_materials(
-                    data
-                )
-
-                # ---------------------------------
-                # INGREDIENTS
-                # ---------------------------------
-
-                material = data.get(
-                    "material",
-                    ""
-                )
-
-                result["ingredients"] = (
-                    IngredientParser().extract(
-                        result["description"],
-                        material
-                    )
-                )
-
-                # ---------------------------------
-                # BADGES
-                # ---------------------------------
-
-                badge_text = soup.get_text(
-                    " ",
-                    strip=True
-                ).lower()
-
-                if "bestseller" in badge_text:
-                    result["bestseller"] = True
-
-                etsy_pick_selectors = [
-
-                    '[data-testid*="etsy"]',
-                    '[data-testid*="pick"]',
-
-                    '[aria-label*="Etsy"]',
-                    '[aria-label*="Pick"]',
-
-                ]
-
-                for selector in etsy_pick_selectors:
-
-                    element = soup.select_one(
-                        selector
-                    )
-
-                    if element:
-
-                        text = element.get_text(
-                            " ",
-                            strip=True
-                        ).lower()
-
-                        if (
-                            "etsy" in text
-                            and "pick" in text
-                        ):
+                    if not result["etsy_pick"]:
+                        page_text = soup.get_text(" ", strip=True).lower()
+                        if "etsy’s pick" in page_text or "etsy's pick" in page_text:
                             result["etsy_pick"] = True
-                            break
 
-                if not result["etsy_pick"]:
+                    logger.debug("Finished parsing LD+JSON Product")
+                    break
 
-                    page_text = soup.get_text(
-                        " ",
-                        strip=True
-                    ).lower()
+                except Exception as e:
+                    logger.error(f"JSON ERROR in LD+JSON script: {e}")
 
-                    if (
-                        "etsy’s pick" in page_text
-                        or "etsy's pick" in page_text
-                    ):
-                        result["etsy_pick"] = True
+            # FALLBACK PARSING if LD+JSON failed
+            if not result.get("title"):
+                logger.info("LD+JSON parsing failed or incomplete, attempting DOM fallback")
+                
+                # Title Fallback
+                title_tag = soup.select_one("h1[data-buy-box-listing-title='true'], h1.wt-text-body-01, h1")
+                if title_tag:
+                    result["title"] = self.clean_text(title_tag.text)
+                
+                # Shop Fallback
+                shop_tag = soup.select_one("a[href*='/shop/'] .wt-text-body-01, a[href*='/shop/']")
+                if shop_tag:
+                    result["shop"] = self.clean_text(shop_tag.text)
+                
+                # Price Fallback
+                price_tag = soup.select_one(".wt-text-title-03, .wt-text-title-01, span.currency-value")
+                if price_tag:
+                    try:
+                        p_str = price_tag.text.replace(",", "").strip()
+                        p_val = float(re.search(r"(\d+\.?\d*)", p_str).group(1))
+                        result["price"] = p_val
+                        result["price_min"] = p_val
+                        result["price_max"] = p_val
+                    except:
+                        pass
 
-                break
+            if not result.get("title"):
+                logger.warning("EtsyListingParser.parse: No title found, returning None")
+                return None
 
-            except Exception as e:
-
-                print("JSON ERROR:", e)
-
-        # ---------------------------------------------------------
-        # DEBUG OUTPUT
-        # ---------------------------------------------------------
-
-        print("=" * 60)
-        print("TITLE       :", result["title"])
-        print("SHOP        :", result["shop"])
-        print("PRICE       :", result["price"])
-        print("CURRENCY    :", result["currency"])
-        print("RATING      :", result["rating"])
-        print("REVIEWS     :", result["review_count"])
-        print("BESTSELLER  :", result["bestseller"])
-        print("ETSY PICK   :", result["etsy_pick"])
-        print("INGREDIENTS :", len(result["ingredients"]))
-        print("MATERIALS   :", len(result["materials"]))
-        print("=" * 60)
-
-        return result
+            return result
+        except Exception as e:
+            logger.error(f"Error in EtsyListingParser.parse: {e}")
+            raise

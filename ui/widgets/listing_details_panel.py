@@ -7,12 +7,18 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 
 )
-
+from ui.workers.worker_manager import WorkerManager
+from ui.instrumentation import Instrumentation
 
 class ListingDetailsPanel(QWidget):
+    _image_cache = {}
 
     def __init__(self):
         super().__init__()
+        self.worker_manager = WorkerManager.instance()
+        self.current_image_url = None
+        self.generation = 0
+        self._active = True # Default to true as it's part of a page
 
         layout = QVBoxLayout()
 
@@ -45,25 +51,66 @@ class ListingDetailsPanel(QWidget):
 
         self.setLayout(layout)
 
+    @Instrumentation.trace
     def display_product(self, product):
-
+        self.generation += 1
         self.title.setText(f"Title: {product.title}")
         self.price.setText(f"Price: ${product.price:.2f}")
         self.shop.setText(f"Shop: {product.shop}")
         self.rating.setText(f"Rating: {product.rating}")
         self.reviews.setText(f"Reviews: {product.review_count}")
         self.listing_id.setText(f"Listing ID: {product.listing_id}")
-        if getattr(product, "image_url", ""):
+        
+        url = getattr(product, "image_url", "")
+        if url:
+            self.image.setText("Loading image...")
+            self.worker_manager.submit(
+                self._load_image, url,
+                name=f"img_{product.listing_id}",
+                owner=self,
+                generation=self.generation,
+                callback=self._on_image_loaded
+            )
+        else:
+            self.image.clear()
+            self.image.setText("No image")
 
+    def _load_image(self, url):
+        if url in self._image_cache:
+            Instrumentation.record_cache_hit("image")
+            return self._image_cache[url]
+            
+        Instrumentation.record_cache_miss("image")
+        try:
+            response = requests.get(url, timeout=10)
+            if response.status_code == 200:
+                self._image_cache[url] = response.content
+                # Update memory usage (approximate)
+                Instrumentation.cache_stats["image"]["memory"] += len(response.content)
+                return response.content
+            return None
+        except Exception as e:
+            return None
+
+    @Instrumentation.trace
+    def _on_image_loaded(self, data):
+        if not self.image: return
+        if data:
             try:
-
-                response = requests.get(product.image_url, timeout=10)
-
                 pixmap = QPixmap()
-                pixmap.loadFromData(response.content)
-
+                pixmap.loadFromData(data)
                 self.image.setPixmap(pixmap)
-
             except Exception as e:
+                self.image.setText("Image Error")
+        else:
+            self.image.setText("No Image Data")
 
-                print("Image Error:", e)
+    def clear(self):
+        self.title.setText("Title:")
+        self.price.setText("Price:")
+        self.shop.setText("Shop:")
+        self.rating.setText("Rating:")
+        self.reviews.setText("Reviews:")
+        self.listing_id.setText("Listing ID:")
+        self.image.clear()
+        self.image.setText("No selection")

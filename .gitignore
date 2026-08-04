@@ -1,19 +1,84 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
 
 # Virtual environments
 .venv/
 venv/
+env/
 
 # PyCharm
 .idea/
 
-# SQLite databases
+# SQLite
 *.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Debug output
+debug/
+ui/debug/
+legacy_scripts/debug/
+
+# Temporary scripts
+verify_*.py
+prove_*.py
+repro_*.py
+trace_*.py
+benchmark.py
+performance_tracker.py
+
+# Backup folders
+BACKUP/
+charts/
+legacy_scripts/
 
 # Windows
 Thumbs.db
+Desktop.ini
 
 # macOS
 .DS_Store
+# Runtime logs
+research_studio.log*
+*.log.*
+
+# Test output
+tests/results.txt
+tests/*.txt
+
+# Reports
+final_report.md
+
+# Sprint notes
+SPRINT_*.txt
+LEVEL*.md
+
+# Temporary files
+*.bak
+*.tmp
+# Junie
+.junie/
+
+# Scratch notes
+SPRINT*.txt
+LEVEL*.md
+tracked_files.txt
+check_regex.py
+
+# Runtime logs
+research_studio.log*
+*.log.*
+
+# Crash dumps
+crash_traceback.txt

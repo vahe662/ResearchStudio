@@ -1,14 +1,16 @@
 INGREDIENTS = {
 
-    "SCI": {
+    "Sodium Cocoyl Isethionate": {
         "aliases": [
             "sci",
-            "sodium cocoyl isethionate"
+            "sodium cocoyl isethionate",
+            "sodium cocoyl isethionate needles",
+            "sodium cocoyl isethionate powder"
         ],
         "category": "Surfactant"
     },
 
-    "SCS": {
+    "Sodium Coco Sulfate": {
         "aliases": [
             "scs",
             "sodium coco sulfate",
@@ -17,8 +19,9 @@ INGREDIENTS = {
         "category": "Surfactant"
     },
 
-    "AOS": {
+    "Sodium C14-16 Olefin Sulfonate": {
         "aliases": [
+            "aos",
             "alpha olefin sulfonate",
             "alpha-olefin sulfonate",
             "sodium c14-16 olefin sulfonate",
@@ -27,8 +30,9 @@ INGREDIENTS = {
         "category": "Surfactant"
     },
 
-    "CAPB": {
+    "Cocamidopropyl Betaine": {
         "aliases": [
+            "capb",
             "cocamidopropyl betaine"
         ],
         "category": "Surfactant"
@@ -41,21 +45,25 @@ INGREDIENTS = {
         "category": "Surfactant"
     },
 
-    "BTMS": {
+    "Behentrimonium Methosulfate": {
         "aliases": [
             "btms",
             "btms-25",
             "btms-50",
-            "behentrimonium methosulfate"
+            "behentrimonium methosulfate",
+            "behentrimonium methosulfate 25",
+            "behentrimonium methosulfate 50"
         ],
         "category": "Conditioner"
     },
 
     "Cetyl Alcohol": {
-        "aliases":[
-            "cetyl alcohol"
+        "aliases": [
+            "cetyl alcohol",
+            "1-hexadecanol",
+            "palmityl alcohol"
         ],
-        "category":"Fatty Alcohol"
+        "category": "Fatty Alcohol"
     },
 
     "Stearic Acid":{
@@ -83,13 +91,84 @@ INGREDIENTS = {
         "category":"Humectant"
     },
 
-    "Panthenol":{
-        "aliases":[
+    "Panthenol": {
+        "aliases": [
             "panthenol",
             "pro vitamin b5",
-            "pro-vitamin b5"
+            "pro-vitamin b5",
+            "dl-panthenol",
+            "vitamin b5",
+            "pantothenic acid"
         ],
-        "category":"Vitamin"
+        "category": "Vitamin"
+    },
+
+    "Shea Butter": {
+        "aliases": [
+            "shea butter",
+            "butyrospermum parkii",
+            "vitellaria paradoxa"
+        ],
+        "category": "Butter"
+    },
+
+    "Cocoa Butter": {
+        "aliases": [
+            "cocoa butter",
+            "theobroma cacao",
+            "cacao butter"
+        ],
+        "category": "Butter"
+    },
+
+    "Coconut Oil": {
+        "aliases": [
+            "coconut oil",
+            "cocos nucifera",
+            "fractionated coconut oil"
+        ],
+        "category": "Oil"
+    },
+
+    "Argan Oil": {
+        "aliases": [
+            "argan oil",
+            "argania spinosa"
+        ],
+        "category": "Oil"
+    },
+
+    "Jojoba Oil": {
+        "aliases": [
+            "jojoba oil",
+            "simmondsia chinensis"
+        ],
+        "category": "Oil"
+    },
+
+    "Citric Acid": {
+        "aliases": [
+            "citric acid"
+        ],
+        "category": "pH Adjuster"
+    },
+
+    "Sodium Hydroxide": {
+        "aliases": [
+            "sodium hydroxide",
+            "lye",
+            "caustic soda"
+        ],
+        "category": "pH Adjuster"
+    },
+
+    "Tocopherol": {
+        "aliases": [
+            "tocopherol",
+            "vitamin e",
+            "vitamin e oil"
+        ],
+        "category": "Antioxidant"
     }
 
 }

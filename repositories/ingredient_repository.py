@@ -90,7 +90,7 @@ class IngredientRepository:
 
             )
 
-            VALUES(?,?)
+            VALUES (?, ?)
 
         """, (
 

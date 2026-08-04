@@ -9,6 +9,7 @@ class Listing:
     description: str = ""
 
     shop: str = ""
+    normalized_shop: str = ""
 
     price: float = 0.0
     price_min: float = 0.0
@@ -28,6 +29,7 @@ class Listing:
 
     image_url: str = ""                  # Primary image
     image_urls: list[str] = field(default_factory=list)
+    is_shadow: bool = False
 
     listing_url: str = ""
 

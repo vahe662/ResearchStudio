@@ -41,9 +41,11 @@ class SearchPanel(QWidget):
         layout.addWidget(self.search_button)
 
     def on_search(self):
-
         keyword = self.keyword.text().strip()
-
         pages = self.pages.value()
-
+        
+        from ui.debug.debug_manager import DebugManager
+        DebugManager.instance().signals().register_signal("SearchPanel.search_requested")
+        DebugManager.instance().signals().signal_emitted("SearchPanel.search_requested", {"keyword": keyword, "pages": pages})
+        
         self.search_requested.emit(keyword, pages)

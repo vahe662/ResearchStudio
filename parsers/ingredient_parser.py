@@ -5,10 +5,24 @@ from analysis.ingredient_learning import IngredientLearning
 
 
 class IngredientParser:
+    _compiled_patterns = None
 
     def __init__(self):
-
         self.learning = IngredientLearning()
+        if IngredientParser._compiled_patterns is None:
+            self._precompile_patterns()
+
+    def _precompile_patterns(self):
+        patterns = []
+        for display_name, info in INGREDIENTS.items():
+            aliases = info.get("aliases", [])
+            for alias in aliases:
+                alias = alias.lower().strip()
+                if not alias:
+                    continue
+                pattern = re.compile(r"\b" + re.escape(alias) + r"\b")
+                patterns.append((display_name, pattern))
+        IngredientParser._compiled_patterns = patterns
 
     # =====================================================
 
@@ -39,13 +53,21 @@ class IngredientParser:
 
         if description:
 
-            found.extend(
-                self._find_known_ingredients(
-                    description
-                )
-            )
+            sections = self._extract_sections(description)
+            # If no ingredient section was found,
+            # fall back to the entire description.
+            if not sections:
+                sections = [description]
 
-            self.learn_unknowns(description)
+            for section in sections:
+
+                found.extend(
+                    self._find_known_ingredients(section)
+                )
+
+                self.learn_unknowns(section)
+
+
 
         # ---------------------------------------------
         # Remove duplicates
@@ -67,16 +89,40 @@ class IngredientParser:
         return sorted(unique)
 
     # =====================================================
+    # =====================================================
+    
+
+    def _extract_sections(self, text):
+
+        """
+        Extract all ingredient sections from a product description.
+        """
+
+        if not text:
+            return []
+
+        pattern = re.compile(
+            r"(?:ingredients?|contains|made with|key ingredients?)\s*:?\s*(.*?)(?=\n\s*\n|\n[A-Z][^\n]{0,80}\n|$)",
+            re.IGNORECASE | re.DOTALL,
+        )
+
+        sections = []
+
+        for match in pattern.finditer(text):
+            section = match.group(1).strip()
+
+            if len(section) > 5:
+                sections.append(section)
+
+        return sections
 
     def _find_known_ingredients(self, text):
-
         results = []
 
         if not text:
             return results
 
         text = text.lower()
-
         text = text.replace("\n", ",")
         text = text.replace(";", ",")
         text = text.replace("|", ",")
@@ -90,25 +136,11 @@ class IngredientParser:
         if match:
             text = match.group(2)
 
-        for display_name, info in INGREDIENTS.items():
-
-            aliases = info.get("aliases", [])
-
-            for alias in aliases:
-
-                alias = alias.lower().strip()
-
-                if not alias:
-                    continue
-
-                pattern = r"\b" + re.escape(alias) + r"\b"
-
-                if re.search(pattern, text):
-
-                    if display_name not in results:
-                        results.append(display_name)
-                    break
-
+        for display_name, pattern in IngredientParser._compiled_patterns:
+            if pattern.search(text):
+                if display_name not in results:
+                    results.append(display_name)
+        
         return sorted(results)
 
     # =====================================================
