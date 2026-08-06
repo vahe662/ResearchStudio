@@ -1,14 +1,20 @@
-from parsers.ingredient_parser import IngredientParser
+Library
+/
+etsy_listing(20260806 - 032
+959).py
+
 import json
-import re
 import logging
-import traceback
+import re
 import time
-from ui.debug.debug_manager import DebugManager
 
 from bs4 import BeautifulSoup
 
+from parsers.ingredient_parser import IngredientParser
+from ui.debug.debug_manager import DebugManager
+
 logger = logging.getLogger(__name__)
+
 
 class EtsyListingParser:
 
@@ -29,7 +35,7 @@ class EtsyListingParser:
     def unique(self, items):
 
         result = []
-        
+
         seen = set()
 
         for item in items:
@@ -126,9 +132,9 @@ class EtsyListingParser:
                     for data in items:
                         if not isinstance(data, dict):
                             continue
-                            
+
                         types = data.get("@type")
-                        
+
                         # Handle multiple types or single type
                         if isinstance(types, list):
                             if "Product" not in types:
@@ -140,10 +146,10 @@ class EtsyListingParser:
                         logger.debug("Found Product in LD+JSON")
                         product_data = data
                         break
-                    
+
                     if not product_data:
                         continue
-                        
+
                     data = product_data
                     offers = data.get("offers")
 
@@ -221,7 +227,7 @@ class EtsyListingParser:
                     # DESCRIPTION
                     # ---------------------------------
                     result["description"] = data.get("description", "")
-                    
+
                     # ---------------------------------
                     # IMAGE
                     # ---------------------------------
@@ -270,7 +276,7 @@ class EtsyListingParser:
                         DebugManager.instance().performance().record_duration("Ingredient Parse", duration)
                         if listing_id:
                             DebugManager.instance().listings().ingredient_parse_finished(listing_id)
-                    
+
                     # ---------------------------------
                     # BADGES
                     # ---------------------------------
@@ -308,17 +314,17 @@ class EtsyListingParser:
             # FALLBACK PARSING if LD+JSON failed
             if not result.get("title"):
                 logger.info("LD+JSON parsing failed or incomplete, attempting DOM fallback")
-                
+
                 # Title Fallback
                 title_tag = soup.select_one("h1[data-buy-box-listing-title='true'], h1.wt-text-body-01, h1")
                 if title_tag:
                     result["title"] = self.clean_text(title_tag.text)
-                
+
                 # Shop Fallback
                 shop_tag = soup.select_one("a[href*='/shop/'] .wt-text-body-01, a[href*='/shop/']")
                 if shop_tag:
                     result["shop"] = self.clean_text(shop_tag.text)
-                
+
                 # Price Fallback
                 price_tag = soup.select_one(".wt-text-title-03, .wt-text-title-01, span.currency-value")
                 if price_tag:

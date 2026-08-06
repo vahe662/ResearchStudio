@@ -1,9 +1,11 @@
-import time
 import logging
-import traceback
 import threading
+import time
+import traceback
 from functools import wraps
-from PySide6.QtCore import QTimer, QObject, Signal
+
+from PySide6.QtCore import QObject, QTimer, Signal
+
 
 class InstrumentationSignals(QObject):
     error_occurred = Signal(dict)
@@ -79,7 +81,7 @@ class Instrumentation:
         t = time.perf_counter()
         if tag == "T0":
             Instrumentation.search_timings = {"T0": t}
-            print(f"\n[TIMING] T0: Search Started")
+            print("\n[TIMING] T0: Search Started")
         else:
             if "T0" in Instrumentation.search_timings:
                 if tag in Instrumentation.search_timings: return # Only record first occurrence
@@ -193,8 +195,8 @@ class Instrumentation:
     @staticmethod
     def mark_ui_update_start(owner, table):
         if Instrumentation.ui_updating:
-            print(f"\nWARNING")
-            print(f"Concurrent table update detected")
+            print("\nWARNING")
+            print("Concurrent table update detected")
             print(f"Worker: {threading.current_thread().name}")
             print(f"Owner: {owner}")
             print(f"Table: {table}")
@@ -249,7 +251,7 @@ class Instrumentation:
         now = time.time()
         diff = (now - Instrumentation.last_heartbeat) * 1000
         if diff > 500:
-            print(f"\nGUI BLOCKED")
+            print("\nGUI BLOCKED")
             print(f"Blocked for: {diff:.2f} ms")
             print(f"Last callback: {Instrumentation.last_callback}")
             print(f"Active calls: {Instrumentation.active_calls}")

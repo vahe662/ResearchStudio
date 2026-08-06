@@ -1,9 +1,9 @@
 from PySide6.QtWidgets import (
-    QWidget,
-    QVBoxLayout,
     QPushButton,
     QTableWidget,
     QTableWidgetItem,
+    QVBoxLayout,
+    QWidget,
 )
 
 from analysis.ingredient_learning import IngredientLearning

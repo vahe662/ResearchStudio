@@ -1,7 +1,7 @@
 import logging
 import statistics
 import time
-from typing import Dict, Any
+
 from analysis.analysis_result import AnalysisResult
 
 LOGGER = logging.getLogger(__name__)

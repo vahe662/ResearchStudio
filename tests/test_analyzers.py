@@ -1,14 +1,15 @@
 import unittest
-import time
 from unittest.mock import MagicMock
-from analysis.market_analyzer import MarketAnalyzer
-from analysis.pricing_analyzer import PricingAnalyzer
-from analysis.ingredient_analyzer import IngredientAnalyzer
-from analysis.supplier_analyzer import SupplierAnalyzer
-from analysis.trend_analyzer import TrendAnalyzer
-from analysis.opportunity_engine import OpportunityEngine
-from analysis.system_analyzer import SystemAnalyzer
+
 from analysis.analysis_result import AnalysisResult
+from analysis.ingredient_analyzer import IngredientAnalyzer
+from analysis.market_analyzer import MarketAnalyzer
+from analysis.opportunity_engine import OpportunityEngine
+from analysis.pricing_analyzer import PricingAnalyzer
+from analysis.supplier_analyzer import SupplierAnalyzer
+from analysis.system_analyzer import SystemAnalyzer
+from analysis.trend_analyzer import TrendAnalyzer
+
 
 class TestAnalyzers(unittest.TestCase):
     def setUp(self):

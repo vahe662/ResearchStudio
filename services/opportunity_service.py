@@ -1,5 +1,5 @@
-import math
 import logging
+import math
 
 logger = logging.getLogger(__name__)
 
@@ -22,7 +22,7 @@ class OpportunityService:
             
             # Score formula: prefers high price, high rating, but penalizes high competition
             raw_score = (avg_price * avg_rating * math.log10(avg_reviews * competition + 10)) / (math.sqrt(competition) + 1)
-            if raw_score > max_raw_score: max_raw_score = raw_score
+            max_raw_score = max(max_raw_score, raw_score)
             raw_results.append((row, raw_score))
             
         for row, raw_score in raw_results:

@@ -1,4 +1,3 @@
-import sqlite3
 
 class IngredientMixin:
     def get_ingredient_explorer_list(self) -> list:

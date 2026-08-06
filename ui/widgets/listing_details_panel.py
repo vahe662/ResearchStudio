@@ -1,14 +1,15 @@
-from PySide6.QtGui import QPixmap
 import requests
+from PySide6.QtGui import QPixmap
 from PySide6.QtWidgets import (
-    QWidget,
     QLabel,
     QPushButton,
     QVBoxLayout,
-
+    QWidget,
 )
-from ui.workers.worker_manager import WorkerManager
+
 from ui.instrumentation import Instrumentation
+from ui.workers.worker_manager import WorkerManager
+
 
 class ListingDetailsPanel(QWidget):
     _image_cache = {}
@@ -89,7 +90,7 @@ class ListingDetailsPanel(QWidget):
                 Instrumentation.cache_stats["image"]["memory"] += len(response.content)
                 return response.content
             return None
-        except Exception as e:
+        except Exception:
             return None
 
     @Instrumentation.trace
@@ -100,7 +101,7 @@ class ListingDetailsPanel(QWidget):
                 pixmap = QPixmap()
                 pixmap.loadFromData(data)
                 self.image.setPixmap(pixmap)
-            except Exception as e:
+            except Exception:
                 self.image.setText("Image Error")
         else:
             self.image.setText("No Image Data")

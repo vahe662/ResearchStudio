@@ -1,6 +1,6 @@
-import sqlite3
 import json
 from datetime import datetime
+
 
 class FormulaMixin:
     def find_similar_products(self, ingredients: list) -> list:

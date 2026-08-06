@@ -1,6 +1,6 @@
-import re
 import logging
-from typing import List, Set
+import re
+
 from analysis.ingredient_database import INGREDIENTS
 
 LOGGER = logging.getLogger(__name__)
@@ -42,7 +42,7 @@ class IngredientExtractor:
             })
         IngredientExtractor._compiled_patterns = patterns
 
-    def extract(self, text: str) -> List[str]:
+    def extract(self, text: str) -> list[str]:
         """Parse text to find and normalize known ingredients."""
         if not text:
             return []
@@ -85,7 +85,7 @@ class IngredientExtractor:
         text = re.sub(r'http\S+', ' ', text)
         return text
 
-    def _find_sections(self, text: str) -> List[str]:
+    def _find_sections(self, text: str) -> list[str]:
         """Look for keywords indicating an ingredient list."""
         patterns = [
             r"(?i)ingredients?[:\s]+(.*?)(?:\n\n|\r\n\r\n|\.\s|[A-Z]{2,}|Shop|Follow|Ships)",
@@ -102,7 +102,7 @@ class IngredientExtractor:
                     sections.append(m)
         return sections
 
-    def _scan_text(self, text: str) -> List[str]:
+    def _scan_text(self, text: str) -> list[str]:
         """Scan text for any known ingredient or alias."""
         found = []
         text_lower = text.lower()

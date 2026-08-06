@@ -1,13 +1,21 @@
 from PySide6.QtCore import Qt, QTimer
 from PySide6.QtWidgets import (
-    QAbstractItemView, QComboBox, QHBoxLayout, QHeaderView, QLabel,
-    QLineEdit, QPushButton, QSplitter, QTableWidgetItem,
-    QVBoxLayout, QWidget,
+    QAbstractItemView,
+    QComboBox,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QPushButton,
+    QSplitter,
+    QTableWidgetItem,
+    QVBoxLayout,
+    QWidget,
 )
+
+from ui.instrumentation import Instrumentation
 from ui.pages.base_page import BasePage
 from ui.widgets.base_widgets import EnhancedTable, TableFilterWidget, add_help_to_layout
-from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
+
 
 class IngredientsPage(BasePage):
     def __init__(self, repository):
@@ -95,7 +103,7 @@ class IngredientsPage(BasePage):
         for category_id, name in cats:
             self.category_box.addItem(name, category_id)
         index = self.category_box.findData(current_id)
-        self.category_box.setCurrentIndex(index if index >= 0 else 0)
+        self.category_box.setCurrentIndex(max(index, 0))
         self.category_box.blockSignals(False)
         
         # Sequentially refresh ingredients after categories are ready

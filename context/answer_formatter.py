@@ -1,12 +1,13 @@
 import json
-from typing import Dict, Any, List
+
 from analysis.analysis_result import AnalysisResult
+
 
 class AnswerFormatter:
     """Standardizes AI answers based on AnalysisResult."""
 
     @staticmethod
-    def format_context_for_llm(results: List[AnalysisResult]) -> str:
+    def format_context_for_llm(results: list[AnalysisResult]) -> str:
         """Formats multiple AnalysisResults for inclusion in LLM context."""
         context_parts = []
         for res in results:
@@ -36,7 +37,7 @@ class AnswerFormatter:
         return "\n".join(context_parts)
 
     @staticmethod
-    def format_ui_answer(response: str, results: List[AnalysisResult]) -> str:
+    def format_ui_answer(response: str, results: list[AnalysisResult]) -> str:
         """Appends a standardized evidence block to the AI response for the UI."""
         if not results:
             return response

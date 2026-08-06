@@ -1,23 +1,35 @@
-from ui.instrumentation import Instrumentation
 import logging
-from PySide6.QtWidgets import (
-    QVBoxLayout, QWidget, QLabel, QTextEdit, QTabWidget, 
-    QTreeWidget, QTreeWidgetItem, QProgressBar, QHBoxLayout,
-    QPushButton, QScrollArea, QFrame, QSplitter, QFileDialog, QApplication
-)
-from PySide6.QtCore import Qt, QTimer, QObject
-from PySide6.QtGui import QColor, QFont
-from ui.widgets.base_widgets import StandardDock
-from ui.debug.debug_manager import DebugManager
 import os
+
+from PySide6.QtCore import QTimer
+from PySide6.QtGui import QColor, QFont
+from PySide6.QtWidgets import (
+    QApplication,
+    QFileDialog,
+    QHBoxLayout,
+    QLabel,
+    QPushButton,
+    QScrollArea,
+    QTabWidget,
+    QTextEdit,
+    QTreeWidget,
+    QTreeWidgetItem,
+    QVBoxLayout,
+    QWidget,
+)
+
+from ui.debug.debug_manager import DebugManager
+from ui.instrumentation import Instrumentation
+from ui.widgets.base_widgets import StandardDock
+
 try:
     import psutil
     PSUTIL_AVAILABLE = True
 except ImportError:
     PSUTIL_AVAILABLE = False
 import threading
-import gc
 import time
+
 
 class DeveloperDiagnosticsDock(StandardDock):
     def __init__(self, main_window, context_service, parent=None):

@@ -1,10 +1,17 @@
-from PySide6.QtCore import Qt, Signal
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (
-    QVBoxLayout, QWidget, QLabel, QScrollArea, QFrame, QHBoxLayout, QTableWidgetItem, QHeaderView
+    QHeaderView,
+    QLabel,
+    QScrollArea,
+    QTableWidgetItem,
+    QVBoxLayout,
+    QWidget,
 )
-from ui.widgets.base_widgets import StandardDock, EnhancedTable, TableFilterWidget
-from ui.workers.worker_manager import WorkerManager
+
 from ui.instrumentation import Instrumentation
+from ui.widgets.base_widgets import EnhancedTable, StandardDock, TableFilterWidget
+from ui.workers.worker_manager import WorkerManager
+
 
 class OpportunityEngineDock(StandardDock):
     def __init__(self, service, parent=None):

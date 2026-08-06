@@ -1,8 +1,9 @@
+import json
 import logging
 import traceback
-from database.database import connect
-import json
 from collections import Counter
+
+from database.database import connect
 
 LOGGER = logging.getLogger(__name__)
 

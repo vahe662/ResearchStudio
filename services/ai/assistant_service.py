@@ -1,4 +1,3 @@
-import json
 from context.answer_formatter import AnswerFormatter
 
 
@@ -17,8 +16,9 @@ For lye calculations, request oil weights, NaOH/KOH choice, and superfat when ab
         self.context_service = context_service
 
     def ask(self, question):
-        from ui.instrumentation import Instrumentation
         import time
+
+        from ui.instrumentation import Instrumentation
         Instrumentation.update_pipeline("AI Analysis", "Running")
         start = time.time()
         

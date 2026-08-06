@@ -1,14 +1,25 @@
-from PySide6.QtCore import Qt, Signal, QModelIndex, QSortFilterProxyModel
-from PySide6.QtWidgets import (
-    QDockWidget, QVBoxLayout, QWidget, QLabel, QLineEdit, 
-    QTableWidget, QTableWidgetItem, QHeaderView, QMenu,
-    QFrame, QHBoxLayout, QProgressBar, QApplication, QPushButton
-)
-from PySide6.QtGui import QAction, QGuiApplication
-from ui.instrumentation import Instrumentation
 import csv
-import time
+
+from PySide6.QtCore import Qt
+from PySide6.QtGui import QAction, QGuiApplication
+from PySide6.QtWidgets import (
+    QDockWidget,
+    QFrame,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QLineEdit,
+    QMenu,
+    QProgressBar,
+    QPushButton,
+    QTableWidget,
+    QVBoxLayout,
+    QWidget,
+)
+
+from ui.instrumentation import Instrumentation
 from ui.utils import open_etsy_url
+
 
 def add_help_to_layout(layout, help_key, title=""):
     """Helper to add a help icon to a page layout."""
@@ -69,8 +80,10 @@ class StandardDockTitleBar(QWidget):
         # Actually, QDockWidget features might still work if we handle them.
         # For now, let's keep it simple.
 
-from ui.workers.worker_manager import WorkerManager
 import logging
+
+from ui.workers.worker_manager import WorkerManager
+
 
 class StandardDock(QDockWidget):
     """Base class for all dock widgets to ensure consistent styling and help support."""

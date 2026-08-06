@@ -1,14 +1,17 @@
 import logging
-from PySide6.QtCore import Signal, Qt, QUrl, QSortFilterProxyModel
-from PySide6.QtGui import QDesktopServices
-from PySide6.QtWidgets import QMenu, QInputDialog
+import time
+
+from PySide6.QtCore import QSortFilterProxyModel, Signal
 from PySide6.QtWidgets import (
-    QTableView,
     QHeaderView,
+    QInputDialog,
+    QMenu,
+    QTableView,
 )
-from ui.utils import open_etsy_url
+
 from ui.instrumentation import Instrumentation
 from ui.models.listing_model import ListingTableModel
+from ui.utils import open_etsy_url
 
 LOGGER = logging.getLogger(__name__)
 
@@ -75,7 +78,7 @@ class ResultsTable(QTableView):
         self.last_products_ids = current_ids
         LOGGER.info("ResultsTable.load_products START")
         
-        import time
+
         start_time = time.time()
         
         try:

@@ -5,12 +5,11 @@ thread when a request could block a PySide6 user interface.
 """
 
 import logging
-from typing import Any, List, Optional, Tuple, Union
+from typing import Any
 
 import requests
 
 from services.ai.providers.base import AIProvider
-
 
 LOGGER = logging.getLogger(__name__)
 
@@ -30,7 +29,7 @@ class OllamaProvider(AIProvider):
         self,
         base_url: str = DEFAULT_BASE_URL,
         model: str = DEFAULT_MODEL,
-        timeout: Union[int, float] = DEFAULT_TIMEOUT_SECONDS,
+        timeout: float = DEFAULT_TIMEOUT_SECONDS,
     ) -> None:
         # Preserve the existing public attributes because settings and callers
         # may read or update them directly.
@@ -71,7 +70,7 @@ class OllamaProvider(AIProvider):
             )
             raise RuntimeError(self._format_generation_error(error)) from error
 
-    def list_models(self) -> List[str]:
+    def list_models(self) -> list[str]:
         """Return installed Ollama model names, or an empty list on failure."""
         try:
             response = requests.get(
@@ -93,7 +92,7 @@ class OllamaProvider(AIProvider):
             )
             return []
 
-    def test_connection(self) -> Tuple[bool, str]:
+    def test_connection(self) -> tuple[bool, str]:
         """Verify Ollama is reachable and select the installed model variant."""
         models = self.list_models()
 
@@ -113,7 +112,7 @@ class OllamaProvider(AIProvider):
     def _url_for(self, endpoint: str) -> str:
         return f"{self.base_url}{endpoint}"
 
-    def _find_installed_model(self, models: List[str]) -> Optional[str]:
+    def _find_installed_model(self, models: list[str]) -> str | None:
         """Prefer an exact tag match, then retain the legacy family fallback."""
         if self.model in models:
             return self.model
@@ -145,7 +144,7 @@ class OllamaProvider(AIProvider):
         return answer
 
     @staticmethod
-    def _extract_model_names(payload: Any) -> List[str]:
+    def _extract_model_names(payload: Any) -> list[str]:
         if not isinstance(payload, dict):
             return []
 
@@ -170,7 +169,7 @@ class OllamaProvider(AIProvider):
             f"URL:\n{self.base_url}"
         )
 
-    def _format_missing_model_message(self, models: List[str]) -> str:
+    def _format_missing_model_message(self, models: list[str]) -> str:
         installed_models = "\n".join(models)
         return (
             "Configured model:\n\n"
@@ -179,7 +178,7 @@ class OllamaProvider(AIProvider):
             f"{installed_models}"
         )
 
-    def _format_connected_message(self, models: List[str]) -> str:
+    def _format_connected_message(self, models: list[str]) -> str:
         installed_models = "\n".join(models)
         return (
             "Connected successfully.\n\n"

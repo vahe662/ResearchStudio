@@ -1,18 +1,18 @@
+import json
 import logging
 import os
 import sys
-import json
 
 # Ensure project root is in path
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if BASE_DIR not in sys.path:
     sys.path.append(BASE_DIR)
 
-from scraper.etsy_hydration import EtsyHydrationScraper
+from merge_engine import MergeEngine
 from parsers.etsy_hydration_parser import EtsyHydrationParser
 from parsers.etsy_search import EtsySearchParser
 from providers.scrapedo import ScrapeDoProvider
-from merge_engine import MergeEngine
+from scraper.etsy_hydration import EtsyHydrationScraper
 
 logging.basicConfig(
     level=logging.INFO,

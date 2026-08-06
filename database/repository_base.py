@@ -1,8 +1,7 @@
-import sqlite3
 import json
-import os
-import logging
+import sqlite3
 import time
+
 
 class LoggedCursor(sqlite3.Cursor):
     def execute(self, sql, parameters=()):

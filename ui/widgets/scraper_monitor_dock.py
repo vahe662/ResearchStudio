@@ -1,15 +1,25 @@
-from ui.instrumentation import Instrumentation
-from PySide6.QtCore import Qt, Signal, QTimer
-from PySide6.QtWidgets import (
-    QVBoxLayout, QHBoxLayout, QWidget, QLabel, QProgressBar,
-    QCheckBox, QPushButton, QTableWidget, QTableWidgetItem,
-    QHeaderView, QScrollArea, QFrame, QGridLayout, QFileDialog
-)
-from PySide6.QtGui import QColor, QFont
-import time
 import os
-from ui.widgets.base_widgets import StandardDock
+import time
+
+from PySide6.QtCore import Qt
+from PySide6.QtGui import QColor
+from PySide6.QtWidgets import (
+    QCheckBox,
+    QFileDialog,
+    QGridLayout,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QProgressBar,
+    QPushButton,
+    QTableWidget,
+    QTableWidgetItem,
+    QVBoxLayout,
+)
+
 from ui.utils import SCRAPER_SIGNALS
+from ui.widgets.base_widgets import StandardDock
+
 
 class ScraperMonitorDock(StandardDock):
     def __init__(self, parent=None):
@@ -313,8 +323,7 @@ class ScraperMonitorDock(StandardDock):
         path, _ = QFileDialog.getSaveFileName(self, "Save Log", "scraper_log.txt", "Text Files (*.txt)")
         if path:
             with open(path, "w", encoding="utf-8") as f:
-                for r in self.log_messages:
-                    f.write(f"{r['time']} [{r['category']}] {r['source']}: {r['message']}\n")
+                f.writelines(f"{r['time']} [{r['category']}] {r['source']}: {r['message']}\n" for r in self.log_messages)
 
     def _open_log_folder(self):
         log_dir = os.path.dirname(os.path.abspath("research_studio.log"))

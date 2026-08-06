@@ -1,6 +1,5 @@
 from PySide6.QtCore import QObject, Signal
 
-
 class ListingLoader(QObject):
 
     progress = Signal(int, dict)

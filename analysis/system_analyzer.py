@@ -1,7 +1,7 @@
 import logging
-import time
 import os
-from typing import Dict, Any
+import time
+
 from analysis.analysis_result import AnalysisResult
 from database.database import DATABASE
 

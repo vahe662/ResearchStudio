@@ -4,16 +4,15 @@ from PySide6.QtWidgets import (
     QHBoxLayout,
     QHeaderView,
     QLabel,
-    QLineEdit,
     QPushButton,
     QTableWidgetItem,
     QVBoxLayout,
-    QWidget,
 )
+
+from ui.instrumentation import Instrumentation
 from ui.pages.base_page import BasePage
 from ui.widgets.base_widgets import EnhancedTable, TableFilterWidget, add_help_to_layout
-from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
+
 
 class NumericTableItem(QTableWidgetItem):
     def __init__(self, text, value):

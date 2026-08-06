@@ -1,6 +1,7 @@
 import logging
-import traceback
 import time
+import traceback
+
 from performance_tracker import TRACKER
 
 logger = logging.getLogger(__name__)

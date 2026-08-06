@@ -1,8 +1,8 @@
 import logging
 import time
-from PySide6.QtCore import QUrl, QObject, Signal
+
+from PySide6.QtCore import QObject, QUrl, Signal
 from PySide6.QtGui import QDesktopServices
-import traceback
 
 try:
     import psutil
@@ -48,7 +48,7 @@ class QtLoggingHandler(logging.Handler):
             # print("DEBUG: Before SCRAPER_SIGNALS.log_record.emit")
             SCRAPER_SIGNALS.log_record.emit(log_data)
             # print("DEBUG: After SCRAPER_SIGNALS.log_record.emit")
-        except Exception as e:
+        except Exception:
             # print(f"DEBUG: Exception in QtLoggingHandler.emit: {e}")
             self.handleError(record)
 
@@ -77,10 +77,11 @@ def open_etsy_url(url=None, listing_id=None, shop_name=None):
 
 def generate_support_zip(output_path, main_window):
     """Generates a ZIP file containing logs, stats, and diagnostics."""
-    import zipfile
     import json
     import os
     import threading
+    import zipfile
+
     from ui.instrumentation import Instrumentation
     
     with zipfile.ZipFile(output_path, 'w', zipfile.ZIP_DEFLATED) as zf:

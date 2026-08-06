@@ -6,8 +6,6 @@ that database access stays predictable, testable, and entirely local.
 
 import re
 from dataclasses import dataclass
-from typing import FrozenSet, Tuple
-
 
 from services.ai.query_preprocessor import QueryPreprocessor
 
@@ -43,7 +41,7 @@ class IntentAnalyzer:
     PROJECTS = "projects"
     SYSTEM = "system"
 
-    _INTERNET_PHRASES: Tuple[str, ...] = (
+    _INTERNET_PHRASES: tuple[str, ...] = (
         "browse the internet",
         "google it",
         "internet research",
@@ -53,38 +51,38 @@ class IntentAnalyzer:
         "search the web",
         "web research",
     )
-    _PROJECT_TERMS: Tuple[str, ...] = ("project", "projects", "roadmap")
-    _INVENTORY_TERMS: Tuple[str, ...] = (
+    _PROJECT_TERMS: tuple[str, ...] = ("project", "projects", "roadmap")
+    _INVENTORY_TERMS: tuple[str, ...] = (
         "inventory", "in stock", "on hand", "stock level", "stock levels",
     )
-    _SUPPLIER_TERMS: Tuple[str, ...] = (
+    _SUPPLIER_TERMS: tuple[str, ...] = (
         "cheapest", "supplier", "suppliers", "sourcing", "vendor", "vendors",
         "where can i buy", "where to buy",
     )
-    _INGREDIENT_TERMS: Tuple[str, ...] = (
+    _INGREDIENT_TERMS: tuple[str, ...] = (
         "btms", "cetyl", "inci", "ingredient", "ingredients", "panthenol",
         "protein", "sci", "surfactant",
     )
-    _LISTING_TERMS: Tuple[str, ...] = (
+    _LISTING_TERMS: tuple[str, ...] = (
         "best seller", "best selling", "bestseller", "listing", "listings",
         "product", "products", "selling",
     )
-    _SHOP_TERMS: Tuple[str, ...] = ("seller", "sellers", "shop", "shops", "store", "stores")
-    _REVIEW_TERMS: Tuple[str, ...] = ("rating", "ratings", "review", "reviews")
-    _TREND_TERMS: Tuple[str, ...] = ("demand", "seasonal", "trend", "trends", "trending")
-    _ANALYTICS_TERMS: Tuple[str, ...] = (
+    _SHOP_TERMS: tuple[str, ...] = ("seller", "sellers", "shop", "shops", "store", "stores")
+    _REVIEW_TERMS: tuple[str, ...] = ("rating", "ratings", "review", "reviews")
+    _TREND_TERMS: tuple[str, ...] = ("demand", "seasonal", "trend", "trends", "trending")
+    _ANALYTICS_TERMS: tuple[str, ...] = (
         "analysis", "analytics", "competition", "keyword", "keywords", "market", "opportunity",
     )
-    _PRICING_TERMS: Tuple[str, ...] = (
+    _PRICING_TERMS: tuple[str, ...] = (
         "cost", "costs", "expensive", "margin", "price", "prices", "pricing", "profit",
     )
-    _SEARCH_STOP_WORDS: FrozenSet[str] = frozenset({
+    _SEARCH_STOP_WORDS: frozenset[str] = frozenset({
         "a", "about", "an", "and", "appear", "are", "best", "can", "cost", "costs", "do", "find", "for",
         "from", "how", "i", "in", "ingredient", "ingredients", "internet", "is", "it", "list", "listing",
         "listings", "market", "me", "most", "of", "often", "on", "online", "price", "prices", "project", "projects",
         "research", "review", "reviews", "seller", "sellers", "shop", "shops", "show", "stock", "stored",
         "supplier", "suppliers", "tell", "the", "to", "trend", "trends", "using", "vendor", "vendors", "web", "what",
-        "which", "who", "with", "would", "you", "your", "best", "selling", "cheapest", "keyword",
+        "which", "who", "with", "would", "you", "your", "selling", "cheapest", "keyword",
         "keywords", "analytics", "analysis", "rating", "ratings", "inventory", "buy", "where", "many", "exist",
     })
 
@@ -157,7 +155,7 @@ class IntentAnalyzer:
         return " ".join(token for token in tokens if token not in cls._SEARCH_STOP_WORDS)
 
     @staticmethod
-    def _contains_any(question: str, phrases: Tuple[str, ...]) -> bool:
+    def _contains_any(question: str, phrases: tuple[str, ...]) -> bool:
         return any(phrase in question for phrase in phrases)
 
     @staticmethod

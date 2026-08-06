@@ -1,5 +1,5 @@
 import sqlite3
-import json
+
 
 class ExtractionMixin:
     def rebuild_ingredients_index(self, progress_callback=None) -> dict:

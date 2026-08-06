@@ -1,5 +1,6 @@
 from PySide6.QtGui import QUndoCommand
 
+
 class BlacklistCommand(QUndoCommand):
     def __init__(self, repository, rule_type, value):
         super().__init__(f"Blacklist {rule_type}: {value}")

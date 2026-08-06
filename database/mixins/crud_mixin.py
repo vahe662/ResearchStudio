@@ -1,7 +1,6 @@
-import sqlite3
 import logging
 import time
-import traceback
+
 from etsy_models.listing import Listing
 from performance_tracker import TRACKER
 
@@ -53,6 +52,16 @@ class CrudMixin:
             """
             waiting_time = time.perf_counter() - start_save
             db_tracker.query_started(sql, waiting_time=waiting_time)
+            if not listing.title:
+                logger.warning(
+                    "Saving incomplete listing %s "
+                    "shop=%r price=%r rating=%r reviews=%r",
+                    listing.listing_id,
+                    listing.shop,
+                    listing.price,
+                    listing.rating,
+                    listing.review_count,
+                )
             cursor.execute(sql, self._listing_values(listing))
             db_tracker.query_finished()
             

@@ -1,21 +1,20 @@
-from PySide6.QtCore import Qt
 import time
+
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (
-    QWidget,
-    QVBoxLayout,
-    QHBoxLayout,
-    QLineEdit,
-    QPushButton,
-    QLabel,
-    QTableWidgetItem,
-    QHeaderView,
     QAbstractItemView,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QPushButton,
+    QTableWidgetItem,
+    QVBoxLayout,
 )
 
+from ui.instrumentation import Instrumentation
 from ui.pages.base_page import BasePage
 from ui.widgets.base_widgets import EnhancedTable, TableFilterWidget, add_help_to_layout
-from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
+
 
 class ListingsPage(BasePage):
     def __init__(self):
@@ -81,20 +80,19 @@ class ListingsPage(BasePage):
         # INSTRUMENTATION
         import threading
         print(f"[TIMELINE] Global | Thread: {threading.current_thread().name} | Gen: {self.generation} | TS: {time.time()} | ACTION: ListingsPage._on_listings_loaded ENTERED | Row Count: {len(items)}")
-        
+
         self.logger.info("Entering _on_listings_loaded")
         if not self.table:
             self.logger.warning("Table is invalid, skipping")
             return
-            
-        import time
+
         total_start = time.time()
-        
+
         try:
             Instrumentation.mark_ui_update_start(self, "ListingsTable")
             self.table.blockSignals(True)
             self.table.setUpdatesEnabled(False)
-            
+
             header = self.table.horizontalHeader()
             header.setSectionResizeMode(QHeaderView.Fixed)
             

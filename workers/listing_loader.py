@@ -1,12 +1,13 @@
 
-from PySide6.QtCore import QObject, Signal
-import time
-import threading
-import copy
-from ui.utils import SCRAPER_SIGNALS
-from ui.debug.debug_manager import DebugManager
 import logging
+import threading
+import time
+
+from PySide6.QtCore import QObject, Signal
+
 from performance_tracker import TRACKER
+from ui.debug.debug_manager import DebugManager
+from ui.utils import SCRAPER_SIGNALS
 
 logger = logging.getLogger(__name__)
 
@@ -136,10 +137,23 @@ class ListingLoader(QObject):
                     self.stats["downloaded"] += 1
                     downloading = 1
 
+                    request_start = time.time()
+
+                    logger.info(
+                        "START listing %s",
+                        listing.listing_id,
+                    )
+
                     details = self.service.get_listing_details(
                         listing,
                         self.keyword,
                         commit=False
+                    )
+
+                    logger.info(
+                        "END listing %s took %.2f sec",
+                        listing.listing_id,
+                        time.time() - request_start,
                     )
                     
                     self.tracker.hydration_finished([listing.listing_id])
@@ -158,7 +172,7 @@ class ListingLoader(QObject):
                     else:
                         logger.error(f"[FAILED] {listing.listing_id}")
                         self.stats["failed"] += 1
-                        Instrumentation.log_error(f"Hydration failed", "ListingLoader", listing.listing_id)
+                        Instrumentation.log_error("Hydration failed", "ListingLoader", listing.listing_id)
                     
                     downloading = 0
 
@@ -217,15 +231,23 @@ class ListingLoader(QObject):
                     self.tracker.listing_failed(listing.listing_id, error="Details missing")
 
                 # Batch save logic
-                if to_save_batch and (len(to_save_batch) >= 20 or index == len(self.listings) - 1):
+                if to_save_batch and (
+                        len(to_save_batch) >= 20
+                        or index == len(self.listings) - 1
+                ):
                     try:
                         first_lid = to_save_batch[0].listing_id
+
                         self.tracker.save_started(first_lid)
-                        self.service.repository.save_batch(to_save_batch)
-                        self.tracker.save_finished(first_lid)
-                        to_save_batch = []
-                    except Exception as e:
-                        logger.error(f"Error in ListingLoader batch save: {e}")
+                        try:
+                            self.service.repository.save_batch(to_save_batch)
+                        finally:
+                            self.tracker.save_finished(first_lid)
+
+                        to_save_batch.clear()
+
+                    except Exception:
+                        logger.exception("Error in ListingLoader batch save")
 
             except Exception as e:
                 logger.error(f"Error in ListingLoader: {e}", exc_info=True)
@@ -235,7 +257,10 @@ class ListingLoader(QObject):
                 self.tracker.listing_failed(listing.listing_id, error=str(e))
                 self.progress.emit(index, {"listing_id": listing.listing_id}, self.stats.copy(), self.generation)
             finally:
-                pass
+                try:
+                    self.tracker.hydration_finished([listing.listing_id])
+                except Exception:
+                    pass
 
         # Final hydration completed
         Instrumentation.update_pipeline("Hydration", "Completed", (time.time() - start_time) * 1000)
