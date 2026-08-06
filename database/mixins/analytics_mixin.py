@@ -1,6 +1,5 @@
-import sqlite3
-import math
 import os
+
 
 class AnalyticsMixin:
     def get_market_summary(self) -> dict:

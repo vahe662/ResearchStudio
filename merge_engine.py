@@ -1,5 +1,5 @@
 import logging
-from typing import List
+
 from etsy_models.listing import Listing
 
 logger = logging.getLogger(__name__)
@@ -13,7 +13,7 @@ class MergeEngine:
             "field_overwrites": 0
         }
 
-    def merge(self, base_listings: List[Listing], hydrated_listings: List[Listing]) -> List[Listing]:
+    def merge(self, base_listings: list[Listing], hydrated_listings: list[Listing]) -> list[Listing]:
         """
         Merges hydrated listing data into the base list of discovered listings.
         Prefers hydrated fields when they are more complete.

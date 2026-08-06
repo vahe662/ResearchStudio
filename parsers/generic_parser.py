@@ -1,6 +1,8 @@
-from bs4 import BeautifulSoup
-import re
 import logging
+import re
+
+from bs4 import BeautifulSoup
+
 from models.supplier import Supplier
 
 logger = logging.getLogger(__name__)

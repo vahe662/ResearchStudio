@@ -1,5 +1,5 @@
-import logging
 import difflib
+import logging
 import re
 
 logger = logging.getLogger(__name__)

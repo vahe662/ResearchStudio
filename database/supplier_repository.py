@@ -1,9 +1,9 @@
+import csv
+import datetime
 import re
 import sqlite3
-import datetime
-import json
-import csv
 from io import StringIO
+
 from database.database import connect
 
 

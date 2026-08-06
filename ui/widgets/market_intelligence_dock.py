@@ -1,14 +1,18 @@
-import os
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import (
-    QVBoxLayout, QWidget, QLabel, QPushButton, 
-    QScrollArea, QFrame, QHeaderView, QHBoxLayout,
-    QTableWidgetItem
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QPushButton,
+    QScrollArea,
+    QTableWidgetItem,
+    QVBoxLayout,
+    QWidget,
 )
-from ui.widgets.base_widgets import StandardDock, EnhancedTable, TableFilterWidget
-from ui.workers.worker_manager import WorkerManager
+
 from ui.instrumentation import Instrumentation
-from database.database import DATABASE
+from ui.widgets.base_widgets import EnhancedTable, StandardDock, TableFilterWidget
+
 
 class MarketIntelligenceDock(StandardDock):
     refresh_requested = Signal()

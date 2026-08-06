@@ -1,8 +1,10 @@
 import logging
 import time
-from PySide6.QtCore import QObject, QMutex, QMutexLocker, QThreadPool
-from ui.workers.db_worker import DatabaseWorker
+
+from PySide6.QtCore import QMutex, QMutexLocker, QObject, QThreadPool
+
 from ui.instrumentation import Instrumentation
+from ui.workers.db_worker import DatabaseWorker
 
 LOGGER = logging.getLogger(__name__)
 

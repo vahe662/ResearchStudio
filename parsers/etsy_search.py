@@ -1,7 +1,6 @@
 import json
-import re
 import logging
-import traceback
+import re
 
 from bs4 import BeautifulSoup
 

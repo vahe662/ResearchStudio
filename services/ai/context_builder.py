@@ -2,7 +2,7 @@
 
 import json
 import logging
-from typing import Any, Dict, List, Optional
+from typing import Any
 
 from services.ai.intent_analyzer import IntentAnalysis, IntentAnalyzer
 from services.ai.market_analyzer import MarketAnalyzer
@@ -22,7 +22,7 @@ class BusinessContextBuilder:
             ingredient_repository,
             supplier_repository,
             market_analyzer: MarketAnalyzer,
-            intent_analyzer: Optional[IntentAnalyzer] = None,
+            intent_analyzer: IntentAnalyzer | None = None,
             project_repository=None,
     ):
         self.listing_repository = listing_repository
@@ -52,7 +52,7 @@ class BusinessContextBuilder:
         # 3. Format everything for the prompt
         return self._format_brief(analysis, market_data, records)
 
-    def _gather_records(self, analysis: IntentAnalysis) -> Dict[str, List[Dict[str, Any]]]:
+    def _gather_records(self, analysis: IntentAnalysis) -> dict[str, list[dict[str, Any]]]:
         """Fetch a small set of the most relevant records for the prompt."""
         records = {}
 
@@ -79,7 +79,7 @@ class BusinessContextBuilder:
 
         return records
 
-    def _format_brief(self, analysis: IntentAnalysis, market_data: Dict[str, Any], records: Dict[str, List[Dict[str, Any]]]) -> str:
+    def _format_brief(self, analysis: IntentAnalysis, market_data: dict[str, Any], records: dict[str, list[dict[str, Any]]]) -> str:
         """Assemble the brief into a concise, readable string for the AI."""
         lines = [
             "### LOCAL RESEARCH CONTEXT ###",

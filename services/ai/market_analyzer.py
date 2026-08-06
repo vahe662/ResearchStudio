@@ -1,7 +1,7 @@
 """High-level market intelligence for the Research Studio AI."""
 
 import logging
-from typing import Dict, Any
+from typing import Any
 
 LOGGER = logging.getLogger(__name__)
 
@@ -13,7 +13,7 @@ class MarketAnalyzer:
         self.listing_repository = listing_repository
         self.analytics_service = analytics_service
 
-    def analyze(self, search_text: str = "") -> Dict[str, Any]:
+    def analyze(self, search_text: str = "") -> dict[str, Any]:
         """Produce a comprehensive market brief for a specific search.
         
         This combines high-level SQLite aggregates with detailed analysis

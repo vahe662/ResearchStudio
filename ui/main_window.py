@@ -1,74 +1,67 @@
-from ui.pages.dashboard_page import DashboardPage
-from ui.pages.listings_page import ListingsPage
-from ui.pages.shops_page import ShopsPage
-from ui.pages.ingredients_page import IngredientsPage
-from ui.pages.analytics_page import AnalyticsPage
-from ui.pages.projects_page import ProjectsPage
-from ui.pages.suppliers_page import SuppliersPage
-from ui.pages.settings_page import SettingsPage
-from PySide6.QtCore import QThread, Qt, QMutex, QMutexLocker, Signal
-from PySide6.QtGui import QShortcut, QKeySequence, QUndoCommand, QUndoStack
-from workers.listing_loader import ListingLoader
-from PySide6.QtWidgets import QApplication
+import logging
+import time
 
-from ui.widgets.listing_details_panel import ListingDetailsPanel
-from ui.widgets.results_table import ResultsTable
-from PySide6.QtWidgets import QStackedWidget
-from ui.widgets.navigation_panel import NavigationPanel
-from PySide6.QtGui import QAction, QDesktopServices
-from PySide6.QtCore import QUrl
-from PySide6.QtWidgets import QHeaderView
+from PySide6.QtCore import Qt, QUrl, Signal
+from PySide6.QtGui import (
+    QAction,
+    QDesktopServices,
+    QKeySequence,
+    QShortcut,
+    QUndoStack,
+)
 from PySide6.QtWidgets import (
-    QToolBar,
-    QProgressBar,
-    QSplitter,
-    QMainWindow,
-    QWidget,
-    QLabel,
-    QPushButton,
-    QLineEdit,
-    QSpinBox,
-    QVBoxLayout,
-    QHBoxLayout,
-    QMessageBox,
-    QFileDialog,
+    QApplication,
     QDockWidget,
-
+    QFileDialog,
+    QLabel,
+    QMainWindow,
+    QMessageBox,
+    QProgressBar,
+    QPushButton,
+    QSplitter,
+    QStackedWidget,
+    QToolBar,
+    QVBoxLayout,
+    QWidget,
 )
 
-import time
-import logging
-from controllers.search_controller import SearchController
-from ui.workers.db_worker import DatabaseWorker
-from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
-from services.etsy_service import EtsyService
-from services.analytics_service import AnalyticsService
-from services.settings_service import SettingsService
-from services.report_service import ReportService
-from database.database import DATABASE
-from database.shop_repository import ShopRepository
-from database.ingredient_repository import IngredientRepository
-from database.project_repository import ProjectRepository
-from database.supplier_repository import SupplierRepository
-from ui.pages.etsy_search_page import EtsySearchPage
-from ui.pages.ingredient_learning_window import IngredientLearningWindow
-from services.ai.assistant_service import AssistantService
 from analysis.market_analyzer import MarketAnalyzer
 from context.ai_context_builder import AIContextBuilder
+from controllers.search_controller import SearchController
+from database.database import DATABASE
+from database.ingredient_repository import IngredientRepository
+from database.project_repository import ProjectRepository
+from database.shop_repository import ShopRepository
+from database.supplier_repository import SupplierRepository
+from performance_tracker import TRACKER
+from services.ai.assistant_service import AssistantService
 from services.ai.provider_factory import AIProviderFactory
+from services.analytics_service import AnalyticsService
+from services.etsy_service import EtsyService
+from services.report_service import ReportService
+from services.settings_service import SettingsService
+from ui.commands import BlacklistCommand
+from ui.instrumentation import Instrumentation
+from ui.pages.analytics_page import AnalyticsPage
+from ui.pages.dashboard_page import DashboardPage
+from ui.pages.etsy_search_page import EtsySearchPage
+from ui.pages.ingredient_learning_window import IngredientLearningWindow
+from ui.pages.ingredients_page import IngredientsPage
+from ui.pages.listings_page import ListingsPage
+from ui.pages.projects_page import ProjectsPage
+from ui.pages.settings_page import SettingsPage
+from ui.pages.shops_page import ShopsPage
+from ui.pages.suppliers_page import SuppliersPage
 from ui.widgets.ai_assistant_dock import AIAssistantDock
 from ui.widgets.developer_diagnostics_dock import DeveloperDiagnosticsDock
-from ui.widgets.market_intelligence_dock import MarketIntelligenceDock
-from ui.widgets.ingredient_explorer_dock import IngredientExplorerDock
+from ui.widgets.developer_toolbar import DeveloperToolbar
 from ui.widgets.formula_compare_dock import FormulaCompareDock
+from ui.widgets.ingredient_explorer_dock import IngredientExplorerDock
+from ui.widgets.market_intelligence_dock import MarketIntelligenceDock
+from ui.widgets.navigation_panel import NavigationPanel
 from ui.widgets.opportunity_engine_dock import OpportunityEngineDock
 from ui.widgets.scraper_monitor_dock import ScraperMonitorDock
-from ui.widgets.developer_toolbar import DeveloperToolbar
-
-
-from ui.commands import BlacklistCommand
-from performance_tracker import TRACKER
+from ui.workers.worker_manager import WorkerManager
 
 
 class MainWindow(QMainWindow):
@@ -742,8 +735,8 @@ class MainWindow(QMainWindow):
         if error_data.get("cause") in critical_causes or "corruption" in error_data.get("exception", "").lower():
             self.statusBar().showMessage("CRITICAL ERROR DETECTED: Generating diagnostic report...")
             try:
+
                 from ui.utils import generate_support_zip
-                import os
                 filename = f"diagnostic_report_{int(time.time())}.zip"
                 generate_support_zip(filename, self)
                 self.statusBar().showMessage(f"Diagnostic report saved: {filename}", 10000)
@@ -878,7 +871,8 @@ class MainWindow(QMainWindow):
     def _log_resource_usage(self):
         import gc
         import threading
-        from PySide6.QtCore import QThread, QTimer, QObject
+
+        from PySide6.QtCore import QObject, QTimer
         
         # Count QObjects and QTimers via GC
         all_objects = gc.get_objects()
@@ -1037,8 +1031,8 @@ class MainWindow(QMainWindow):
         self.start_button.setText("Search Etsy")
 
     def run_repair_tool(self):
-        from tools.repair_listings import ListingRepairTool
         from providers.scrapedo import ScrapeDoProvider
+        from tools.repair_listings import ListingRepairTool
 
         reply = QMessageBox.question(
             self, "Repair Database",

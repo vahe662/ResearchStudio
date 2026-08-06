@@ -1,17 +1,15 @@
-import json
 import logging
-from typing import Dict, Any, List
 
-from analysis.market_analyzer import MarketAnalyzer
-from analysis.pricing_analyzer import PricingAnalyzer
-from analysis.ingredient_analyzer import IngredientAnalyzer
-from analysis.supplier_analyzer import SupplierAnalyzer
-from analysis.trend_analyzer import TrendAnalyzer
-from analysis.opportunity_engine import OpportunityEngine
-from analysis.system_analyzer import SystemAnalyzer
 from analysis.analysis_result import AnalysisResult
-from services.ai.intent_analyzer import IntentAnalyzer
+from analysis.ingredient_analyzer import IngredientAnalyzer
+from analysis.market_analyzer import MarketAnalyzer
+from analysis.opportunity_engine import OpportunityEngine
+from analysis.pricing_analyzer import PricingAnalyzer
+from analysis.supplier_analyzer import SupplierAnalyzer
+from analysis.system_analyzer import SystemAnalyzer
+from analysis.trend_analyzer import TrendAnalyzer
 from context.answer_formatter import AnswerFormatter
+from services.ai.intent_analyzer import IntentAnalyzer
 
 LOGGER = logging.getLogger(__name__)
 
@@ -28,11 +26,10 @@ class AIContextBuilder:
         self.system_analyzer = SystemAnalyzer(listing_repository, ingredient_repository, supplier_repository, settings_service, ai_provider)
         self.intent_analyzer = IntentAnalyzer()
         self.last_diagnostics = {}
-        self.last_results: List[AnalysisResult] = []
+        self.last_results: list[AnalysisResult] = []
 
     def set_search_results(self, listings):
         """Integration point for UI results (currently ignored by summarized pipeline)."""
-        pass
 
     def build(self, question: str) -> str:
         """Collect analyzer results and format for LLM."""
@@ -113,7 +110,7 @@ class AIContextBuilder:
                 }
 
             header = [
-                f"### MARKET INTELLIGENCE CONTEXT ###",
+                "### MARKET INTELLIGENCE CONTEXT ###",
                 f"Intent: {intent}",
                 f"Focus: {search_terms if search_terms else 'General Market'}",
                 ""

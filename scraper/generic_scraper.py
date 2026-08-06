@@ -1,5 +1,5 @@
 import logging
-import time
+
 from models.supplier import Supplier
 from parsers.generic_parser import GenericParser
 

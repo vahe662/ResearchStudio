@@ -1,5 +1,6 @@
 from dataclasses import dataclass, field
-from typing import Dict, Any, List, Optional
+from typing import Any
+
 
 @dataclass
 class AnalysisResult:
@@ -10,13 +11,13 @@ class AnalysisResult:
     confidence: str  # "high", "medium", "low"
     rows_scanned: int
     execution_time_ms: float
-    evidence: Dict[str, Any]
-    repository_methods: List[str] = field(default_factory=list)
-    warnings: List[str] = field(default_factory=list)
-    data: Dict[str, Any] = field(default_factory=dict)
+    evidence: dict[str, Any]
+    repository_methods: list[str] = field(default_factory=list)
+    warnings: list[str] = field(default_factory=list)
+    data: dict[str, Any] = field(default_factory=dict)
     message: str = ""
 
-    def to_dict(self) -> Dict[str, Any]:
+    def to_dict(self) -> dict[str, Any]:
         return {
             "success": self.success,
             "analyzer_name": self.analyzer_name,

@@ -1,16 +1,28 @@
-import json
 import csv
-from ui.utils import open_etsy_url
-from PySide6.QtCore import Qt, Signal
+
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (
-    QVBoxLayout, QWidget, QLabel, QLineEdit, QListWidget,
-    QSplitter, QScrollArea, QFrame, QTableWidgetItem,
-    QHeaderView, QHBoxLayout, QTextEdit, QPushButton, QFileDialog,
-    QComboBox, QFormLayout, QGroupBox
+    QComboBox,
+    QFileDialog,
+    QFormLayout,
+    QGroupBox,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QPushButton,
+    QScrollArea,
+    QSplitter,
+    QTableWidgetItem,
+    QTextEdit,
+    QVBoxLayout,
+    QWidget,
 )
-from ui.widgets.base_widgets import StandardDock, EnhancedTable, TableFilterWidget
-from ui.workers.worker_manager import WorkerManager
+
 from ui.instrumentation import Instrumentation
+from ui.utils import open_etsy_url
+from ui.widgets.base_widgets import EnhancedTable, StandardDock, TableFilterWidget
+from ui.workers.worker_manager import WorkerManager
+
 
 class FormulaCompareDock(StandardDock):
     def __init__(self, repository, extractor, parent=None):
@@ -375,8 +387,7 @@ class FormulaCompareDock(StandardDock):
                     f.write(f"Est. Price: {self.lbl_est_price.text()}\n")
                     f.write(f"Competition: {self.lbl_competition.text()}\n\n")
                     f.write("Top Matches:\n")
-                    for r in self.current_results[:10]:
-                        f.write(f"- {r['title']} ({r['similarity']:.1f}% Match) - ${r['price']}\n")
+                    f.writelines(f"- {r['title']} ({r['similarity']:.1f}% Match) - ${r['price']}\n" for r in self.current_results[:10])
             except Exception as e:
                 print(f"Error exporting report: {e}")
 

@@ -1,6 +1,7 @@
-from PySide6.QtWidgets import QDialog, QVBoxLayout, QTextBrowser, QPushButton
-from PySide6.QtCore import Qt
 import os
+
+from PySide6.QtWidgets import QDialog, QTextBrowser, QVBoxLayout
+
 
 class HelpDialog(QDialog):
     """Reusable non-modal help dialog that displays markdown content."""

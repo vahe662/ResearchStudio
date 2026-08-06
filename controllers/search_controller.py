@@ -1,6 +1,7 @@
 from PySide6.QtCore import QObject, QThread, Signal
-from workers.listing_loader import ListingLoader
+
 from ui.workers.worker_manager import WorkerManager
+from workers.listing_loader import ListingLoader
 
 
 class SearchController(QObject):
@@ -67,8 +68,7 @@ class SearchController(QObject):
 
                     self.window.loader_thread.quit()
 
-                    if not self.window.loader_thread.wait(2000):
-                        logger.warning("Existing loader thread did not stop in time, abandoning")
+
                     # Use a short timeout to avoid blocking UI forever if thread hangs
                     if not self.window.loader_thread.wait(2000):
                         logger.warning("Existing loader thread did not stop in time, abandoning")
@@ -80,6 +80,9 @@ class SearchController(QObject):
             if row_items:
                 self.window._item_map = {str(p.listing_id): item for p, item in zip(products, row_items)}
             logger.info("table.load_products returned")
+
+            self.window.loader = None
+            self.window.loader_thread = None
 
             self.window.loader_thread = QThread()
             self.window.loader_thread.setObjectName(f"LoaderThread_{keyword}")

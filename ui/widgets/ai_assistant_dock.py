@@ -1,8 +1,15 @@
 from PySide6.QtCore import Signal
-from PySide6.QtWidgets import QHBoxLayout, QLabel, QLineEdit, QPushButton, QTextEdit, QVBoxLayout, QWidget
+from PySide6.QtWidgets import (
+    QHBoxLayout,
+    QLabel,
+    QLineEdit,
+    QPushButton,
+    QTextEdit,
+)
+
+from ui.instrumentation import Instrumentation
 from ui.widgets.base_widgets import StandardDock
 from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
 
 
 class AIAssistantDock(StandardDock):

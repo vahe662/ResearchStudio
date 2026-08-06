@@ -1,8 +1,9 @@
-from PySide6.QtWidgets import QWidget, QLabel, QVBoxLayout
+from PySide6.QtWidgets import QLabel, QVBoxLayout
+
+from ui.instrumentation import Instrumentation
 from ui.pages.base_page import BasePage
 from ui.widgets.base_widgets import add_help_to_layout
-from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
+
 
 class DashboardPage(BasePage):
     def __init__(self, analytics_service):

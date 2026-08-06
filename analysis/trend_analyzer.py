@@ -1,7 +1,7 @@
 import logging
 import time
-from typing import Dict, Any, List
 from collections import Counter
+
 from analysis.analysis_result import AnalysisResult
 
 LOGGER = logging.getLogger(__name__)

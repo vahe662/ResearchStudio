@@ -1,11 +1,23 @@
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (
-    QAbstractItemView, QCheckBox, QComboBox, QFormLayout, QHBoxLayout, QHeaderView, QLabel,
-    QLineEdit, QPushButton, QSpinBox, QTableWidget, QTableWidgetItem, QVBoxLayout, QWidget,
+    QAbstractItemView,
+    QCheckBox,
+    QComboBox,
+    QFormLayout,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QLineEdit,
+    QPushButton,
+    QSpinBox,
+    QTableWidget,
+    QTableWidgetItem,
+    QVBoxLayout,
 )
+
 from ui.pages.base_page import BasePage
 from ui.widgets.base_widgets import add_help_to_layout
-from ui.workers.worker_manager import WorkerManager
+
 
 class SettingsPage(BasePage):
     def __init__(self, settings_service, blacklist_repository, provider_factory, apply_theme, on_ai_changed):

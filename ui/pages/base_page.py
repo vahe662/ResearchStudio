@@ -1,7 +1,10 @@
-from PySide6.QtWidgets import QWidget
-from ui.workers.worker_manager import WorkerManager
-from ui.instrumentation import Instrumentation
 import logging
+
+from PySide6.QtWidgets import QWidget
+
+from ui.instrumentation import Instrumentation
+from ui.workers.worker_manager import WorkerManager
+
 
 class BasePage(QWidget):
     def __init__(self):
@@ -38,7 +41,6 @@ class BasePage(QWidget):
         """Cancel workers belonging to this page."""
         # This is now mostly handled by WorkerManager tracking the owner and _active flag,
         # but subclasses can explicitly cancel named workers if needed.
-        pass
 
     def destroy(self):
         """Properly clean up the page."""

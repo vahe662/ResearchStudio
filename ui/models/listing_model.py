@@ -1,5 +1,5 @@
-from PySide6.QtCore import QAbstractTableModel, Qt, Signal, QModelIndex
-import logging
+from PySide6.QtCore import QAbstractTableModel, QModelIndex, Qt
+
 
 class ListingTableModel(QAbstractTableModel):
     def __init__(self, listings=None):

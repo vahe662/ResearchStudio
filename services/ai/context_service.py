@@ -4,12 +4,10 @@ import json
 import logging
 import re
 import sqlite3
-from typing import Any, Dict, List, Optional
 
 from database.database import DATABASE, connect
 from database.project_repository import ProjectRepository
 from services.ai.intent_analyzer import IntentAnalysis, IntentAnalyzer
-
 
 LOGGER = logging.getLogger(__name__)
 

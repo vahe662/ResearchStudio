@@ -1,13 +1,22 @@
-from ui.utils import open_etsy_url
-from PySide6.QtCore import Qt, Signal
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (
-    QVBoxLayout, QWidget, QLabel, QLineEdit, QListWidget,
-    QSplitter, QScrollArea, QFrame, QTableWidgetItem,
-    QHeaderView, QHBoxLayout
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QLineEdit,
+    QListWidget,
+    QScrollArea,
+    QSplitter,
+    QTableWidgetItem,
+    QVBoxLayout,
+    QWidget,
 )
-from ui.widgets.base_widgets import StandardDock, EnhancedTable, TableFilterWidget
-from ui.workers.worker_manager import WorkerManager
+
 from ui.instrumentation import Instrumentation
+from ui.utils import open_etsy_url
+from ui.widgets.base_widgets import EnhancedTable, StandardDock, TableFilterWidget
+from ui.workers.worker_manager import WorkerManager
+
 
 class IngredientExplorerDock(StandardDock):
     def __init__(self, repository, parent=None):

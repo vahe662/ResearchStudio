@@ -1,6 +1,7 @@
-import json
 import logging
+
 from bs4 import BeautifulSoup
+
 from etsy_models.listing import Listing
 
 logger = logging.getLogger(__name__)

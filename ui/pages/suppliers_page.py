@@ -1,15 +1,31 @@
-from PySide6.QtCore import Qt, Signal, QTimer
-from PySide6.QtWidgets import (
-    QWidget, QVBoxLayout, QHBoxLayout, QSplitter, QLabel, 
-    QLineEdit, QPushButton, QTableWidgetItem, QHeaderView,
-    QAbstractItemView, QTabWidget, QFormLayout, QCheckBox,
-    QTextEdit, QMessageBox, QGroupBox, QScrollArea
-)
 import time
+
 import requests
+from bs4 import BeautifulSoup
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import (
+    QAbstractItemView,
+    QCheckBox,
+    QFormLayout,
+    QHBoxLayout,
+    QHeaderView,
+    QLabel,
+    QLineEdit,
+    QMessageBox,
+    QPushButton,
+    QSplitter,
+    QTableWidgetItem,
+    QTabWidget,
+    QTextEdit,
+    QVBoxLayout,
+    QWidget,
+)
+
+from models.supplier import Supplier
 from ui.pages.base_page import BasePage
-from ui.widgets.base_widgets import EnhancedTable, TableFilterWidget, add_help_to_layout
+from ui.widgets.base_widgets import EnhancedTable, add_help_to_layout
 from ui.workers.worker_manager import WorkerManager
+
 
 class SuppliersPage(BasePage):
     def __init__(self, repository):
@@ -214,7 +230,7 @@ class SuppliersPage(BasePage):
             
             self.table.setSortingEnabled(True)
         except Exception as e:
-            self.logger.error(f"Error in _on_suppliers_loaded: {e}")
+            self.logger.error("Error in _on_suppliers_loaded: %s", e)
         finally:
             self.table.setUpdatesEnabled(True)
             self.table.blockSignals(False)
@@ -431,7 +447,7 @@ class SuppliersPage(BasePage):
                     if link and link.get("href"):
                         results.append(f"✓ Product URL extracted: {link.get('href')[:50]}...")
                     else:
-                        results.append(f"✗ Failed: Product URL not found in/near title.")
+                        results.append("✗ Failed: Product URL not found in/near title.")
                 else:
                     results.append(f"✗ Failed: No products found with selector '{selectors['Title']}'")
             else:
@@ -466,7 +482,7 @@ class SuppliersPage(BasePage):
             return "\n".join(results)
             
         except Exception as e:
-            return f"✗ Test Failed: {str(e)}"
+            return f"✗ Test Failed: {e!s}"
 
     def _on_test_finished(self, output):
         self.test_results.append(output)

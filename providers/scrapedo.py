@@ -1,8 +1,9 @@
-import requests
-import urllib.parse
 import logging
 import time
 import traceback
+import urllib.parse
+
+import requests
 
 from config import SCRAPE_DO_TOKEN
 from ui.debug.debug_manager import DebugManager

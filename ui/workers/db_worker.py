@@ -1,6 +1,6 @@
-from PySide6.QtCore import QRunnable, Signal, QObject
-import traceback
-import logging
+
+from PySide6.QtCore import QObject, QRunnable, Signal
+
 
 class WorkerSignals(QObject):
     """

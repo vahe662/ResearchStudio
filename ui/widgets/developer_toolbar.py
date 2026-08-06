@@ -1,9 +1,9 @@
-from PySide6.QtWidgets import QToolBar, QMessageBox, QApplication
-from PySide6.QtGui import QAction
-from ui.instrumentation import Instrumentation
 import gc
-import threading
-import os
+
+from PySide6.QtWidgets import QMessageBox, QToolBar
+
+from ui.instrumentation import Instrumentation
+
 
 class DeveloperToolbar(QToolBar):
     def __init__(self, main_window, parent=None):
@@ -30,7 +30,6 @@ class DeveloperToolbar(QToolBar):
             QMessageBox.information(self, "Health Check", "All systems operational.")
 
     def memory_snapshot(self):
-        import gc
         gc.collect()
         from PySide6.QtCore import QObject
         qobjects = sum(1 for obj in gc.get_objects() if isinstance(obj, QObject))

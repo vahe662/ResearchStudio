@@ -1,14 +1,13 @@
-import unittest
 import os
-import sqlite3
-from database.database import create_database, DATABASE
+import unittest
+
 import database.database
-from database.listing_repository import ListingRepository
-from database.supplier_repository import SupplierRepository
-from database.ingredient_repository import IngredientRepository
-from analysis.market_analyzer import MarketAnalyzer
 from analysis.ingredient_analyzer import IngredientAnalyzer
+from analysis.market_analyzer import MarketAnalyzer
+from database.database import create_database
+from database.listing_repository import ListingRepository
 from etsy_models.listing import Listing
+
 
 class TestIntegration(unittest.TestCase):
     @classmethod

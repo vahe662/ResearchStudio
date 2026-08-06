@@ -1,11 +1,11 @@
 from PySide6.QtCore import Signal
 from PySide6.QtWidgets import (
-    QWidget,
+    QHBoxLayout,
     QLabel,
     QLineEdit,
     QPushButton,
     QSpinBox,
-    QHBoxLayout,
+    QWidget,
 )
 
 

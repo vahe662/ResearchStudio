@@ -1,5 +1,4 @@
 from dataclasses import dataclass
-from typing import Optional
 
 
 @dataclass
@@ -10,24 +9,24 @@ class IngredientProduct:
 
     # Ingredient
     name: str = ""
-    inci: Optional[str] = None
-    category: Optional[str] = None
+    inci: str | None = None
+    category: str | None = None
 
     # Product Information
-    description: Optional[str] = None
-    usage: Optional[str] = None
-    benefits: Optional[str] = None
+    description: str | None = None
+    usage: str | None = None
+    benefits: str | None = None
 
     # Specifications
-    shelf_life: Optional[str] = None
-    country_of_origin: Optional[str] = None
-    usage_rate: Optional[str] = None
+    shelf_life: str | None = None
+    country_of_origin: str | None = None
+    usage_rate: str | None = None
 
     # URLs
     product_url: str = ""
-    image_url: Optional[str] = None
+    image_url: str | None = None
 
     # Price
-    price: Optional[float] = None
-    currency: Optional[str] = None
-    package_size: Optional[str] = None
+    price: float | None = None
+    currency: str | None = None
+    package_size: str | None = None

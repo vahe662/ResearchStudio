@@ -1,7 +1,7 @@
-import requests
-from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 
+import requests
+from bs4 import BeautifulSoup
 
 from database.database import create_database
 from database.ingredient_repository import IngredientRepository

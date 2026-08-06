@@ -1,4 +1,3 @@
-import sqlite3
 
 class SearchMixin:
     def _build_where_clause(self, search_text: str, fields: list[str]) -> tuple[str, list]:

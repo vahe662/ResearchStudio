@@ -1,17 +1,18 @@
 from PySide6.QtWidgets import (
-    QWidget,
-    QLabel,
-    QPushButton,
-    QLineEdit,
-    QSpinBox,
-    QVBoxLayout,
     QHBoxLayout,
+    QLabel,
+    QLineEdit,
+    QPushButton,
+    QSpinBox,
     QSplitter,
+    QVBoxLayout,
 )
+
 from ui.pages.base_page import BasePage
 from ui.widgets.base_widgets import add_help_to_layout
-from ui.widgets.results_table import ResultsTable
 from ui.widgets.listing_details_panel import ListingDetailsPanel
+from ui.widgets.results_table import ResultsTable
+
 
 class EtsySearchPage(BasePage):
     def __init__(self):

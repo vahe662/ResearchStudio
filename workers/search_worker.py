@@ -1,6 +1,8 @@
 import logging
 import threading
-from PySide6.QtCore import QObject, Signal, QRunnable
+
+from PySide6.QtCore import QObject, QRunnable, Signal
+
 from ui.debug.debug_manager import DebugManager
 
 

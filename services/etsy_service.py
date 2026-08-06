@@ -1,22 +1,20 @@
-from analysis.filter_engine import FilterEngine
-from analysis.keyword_analyzer import KeywordAnalyzer
-
-from providers.mock_provider import MockProvider
-from providers.scrapedo import ScrapeDoProvider
-
-from parsers.etsy_search import EtsySearchParser
-from parsers.etsy_hydration_parser import EtsyHydrationParser
-from scraper.etsy_hydration import EtsyHydrationScraper
-from merge_engine import MergeEngine
-
-from database.listing_repository import ListingRepository
-from database.database import DATABASE
-from database.blacklist_repository import BlacklistRepository
 import logging
 import time
 import traceback
-from ui.utils import SCRAPER_SIGNALS
+
+from analysis.filter_engine import FilterEngine
+from analysis.keyword_analyzer import KeywordAnalyzer
+from database.blacklist_repository import BlacklistRepository
+from database.database import DATABASE
+from database.listing_repository import ListingRepository
+from merge_engine import MergeEngine
+from parsers.etsy_hydration_parser import EtsyHydrationParser
+from parsers.etsy_search import EtsySearchParser
+from providers.mock_provider import MockProvider
+from providers.scrapedo import ScrapeDoProvider
+from scraper.etsy_hydration import EtsyHydrationScraper
 from ui.instrumentation import Instrumentation
+from ui.utils import SCRAPER_SIGNALS
 
 logger = logging.getLogger(__name__)
 
@@ -187,7 +185,6 @@ class EtsyService:
                     logger.info(f"Early stop triggered: {consecutive_no_new} consecutive pages with no new rendered listings.")
                     # break # Commenting out break to ensure we get all requested pages
                     # The user wants ~1000 listings, so let's be less aggressive with stopping.
-                    pass
 
             except Exception as e:
                 logger.exception(f"Unexpected error on discovery page {p}: {e}")
@@ -292,9 +289,12 @@ class EtsyService:
 
     # ----------------------------------------------------
     # Listing Details
-    # ----------------------------------------------------
+    # ---------------------------------------------------
+
+
 
     def get_listing_details(self, listing, keyword=None, commit=True):
+
 
         print("STEP 1:", listing.listing_id)
 
@@ -314,14 +314,29 @@ class EtsyService:
         print("STEP 2: before scrape")
 
         details = scraper.scrape(listing_url, listing_id=listing_id)
+        print(">>> get_listing_details() CALLED", listing_id)
+
+        logger.info(
+            "Listing %s returned keys: %s",
+            listing_id,
+            sorted(details.keys()) if details else "NONE",
+        )
+
+        if details:
+            logger.info(
+                "title=%r shop=%r price=%r rating=%r reviews=%r",
+                details.get("title"),
+                details.get("shop"),
+                details.get("price"),
+                details.get("rating"),
+                details.get("review_count"),
+            )
 
         print("STEP 3: after scrape")
 
         if details is None:
-            print("STEP 4: details is None")
             return None
 
-        # Update the listing object with the scraped details
         for key, value in details.items():
             if hasattr(listing, key):
                 setattr(listing, key, value)

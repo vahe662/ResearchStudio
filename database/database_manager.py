@@ -1,7 +1,7 @@
-import sqlite3
-import shutil
-import os
 import logging
+import os
+import shutil
+import sqlite3
 from datetime import datetime
 
 logger = logging.getLogger(__name__)

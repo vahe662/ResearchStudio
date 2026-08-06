@@ -8,9 +8,9 @@ if BASE_DIR not in sys.path:
     sys.path.append(BASE_DIR)
 
 from database.listing_repository import ListingRepository
-from scraper.etsy_hydration import EtsyHydrationScraper
 from parsers.etsy_hydration_parser import EtsyHydrationParser
 from providers.scrapedo import ScrapeDoProvider
+from scraper.etsy_hydration import EtsyHydrationScraper
 
 # Import DATABASE constant if available, else use default
 try:

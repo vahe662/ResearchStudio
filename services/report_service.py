@@ -1,7 +1,6 @@
 import csv
 import html
 import zipfile
-from pathlib import Path
 
 
 class ReportService:
@@ -35,7 +34,7 @@ class ReportService:
 
     def export_pdf(self, path):
         from PySide6.QtCore import QRectF
-        from PySide6.QtGui import QFont, QPageSize, QPdfWriter, QPainter
+        from PySide6.QtGui import QFont, QPageSize, QPainter, QPdfWriter
         writer = QPdfWriter(path); writer.setPageSize(QPageSize(QPageSize.A4)); writer.setResolution(96)
         painter = QPainter(writer); painter.setFont(QFont("Arial", 12))
         y = 50; painter.drawText(40, y, "Research Studio Listing Report"); y += 30

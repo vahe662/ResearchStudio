@@ -1,40 +1,40 @@
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime
-from typing import Optional
+
 
 @dataclass
 class Supplier:
-    id: Optional[int] = None
+    id: int | None = None
     name: str = ""
-    website: Optional[str] = None
-    country: Optional[str] = None
-    currency: Optional[str] = "USD"
-    category: Optional[str] = None
+    website: str | None = None
+    country: str | None = None
+    currency: str | None = "USD"
+    category: str | None = None
     enabled: bool = True
-    search_url_template: Optional[str] = None
-    product_url_pattern: Optional[str] = None
-    notes: Optional[str] = None
+    search_url_template: str | None = None
+    product_url_pattern: str | None = None
+    notes: str | None = None
     
     # Extraction Rules
-    title_selector: Optional[str] = None
-    price_selector: Optional[str] = None
-    description_selector: Optional[str] = None
-    image_selector: Optional[str] = None
-    sku_selector: Optional[str] = None
-    ingredient_selector: Optional[str] = None
-    material_selector: Optional[str] = None
-    pagination_selector: Optional[str] = None
-    next_page_selector: Optional[str] = None
+    title_selector: str | None = None
+    price_selector: str | None = None
+    description_selector: str | None = None
+    image_selector: str | None = None
+    sku_selector: str | None = None
+    ingredient_selector: str | None = None
+    material_selector: str | None = None
+    pagination_selector: str | None = None
+    next_page_selector: str | None = None
     
     # Health
-    status: Optional[str] = "Unknown"
-    last_test: Optional[datetime] = None
-    response_time: Optional[float] = None
-    products_found: Optional[int] = 0
-    error_log: Optional[str] = None
+    status: str | None = "Unknown"
+    last_test: datetime | None = None
+    response_time: float | None = None
+    products_found: int | None = 0
+    error_log: str | None = None
     
-    created_at: Optional[datetime] = None
-    updated_at: Optional[datetime] = None
+    created_at: datetime | None = None
+    updated_at: datetime | None = None
 
     @classmethod
     def from_row(cls, row):

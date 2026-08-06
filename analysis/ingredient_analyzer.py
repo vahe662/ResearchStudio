@@ -1,9 +1,6 @@
 import logging
-import json
 import time
-from collections import Counter
-from typing import Dict, Any, List
-from analysis.ingredient_database import INGREDIENTS
+
 from analysis.analysis_result import AnalysisResult
 
 LOGGER = logging.getLogger(__name__)

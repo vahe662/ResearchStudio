@@ -1,16 +1,15 @@
 import sqlite3
-import json
-import logging
-from etsy_models.listing import Listing
-from analysis.ingredient_extractor import IngredientExtractor
 
-from database.repository_base import BaseRepository
-from database.mixins.crud_mixin import CrudMixin
+from analysis.ingredient_extractor import IngredientExtractor
 from database.mixins.analytics_mixin import AnalyticsMixin
-from database.mixins.ingredient_mixin import IngredientMixin
-from database.mixins.formula_mixin import FormulaMixin
+from database.mixins.crud_mixin import CrudMixin
 from database.mixins.extraction_mixin import ExtractionMixin
+from database.mixins.formula_mixin import FormulaMixin
+from database.mixins.ingredient_mixin import IngredientMixin
 from database.mixins.search_mixin import SearchMixin
+from database.repository_base import BaseRepository
+from etsy_models.listing import Listing
+
 
 class ListingRepository(
     BaseRepository,
