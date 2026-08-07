@@ -454,8 +454,14 @@ class MainWindow(QMainWindow):
             elif 0 <= row < len(self.products):
                 # Fallback to row index if no ID provided (should not happen with new loader)
                 listing = self.products[row]
-            
+
             if not listing:
+                logging.warning(
+                    "update_listing(): LISTING NOT FOUND | row=%s | listing_id=%s | total=%s",
+                    row,
+                    target_id,
+                    len(self.products),
+                )
                 return
 
             # Update Progress Bar during detail loading phase (50% to 100%)
@@ -692,13 +698,6 @@ class MainWindow(QMainWindow):
     def closeEvent(self, event):
         self.settings_service.save_window_state(self.saveGeometry(), self.saveState())
         super().closeEvent(event)
-
-
-
-
-
-
-
     def toggle_developer_mode(self, enabled):
         Instrumentation.DEVELOPER_MODE = enabled
         self.settings_service.set_developer_mode(enabled)

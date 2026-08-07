@@ -355,13 +355,13 @@
     },
     "long-lasting": {
         "name": "Long-lasting",
-        "count": 9,
+        "count": 10,
         "approved": false,
         "ignored": false
     },
     "eco-friendly": {
         "name": "Eco-friendly",
-        "count": 30,
+        "count": 31,
         "approved": false,
         "ignored": false
     },
@@ -2665,7 +2665,7 @@
     },
     "vegetable dyed with mediterranean sea clay": {
         "name": "Vegetable dyed with Mediterranean Sea Clay",
-        "count": 8,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
@@ -4081,7 +4081,7 @@
     },
     "prop 65 list": {
         "name": "Prop 65 list",
-        "count": 8,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
@@ -5203,7 +5203,7 @@
     },
     "phthalate-free fragrances": {
         "name": "Phthalate-free fragrances",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -5281,7 +5281,7 @@
     },
     "full set ranges from 5-7oz": {
         "name": "Full set ranges from 5-7oz",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -5461,19 +5461,19 @@
     },
     "handmade natural mens body soap 4oz": {
         "name": "Handmade Natural Mens Body Soap 4oz",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "long-lasting 4 oz bar": {
         "name": "Long-lasting 4 oz bar",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "movie-inspired gifts": {
         "name": "Movie-inspired gifts",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -5509,7 +5509,7 @@
     },
     "fragrance oil, ground coffee, ultra-fine pumice": {
         "name": "Fragrance Oil, Ground Coffee, Ultra-Fine Pumice",
-        "count": 5,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -5815,7 +5815,7 @@
     },
     "auson company, shea butter": {
         "name": "Auson Company, Shea Butter",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6373,7 +6373,7 @@
     },
     "arrives in 3-5 business days": {
         "name": "Arrives in 3-5 business days",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -6661,7 +6661,7 @@
     },
     "essential and skin-safe fragrance oil blend": {
         "name": "Essential and Skin-Safe Fragrance Oil Blend",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6805,13 +6805,13 @@
     },
     "size - box dimensions - 3": {
         "name": "SIZE - Box Dimensions - 3",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "soap dimensions - 1": {
         "name": "Soap Dimensions - 1",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8845,7 +8845,7 @@
     },
     "southern france, combined with 72": {
         "name": "Southern France, combined with 72",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -9565,7 +9565,7 @@
     },
     "etidronate, fragrance, mica powder": {
         "name": "Etidronate, Fragrance, Mica Powder",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -12715,7 +12715,7 @@
     },
     "learn more at p65warnings": {
         "name": "Learn more at P65Warnings",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -12865,6 +12865,48 @@
     },
     "organic unrefined coconut oil": {
         "name": "Organic Unrefined Coconut Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "clay, mica, fragrance": {
+        "name": "Clay, Mica, Fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "olympus emporium uses safe 100": {
+        "name": "Olympus Emporium uses safe 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "ships in 2 business days": {
+        "name": "SHIPS IN 2 BUSINESS DAYS",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "three 4": {
+        "name": "Three 4",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "made in vt, 100": {
+        "name": "Made in VT, 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "each soap is appropriately 1": {
+        "name": "Each soap is appropriately 1",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "alcohol -91": {
+        "name": "Alcohol -91",
         "count": 1,
         "approved": false,
         "ignored": false

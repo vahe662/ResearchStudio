@@ -1,7 +1,3 @@
-Library
-/
-etsy_listing(20260806 - 032
-959).py
 
 import json
 import logging
