@@ -55,25 +55,25 @@
     },
     "grapeseed oil": {
         "name": "Grapeseed Oil",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "hemp seed oil": {
         "name": "Hemp Seed Oil",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "full 8 oz bottle": {
         "name": "Full 8 OZ Bottle",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "easy flip-top dispenser": {
         "name": "Easy Flip-Top Dispenser",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -163,7 +163,7 @@
     },
     "the bars are approximately 3": {
         "name": "The bars are approximately 3",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -205,7 +205,7 @@
     },
     "castor oil": {
         "name": "Castor Oil",
-        "count": 48,
+        "count": 43,
         "approved": false,
         "ignored": false
     },
@@ -307,19 +307,19 @@
     },
     "olive oil": {
         "name": "Olive Oil",
-        "count": 75,
+        "count": 61,
         "approved": false,
         "ignored": false
     },
     "rosemary essential oil": {
         "name": "Rosemary Essential Oil",
-        "count": 15,
+        "count": 14,
         "approved": false,
         "ignored": false
     },
     "frankincense essential oil": {
         "name": "Frankincense Essential Oil",
-        "count": 7,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -331,7 +331,7 @@
     },
     "tea tree essential oil": {
         "name": "Tea Tree Essential Oil",
-        "count": 6,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -355,13 +355,13 @@
     },
     "long-lasting": {
         "name": "Long-lasting",
-        "count": 10,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
     "eco-friendly": {
         "name": "Eco-friendly",
-        "count": 31,
+        "count": 28,
         "approved": false,
         "ignored": false
     },
@@ -397,7 +397,7 @@
     },
     "eco-friendly and sustainable": {
         "name": "Eco-friendly and sustainable",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -481,7 +481,7 @@
     },
     "kaolin clay": {
         "name": "Kaolin Clay",
-        "count": 16,
+        "count": 12,
         "approved": false,
         "ignored": false
     },
@@ -493,7 +493,7 @@
     },
     "palm-free": {
         "name": "Palm-free",
-        "count": 64,
+        "count": 55,
         "approved": false,
         "ignored": false
     },
@@ -559,7 +559,7 @@
     },
     "sea salt": {
         "name": "Sea salt",
-        "count": 34,
+        "count": 30,
         "approved": false,
         "ignored": false
     },
@@ -619,7 +619,7 @@
     },
     "cetearyl alcohol, behentrimonium methosulfate, cocoa butter": {
         "name": "Cetearyl Alcohol, Behentrimonium Methosulfate, Cocoa Butter",
-        "count": 12,
+        "count": 11,
         "approved": false,
         "ignored": false
     },
@@ -649,7 +649,7 @@
     },
     "cruelty-free": {
         "name": "Cruelty-Free",
-        "count": 39,
+        "count": 23,
         "approved": false,
         "ignored": false
     },
@@ -745,7 +745,7 @@
     },
     "essential oil": {
         "name": "Essential oil",
-        "count": 32,
+        "count": 30,
         "approved": false,
         "ignored": false
     },
@@ -775,7 +775,7 @@
     },
     "lavender essential oil": {
         "name": "Lavender Essential Oil",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -835,13 +835,13 @@
     },
     "avocado oil": {
         "name": "Avocado Oil",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "deep conditioning vitamin-rich oil": {
         "name": "Deep conditioning vitamin-rich oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -913,13 +913,13 @@
     },
     "e, d-panthenol(vt": {
         "name": "E, D-Panthenol(Vt",
-        "count": 28,
+        "count": 26,
         "approved": false,
         "ignored": false
     },
     "vitamin e, e-panthenol (vt": {
         "name": "Vitamin E, E-panthenol (Vt",
-        "count": 56,
+        "count": 52,
         "approved": false,
         "ignored": false
     },
@@ -949,7 +949,7 @@
     },
     "french green clay": {
         "name": "French green clay",
-        "count": 12,
+        "count": 11,
         "approved": false,
         "ignored": false
     },
@@ -1015,7 +1015,7 @@
     },
     "ter, lye, fragrance or essential oil": {
         "name": "TER, LYE, FRAGRANCE or ESSENTIAL OIL",
-        "count": 20,
+        "count": 19,
         "approved": false,
         "ignored": false
     },
@@ -1081,7 +1081,7 @@
     },
     "sles, parabens, formaldehydes, formaldehyde-releasing agents": {
         "name": "SLES, Parabens, Formaldehydes, Formaldehyde-releasing agents",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1093,19 +1093,19 @@
     },
     "each bar weighs approximately 4 oz": {
         "name": "Each bar weighs approximately 4 oz",
-        "count": 12,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
     "soft, sweet feminine fragrance": {
         "name": "Soft, sweet feminine fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "neem, fragrance, silk protein, sunflower extract": {
         "name": "Neem, Fragrance, Silk Protein, Sunflower Extract",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1117,25 +1117,25 @@
     },
     "silk protein": {
         "name": "Silk Protein",
-        "count": 11,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
     "organic coconut oil": {
         "name": "Organic Coconut oil",
-        "count": 133,
+        "count": 115,
         "approved": false,
         "ignored": false
     },
     "water-free formula": {
         "name": "Water-free formula",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "plastic-free alternative": {
         "name": "Plastic-free alternative",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -1153,7 +1153,7 @@
     },
     "each bar/puk is approximately 2": {
         "name": "Each Bar/puk is approximately 2",
-        "count": 6,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -1165,13 +1165,13 @@
     },
     "turmeric) root extract": {
         "name": "Turmeric) Root Extract",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "curcuma longa (turmeric) root extract": {
         "name": "Curcuma Longa (Turmeric) Root Extract",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1285,7 +1285,7 @@
     },
     "high in vitamin b7 (biotin)": {
         "name": "High in vitamin B7 (biotin)",
-        "count": 6,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -1309,7 +1309,7 @@
     },
     "each bar weighs approximately 4oz": {
         "name": "Each bar weighs approximately 4oz",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1339,7 +1339,7 @@
     },
     "convenient and travel-friendly": {
         "name": "Convenient and Travel-Friendly",
-        "count": 23,
+        "count": 18,
         "approved": false,
         "ignored": false
     },
@@ -1351,7 +1351,7 @@
     },
     "b-5), oat protein, silk": {
         "name": "B-5), Oat Protein, Silk",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1387,7 +1387,7 @@
     },
     "sweet almond oil": {
         "name": "Sweet Almond Oil",
-        "count": 10,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -1417,7 +1417,7 @@
     },
     "h balanced, natural, 100": {
         "name": "H balanced, natural, 100",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -1513,7 +1513,7 @@
     },
     "bottle-free, zero waste": {
         "name": "Bottle-free, zero waste",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -1615,7 +1615,7 @@
     },
     "essential oil (eo), citric acid": {
         "name": "Essential oil (EO), Citric acid",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -1627,7 +1627,7 @@
     },
     "btms 50 and 25": {
         "name": "BTMS 50 and 25",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -1747,31 +1747,31 @@
     },
     "sold in sets of 8": {
         "name": "Sold in sets of 8",
-        "count": 12,
+        "count": 11,
         "approved": false,
         "ignored": false
     },
     "individually shrink-wrapped": {
         "name": "Individually shrink-wrapped",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "saponified oils (organic palm oil": {
         "name": "Saponified Oils (Organic Palm Oil",
-        "count": 79,
+        "count": 63,
         "approved": false,
         "ignored": false
     },
     "iron oxide": {
         "name": "Iron Oxide",
-        "count": 19,
+        "count": 15,
         "approved": false,
         "ignored": false
     },
     "fair trade, sustainable-palm done right": {
         "name": "Fair Trade, Sustainable-Palm Done Right",
-        "count": 82,
+        "count": 74,
         "approved": false,
         "ignored": false
     },
@@ -1783,7 +1783,7 @@
     },
     "oil), poppy seeds, spirulina powder": {
         "name": "Oil), Poppy Seeds, Spirulina Powder",
-        "count": 13,
+        "count": 12,
         "approved": false,
         "ignored": false
     },
@@ -1969,7 +1969,7 @@
     },
     "water, sodium hydroxide": {
         "name": "Water, Sodium Hydroxide",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -1987,43 +1987,43 @@
     },
     "coconut-free handmade soap": {
         "name": "Coconut-free handmade soap",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "phthalate & sulfate-free fragrances": {
         "name": "Phthalate & sulfate-free fragrances",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "large 5/5": {
         "name": "Large 5/5",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "we are a 5-star rated shop": {
         "name": "We are a 5-star rated shop",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "ships in 1 business day": {
         "name": "Ships in 1 business day",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "family-owned business since 2018": {
         "name": "Family-owned business since 2018",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "rosemary extract": {
         "name": "Rosemary Extract",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -2047,7 +2047,7 @@
     },
     "mango butter": {
         "name": "Mango Butter",
-        "count": 21,
+        "count": 20,
         "approved": false,
         "ignored": false
     },
@@ -2065,7 +2065,7 @@
     },
     "organic shea butter": {
         "name": "Organic Shea Butter",
-        "count": 51,
+        "count": 50,
         "approved": false,
         "ignored": false
     },
@@ -2113,13 +2113,13 @@
     },
     "rspo-certified palm oil, and kaolin clay": {
         "name": "RSPO-certified palm oil, and kaolin clay",
-        "count": 9,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "coconut oil, beef tallow, sodium hydroxide": {
         "name": "Coconut Oil, Beef Tallow, Sodium Hydroxide",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2131,7 +2131,7 @@
     },
     "pure olive oil": {
         "name": "Pure Olive Oil",
-        "count": 10,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -2173,13 +2173,13 @@
     },
     "chemical, paraben, and preservative-free": {
         "name": "Chemical, paraben, and preservative-free",
-        "count": 23,
+        "count": 13,
         "approved": false,
         "ignored": false
     },
     "vegan-friendly": {
         "name": "Vegan-Friendly",
-        "count": 23,
+        "count": 13,
         "approved": false,
         "ignored": false
     },
@@ -2263,37 +2263,37 @@
     },
     "oatmeal, fragrance": {
         "name": "Oatmeal, Fragrance",
-        "count": 6,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "rose petals, ground oatmeal, fragrance": {
         "name": "Rose Petals, Ground Oatmeal, Fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "milk, ground oatmeal, rose petals, fragrance": {
         "name": "Milk, Ground Oatmeal, Rose Petals, Fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "peel, fragrance": {
         "name": "Peel, Fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "oil, ground oatmeal, fragrance": {
         "name": "Oil, Ground Oatmeal, Fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "leaves, sea salt, ground oatmeal, fragrance": {
         "name": "Leaves, Sea Salt, Ground Oatmeal, Fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2317,7 +2317,7 @@
     },
     "paraben-free": {
         "name": "Paraben-Free",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -2329,7 +2329,7 @@
     },
     "almond oil": {
         "name": "Almond Oil",
-        "count": 6,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -2377,25 +2377,25 @@
     },
     "we are proud to be cruelty-free": {
         "name": "We are proud to be cruelty-free",
-        "count": 33,
+        "count": 27,
         "approved": false,
         "ignored": false
     },
     "extra virgin olive oil": {
         "name": "Extra Virgin Olive Oil",
-        "count": 7,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
     "rice bran oil": {
         "name": "Rice Bran Oil",
-        "count": 7,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "wax, green clay": {
         "name": "Wax, Green Clay",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2425,19 +2425,19 @@
     },
     "blue-ocean, cream-lavender, pink-rose, yellow-lemon, white-ja": {
         "name": "Blue-Ocean, Cream-Lavender, Pink-Rose, Yellow-Lemon, White-Ja",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "eco-friendly gift packaging": {
         "name": "Eco-Friendly Gift Packaging",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "preparation time is around 2": {
         "name": "Preparation time is around 2",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -2461,7 +2461,7 @@
     },
     "sunflower oil": {
         "name": "Sunflower Oil",
-        "count": 10,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -2605,7 +2605,7 @@
     },
     "fragrance oil blend (lemongrass essential oil": {
         "name": "Fragrance Oil Blend (Lemongrass Essential Oil",
-        "count": 10,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -2641,7 +2641,7 @@
     },
     "sodium lactate": {
         "name": "Sodium Lactate",
-        "count": 8,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -2653,7 +2653,7 @@
     },
     "random soaps in bundles of 10": {
         "name": "Random soaps in bundles of 10",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -2665,7 +2665,7 @@
     },
     "vegetable dyed with mediterranean sea clay": {
         "name": "Vegetable dyed with Mediterranean Sea Clay",
-        "count": 9,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -2707,7 +2707,7 @@
     },
     "raw goat milk (fof), 100": {
         "name": "Raw goat milk (FOF), 100",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2737,7 +2737,7 @@
     },
     "each soap measures 2": {
         "name": "Each soap measures 2",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2785,7 +2785,7 @@
     },
     "oat protein": {
         "name": "Oat Protein",
-        "count": 8,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -2839,19 +2839,19 @@
     },
     "they are 1 1/4 inches": {
         "name": "They are 1 1/4 inches",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "they are 1 1/2 inches": {
         "name": "They are 1 1/2 inches",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "the set includes 14 soaps": {
         "name": "The set includes 14 soaps",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2875,25 +2875,25 @@
     },
     "ocean-inspired design": {
         "name": "Ocean-inspired design",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "fresh high tide fragrance": {
         "name": "Fresh High Tide fragrance",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "organic sunflower oil": {
         "name": "Organic Sunflower Oil",
-        "count": 24,
+        "count": 20,
         "approved": false,
         "ignored": false
     },
     "oil, and geranium essential oil": {
         "name": "Oil, and Geranium Essential Oil",
-        "count": 6,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -2911,13 +2911,13 @@
     },
     "soap measures 2 1/2&quot": {
         "name": "Soap measures 2 1/2&quot",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "each bar weighs 1oz approx": {
         "name": "Each bar weighs 1oz approx",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3115,7 +3115,7 @@
     },
     "oil, clary sage essential oil": {
         "name": "Oil, Clary Sage Essential Oil",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3145,13 +3145,13 @@
     },
     "proposition 65 regulations": {
         "name": "Proposition 65 regulations",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "multi-hair-type friendly": {
         "name": "Multi-hair-type friendly",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3283,19 +3283,19 @@
     },
     "himalayan pink salt": {
         "name": "Himalayan Pink Salt",
-        "count": 7,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "tussah silk (cruelty-free)": {
         "name": "Tussah Silk (cruelty-free)",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "saponified 100": {
         "name": "Saponified 100",
-        "count": 4,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3343,19 +3343,19 @@
     },
     "long-lasting & effective": {
         "name": "Long-Lasting & Effective",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "a compact 3": {
         "name": "A compact 3",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "eco-friendly & plastic-free": {
         "name": "Eco-Friendly & Plastic-Free",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -3391,7 +3391,7 @@
     },
     "this listing is for one 0": {
         "name": "This listing is for one 0",
-        "count": 6,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -3415,13 +3415,13 @@
     },
     "plastic-free & eco-friendly": {
         "name": "Plastic-Free & Eco-Friendly",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "sls-free, paraben-free, & silicone-free, no chemicals": {
         "name": "SLS-Free, Paraben-Free, & Silicone-Free, No chemicals",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -3463,19 +3463,19 @@
     },
     "orange therapeutic grade essential oil": {
         "name": "Orange Therapeutic Grade Essential Oil",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "plant extracts & natural essential oil": {
         "name": "Plant Extracts & Natural Essential Oil",
-        "count": 7,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "oils natural fragrance": {
         "name": "Oils Natural Fragrance",
-        "count": 7,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -3523,7 +3523,7 @@
     },
     "essential oil, citric acid": {
         "name": "Essential Oil, Citric Acid",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -3577,7 +3577,7 @@
     },
     "pro-vitamin b5), fragrance, mica": {
         "name": "Pro-Vitamin B5), fragrance, Mica",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -3613,7 +3613,7 @@
     },
     "i charge for my high-end shampoo": {
         "name": "I charge for my high-end shampoo",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3637,13 +3637,13 @@
     },
     "tea tree oil, lime oil": {
         "name": "Tea Tree Oil, Lime Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "lime oil": {
         "name": "Lime Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -3685,7 +3685,7 @@
     },
     "these are lemon fragrance": {
         "name": "These are Lemon Fragrance",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -3709,13 +3709,13 @@
     },
     "patchouli essential oil": {
         "name": "Patchouli essential oil",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "perfect for color-treated hair, it": {
         "name": "Perfect for color-treated hair, it",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -3727,7 +3727,7 @@
     },
     "kalahari melon seed oil": {
         "name": "Kalahari Melon Seed oil",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3781,13 +3781,13 @@
     },
     "no synthetic fragrance": {
         "name": "No synthetic fragrance",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "vegan & cruelty-free": {
         "name": "Vegan & Cruelty-Free",
-        "count": 8,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -3859,13 +3859,13 @@
     },
     "vegan & palm-free": {
         "name": "Vegan & palm-free",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "grass-fed beef tallow": {
         "name": "Grass-Fed Beef Tallow",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3925,43 +3925,43 @@
     },
     "moringa powder": {
         "name": "Moringa powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "wheatgrass powder": {
         "name": "Wheatgrass Powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "calamine powder": {
         "name": "Calamine powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "pumpkin powder": {
         "name": "Pumpkin Powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "avocado & chlorella powder": {
         "name": "Avocado & Chlorella Powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "milk and organic colloidal oatmeal powder": {
         "name": "Milk and organic Colloidal Oatmeal Powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "paprika powder": {
         "name": "Paprika Powder",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -3973,7 +3973,7 @@
     },
     "rose essential oil": {
         "name": "Rose Essential Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -4021,7 +4021,7 @@
     },
     "long-lasting scent throw": {
         "name": "Long-lasting scent throw",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -4057,7 +4057,7 @@
     },
     "no palm oil": {
         "name": "No Palm Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -4075,13 +4075,13 @@
     },
     "proposition 65 list": {
         "name": "Proposition 65 list",
-        "count": 8,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "prop 65 list": {
         "name": "Prop 65 list",
-        "count": 9,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -4093,7 +4093,7 @@
     },
     "mica color, eco-friendly glitter": {
         "name": "Mica color, Eco-friendly glitter",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -4111,115 +4111,115 @@
     },
     "citrus aurantium dulcis peel oil": {
         "name": "Citrus Aurantium Dulcis Peel Oil",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "citrus aurantifolia peel oil": {
         "name": "Citrus Aurantifolia Peel Oil",
-        "count": 10,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "theobroma cacao seed powder": {
         "name": "Theobroma Cacao Seed Powder",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "coffea arabica seed powder": {
         "name": "Coffea Arabica Seed Powder",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "ci 77492": {
         "name": "CI 77492",
-        "count": 11,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "occurs naturally in essential oil": {
         "name": "Occurs naturally in essential oil",
-        "count": 39,
+        "count": 23,
         "approved": false,
         "ignored": false
     },
     "mentha piperita oil": {
         "name": "Mentha Piperita Oil",
-        "count": 10,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "mentha viridis leaf oil": {
         "name": "Mentha Viridis Leaf Oil",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "ci 77007": {
         "name": "CI 77007",
-        "count": 11,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "melaleuca alternifolia leaf oil": {
         "name": "Melaleuca Alternifolia Leaf Oil",
-        "count": 9,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "eucalyptus globulus leaf oil": {
         "name": "Eucalyptus Globulus Leaf Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "ci77007": {
         "name": "CI77007",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "ci 77288": {
         "name": "CI 77288",
-        "count": 6,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "lavandula angustifolia oil": {
         "name": "Lavandula Angustifolia Oil",
-        "count": 11,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "neroli light oil": {
         "name": "Neroli Light Oil",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "rosmarinus officinalis leaf oil": {
         "name": "Rosmarinus Officinalis Leaf Oil",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "citrus limon peel oil": {
         "name": "Citrus Limon Peel Oil",
-        "count": 6,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "pelargonium roseum leaf oil": {
         "name": "Pelargonium Roseum Leaf Oil",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "ci 77491": {
         "name": "CI 77491",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -4267,7 +4267,7 @@
     },
     "we use 20": {
         "name": "We use 20",
-        "count": 6,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -4321,7 +4321,7 @@
     },
     "b1, b6, b12, and e": {
         "name": "B1, B6, B12, and E",
-        "count": 11,
+        "count": 10,
         "approved": false,
         "ignored": false
     },
@@ -4369,7 +4369,7 @@
     },
     "fair trade, sustainable-palm done": {
         "name": "Fair Trade, Sustainable-Palm Done",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -4381,7 +4381,7 @@
     },
     "cotton fragrance": {
         "name": "Cotton fragrance",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -4489,7 +4489,7 @@
     },
     "butter, kojic acid": {
         "name": "Butter, Kojic acid",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -4507,7 +4507,7 @@
     },
     "oil, vitamin e, shea butter": {
         "name": "Oil, Vitamin E, Shea Butter",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -4579,7 +4579,7 @@
     },
     "cocos nucifera (coconut) oil": {
         "name": "Cocos Nucifera (Coconut) Oil",
-        "count": 8,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -4591,7 +4591,7 @@
     },
     "butyrospermum parkii (shea) butter": {
         "name": "Butyrospermum Parkii (Shea) Butter",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -4831,25 +4831,25 @@
     },
     "fragrance oils- excluding the unscented bars": {
         "name": "Fragrance Oils- excluding the unscented bars",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "each bar weighs between 4-5 oz": {
         "name": "Each bar weighs between 4-5 oz",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "umf 20": {
         "name": "UMF 20",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "manuka honey 20": {
         "name": "Manuka Honey 20",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -5191,7 +5191,7 @@
     },
     "butter,organic sweet almond oil": {
         "name": "Butter,Organic Sweet Almond Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -5203,7 +5203,7 @@
     },
     "phthalate-free fragrances": {
         "name": "Phthalate-free fragrances",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -5239,13 +5239,13 @@
     },
     "iridescent, or multi-color sets": {
         "name": "Iridescent, or Multi-color sets",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "each shell is about 1 1/2&quot": {
         "name": "Each shell is about 1 1/2&quot",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -5275,13 +5275,13 @@
     },
     "naoh and fragrance": {
         "name": "NaOH and fragrance",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "full set ranges from 5-7oz": {
         "name": "Full set ranges from 5-7oz",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -5383,25 +5383,25 @@
     },
     "burdock oil": {
         "name": "Burdock Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "hydrolyzed wheat germ extract": {
         "name": "Hydrolyzed Wheat Germ Extract",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "nettle extract": {
         "name": "Nettle Extract",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "peppermint oil": {
         "name": "Peppermint Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -5419,7 +5419,7 @@
     },
     "zero waste shampoo - plastic-free shipping": {
         "name": "Zero waste Shampoo - Plastic-Free Shipping",
-        "count": 6,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -5437,7 +5437,7 @@
     },
     "organic olive oil and 25": {
         "name": "Organic Olive Oil and 25",
-        "count": 16,
+        "count": 15,
         "approved": false,
         "ignored": false
     },
@@ -5461,19 +5461,19 @@
     },
     "handmade natural mens body soap 4oz": {
         "name": "Handmade Natural Mens Body Soap 4oz",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "long-lasting 4 oz bar": {
         "name": "Long-lasting 4 oz bar",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "movie-inspired gifts": {
         "name": "Movie-inspired gifts",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -5509,7 +5509,7 @@
     },
     "fragrance oil, ground coffee, ultra-fine pumice": {
         "name": "Fragrance Oil, Ground Coffee, Ultra-Fine Pumice",
-        "count": 6,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -5809,13 +5809,13 @@
     },
     "use two-three times a week": {
         "name": "Use two-three times a week",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "auson company, shea butter": {
         "name": "Auson Company, Shea Butter",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -5857,19 +5857,19 @@
     },
     "day, birthdays, or self-care rituals": {
         "name": "Day, birthdays, or self-care rituals",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "crafted using high-quality, skin-nourishing ingredients": {
         "name": "Crafted using high-quality, skin-nourishing ingredients",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "weight varies from 3 to 3": {
         "name": "Weight varies from 3 to 3",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -5929,7 +5929,7 @@
     },
     "set of 25": {
         "name": "Set of 25",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -6115,7 +6115,7 @@
     },
     "zero-waste no  bottles": {
         "name": "Zero-waste no  bottles",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6133,25 +6133,25 @@
     },
     "organic sacha inchi oil": {
         "name": "Organic Sacha Inchi Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "organic amla oil": {
         "name": "Organic Amla Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "oil, potassium hydroxide": {
         "name": "Oil, Potassium Hydroxide",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "behentrimonium methosulfate & cetearyl alcohol": {
         "name": "Behentrimonium Methosulfate & Cetearyl Alcohol",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -6283,7 +6283,7 @@
     },
     "coca butter, manuka honey 20": {
         "name": "Coca Butter, Manuka Honey 20",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6355,7 +6355,7 @@
     },
     "personalized handmade glycerine soap 100": {
         "name": "Personalized handmade glycerine soap 100",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6373,7 +6373,7 @@
     },
     "arrives in 3-5 business days": {
         "name": "Arrives in 3-5 business days",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6415,7 +6415,7 @@
     },
     "oil, sandalwood essential oil": {
         "name": "Oil, Sandalwood Essential Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -6487,7 +6487,7 @@
     },
     "fresh, fruity-clean scent": {
         "name": "Fresh, fruity-clean scent",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -6655,13 +6655,13 @@
     },
     "plant-based ingredients": {
         "name": "Plant-Based Ingredients",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "essential and skin-safe fragrance oil blend": {
         "name": "Essential and Skin-Safe Fragrance Oil Blend",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -6763,7 +6763,7 @@
     },
     "ricinus communis (castor) seed oil": {
         "name": "Ricinus Communis (Castor) Seed Oil",
-        "count": 9,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -6805,13 +6805,13 @@
     },
     "size - box dimensions - 3": {
         "name": "SIZE - Box Dimensions - 3",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "soap dimensions - 1": {
         "name": "Soap Dimensions - 1",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -7453,7 +7453,7 @@
     },
     "sodium hydroxide, fragrance": {
         "name": "Sodium Hydroxide, Fragrance",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -7489,19 +7489,19 @@
     },
     "unrefined coconut oil": {
         "name": "Unrefined Coconut Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "black jamaican castor oil": {
         "name": "Black Jamaican Castor Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "persimmon extract": {
         "name": "Persimmon Extract",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -7555,25 +7555,25 @@
     },
     "raw african black soap bar, 100": {
         "name": "Raw African Black Soap Bar, 100",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "buy 2 get 1 free": {
         "name": "Buy 2 get 1 Free",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "buy 4 get 2 free": {
         "name": "Buy 4 get 2 Free",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "buy 6 get 3 free": {
         "name": "Buy 6 get 3 Free",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -7711,7 +7711,7 @@
     },
     "organic castor oil": {
         "name": "Organic Castor Oil",
-        "count": 7,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -7933,7 +7933,7 @@
     },
     "soy wax": {
         "name": "Soy Wax",
-        "count": 3,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -8083,7 +8083,7 @@
     },
     "organic extra virgin olive oil": {
         "name": "Organic Extra Virgin Olive Oil",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -8257,7 +8257,7 @@
     },
     "kokum butter": {
         "name": "Kokum Butter",
-        "count": 4,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8599,13 +8599,13 @@
     },
     "organic mineral salt": {
         "name": "Organic Mineral Salt",
-        "count": 5,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "organic kaolin clay": {
         "name": "Organic Kaolin Clay",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8671,7 +8671,7 @@
     },
     "pro-vitamin b5), fragrance, skin safe colorant": {
         "name": "Pro-Vitamin B5), fragrance, skin safe colorant",
-        "count": 5,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -8719,7 +8719,7 @@
     },
     "eco-conscious haircare lovers": {
         "name": "Eco-conscious haircare lovers",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -8749,19 +8749,19 @@
     },
     "lemongrass, eucalyptus, moroccan oil, natural fragrance": {
         "name": "Lemongrass, Eucalyptus, Moroccan Oil, Natural Fragrance",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "s), finely ground oatmeal, alkanet powder": {
         "name": "S), FINELY GROUND OATMEAL, ALKANET POWDER",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "this shampoo bar is 3-4oz": {
         "name": "This shampoo bar is 3-4oz",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -8839,13 +8839,13 @@
     },
     "rose geranium oil": {
         "name": "Rose Geranium Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "southern france, combined with 72": {
         "name": "Southern France, combined with 72",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -8857,37 +8857,37 @@
     },
     "freeshipping2026": {
         "name": "FREESHIPPING2026",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "for your hair-o": {
         "name": "For your HAIR-O",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "with 40": {
         "name": "With 40",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "skin-nourishing": {
         "name": "Skin-nourishing",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "one-stop soaping": {
         "name": "One-stop soaping",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "safe fragrance, skin-safe colorant": {
         "name": "Safe Fragrance, Skin-Safe Colorant",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -8917,13 +8917,13 @@
     },
     "rosemary - supports scalp health": {
         "name": "Rosemary - Supports scalp health",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "mint - refreshes scalp": {
         "name": "Mint - Refreshes scalp",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -8947,7 +8947,7 @@
     },
     "oil, castor oil, fragrance (1": {
         "name": "OIL, CASTOR OIL, FRAGRANCE (1",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -9067,7 +9067,7 @@
     },
     "palm kernel oil": {
         "name": "Palm Kernel Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -9325,7 +9325,7 @@
     },
     "olea europaea (olive) fruit oil": {
         "name": "Olea europaea (olive) fruit oil",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -9361,13 +9361,13 @@
     },
     "l x 2": {
         "name": "L x 2",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "w x 1": {
         "name": "W x 1",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -9565,7 +9565,7 @@
     },
     "etidronate, fragrance, mica powder": {
         "name": "Etidronate, Fragrance, Mica Powder",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -9691,7 +9691,7 @@
     },
     "african black soap powder": {
         "name": "African black soap powder",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -9727,13 +9727,13 @@
     },
     "grass-fed beef tallow super fat": {
         "name": "Grass-Fed Beef Tallow Super Fat",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "food-grade lye": {
         "name": "Food-Grade Lye",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -9763,7 +9763,7 @@
     },
     "everyday self-care": {
         "name": "Everyday self-care",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -9793,7 +9793,7 @@
     },
     "butter, sweet almond oil": {
         "name": "Butter, Sweet Almond Oil",
-        "count": 4,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -9991,7 +9991,7 @@
     },
     "icelandic wool felted soap 1x": {
         "name": "Icelandic wool felted soap 1X",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -10201,7 +10201,7 @@
     },
     "upcycled broccoli seed oil": {
         "name": "Upcycled Broccoli Seed Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -10267,31 +10267,31 @@
     },
     "effortless clean - fresh that doesn&": {
         "name": "Effortless Clean - Fresh that doesn&",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "the perfume - https": {
         "name": "The Perfume - https",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "hair perfumes - https": {
         "name": "Hair Perfumes - https",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "body butter - https": {
         "name": "Body Butter - https",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "body oil": {
         "name": "Body Oil",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -10465,13 +10465,13 @@
     },
     "skin-safe liquid colorant": {
         "name": "Skin-Safe Liquid Colorant",
-        "count": 3,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "mineral salt": {
         "name": "Mineral Salt",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -10525,7 +10525,7 @@
     },
     "individually packaged and gift-ready": {
         "name": "Individually packaged and gift-ready",
-        "count": 3,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -10675,7 +10675,7 @@
     },
     "listing is for half bars 2": {
         "name": "Listing is for half bars 2",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -10951,13 +10951,13 @@
     },
     "the cheese triangular 2": {
         "name": "The Cheese triangular 2",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
     "biodegradable & non-gmo": {
         "name": "Biodegradable & non-GMO",
-        "count": 2,
+        "count": 1,
         "approved": false,
         "ignored": false
     },
@@ -10981,1932 +10981,6 @@
     },
     "each cameo is approximately 2": {
         "name": "Each cameo is approximately 2",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "honey fragrance oil": {
-        "name": "Honey Fragrance Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "chamomile fragrance oil": {
-        "name": "Chamomile Fragrance Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "long-lasting solid hair and body care": {
-        "name": "Long-lasting solid hair and body care",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "high-resolution digital file": {
-        "name": "High-resolution digital file",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "up to 2 minor revisions": {
-        "name": "Up to 2 minor revisions",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "upload a clear, high-quality product photo": {
-        "name": "Upload a clear, high-quality product photo",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cocoa butter - creamy lather, softening": {
-        "name": "Cocoa butter - creamy lather, softening",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "mango butter - the silky feel": {
-        "name": "Mango butter - the silky feel",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "shea butter - moisture and comfort": {
-        "name": "Shea butter - moisture and comfort",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "qty 100": {
-        "name": "Qty 100",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "e, and other skin-loving oils": {
-        "name": "E, and other skin-loving Oils",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "aqua (water), sodium hydroxide": {
-        "name": "Aqua (Water), Sodium Hydroxide",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "premium-quality print with vibrant, lasting colors": {
-        "name": "Premium-quality print with vibrant, lasting colors",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "y2k fashion lovers": {
-        "name": "Y2K fashion lovers",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "y2k frutiger aero shirt": {
-        "name": "Y2K Frutiger Aero shirt",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "y2k streetwear shirt": {
-        "name": "Y2K streetwear shirt",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "y2k fashion gift": {
-        "name": "Y2K fashion gift",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "vegan / plant-based)": {
-        "name": "Vegan / Plant-Based)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "bar 4 oz": {
-        "name": "Bar 4 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "beautifully packaged and gift-ready": {
-        "name": "Beautifully packaged and gift-ready",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "nutrient-rich, vitamin-packed hydration": {
-        "name": "Nutrient-rich, vitamin-packed hydration",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "antioxidant-rich, protects the skin barrier": {
-        "name": "Antioxidant-rich, protects the skin barrier",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "jasmine essential oil": {
-        "name": "Jasmine Essential Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "relaxing floral aroma with skin-calming properties": {
-        "name": "Relaxing floral aroma with skin-calming properties",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "plastic-free, cold-process & peta-certified": {
-        "name": "Plastic-free, cold-process & PETA-certified",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cedarwood essential oil": {
-        "name": "Cedarwood Essential Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "citrus grandis peel oil": {
-        "name": "Citrus Grandis Peel Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cananga odorata flower oil": {
-        "name": "Cananga Odorata Flower Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "benzyl benzoate": {
-        "name": "Benzyl benzoate",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "edta, benzyl alcohol": {
-        "name": "EDTA, Benzyl Alcohol",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "supports a brighter, more even-looking complexion": {
-        "name": "Supports a brighter, more even-looking complexion",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "perfect for weekly self-care rituals": {
-        "name": "Perfect for weekly self-care rituals",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "leave on for 3": {
-        "name": "Leave on for 3",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "use 1": {
-        "name": "Use 1",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "self-care lovers": {
-        "name": "Self-care lovers",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "spa-at-home routines": {
-        "name": "Spa-at-home routines",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "you will get 20 slices (aprox": {
-        "name": "You will get 20 slices (aprox",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "winter wonderland--white with &quot": {
-        "name": "Winter Wonderland--White with &quot",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "rapeseed oil": {
-        "name": "Rapeseed oil",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "amylcinnamyl alcohol": {
-        "name": "Amylcinnamyl Alcohol",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "anise alcohol": {
-        "name": "Anise Alcohol",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "benzyl alcohol": {
-        "name": "Benzyl Alcohol",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cinnamyl alcohol": {
-        "name": "Cinnamyl Alcohol",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "evernia furfuraceae (tree moss) extract": {
-        "name": "Evernia Furfuraceae (Tree Moss) Extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "evernia prunastri (oak moss) extract": {
-        "name": "Evernia Prunastri (Oak Moss) Extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "hydroxyisohexyl 3-cyclohexene carboxaldehyde (lyral)": {
-        "name": "Hydroxyisohexyl 3-Cyclohexene Carboxaldehyde (Lyral)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "methyl 2-octynoate": {
-        "name": "Methyl 2-Octynoate",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "you will receive one 100g bar": {
-        "name": "You will receive one 100g bar",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "swirl - a 3": {
-        "name": "Swirl - A 3",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "slim - a 1": {
-        "name": "Slim - A 1",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "minimum weight 8 oz": {
-        "name": "Minimum weight 8 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "glycerin), potassium palm kernelate, 0": {
-        "name": "Glycerin), Potassium Palm Kernelate, 0",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "derived from organic sunflower oil": {
-        "name": "Derived from Organic Sunflower Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "derived from organic coconut oil": {
-        "name": "Derived from Organic Coconut Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "l), 4": {
-        "name": "L), 4",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "w), 3": {
-        "name": "W), 3",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "sls-free soap base": {
-        "name": "SLS-Free soap base",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "long-lasting and highly fragranced": {
-        "name": "Long-lasting and highly fragranced",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "gift-boxed and ready to give": {
-        "name": "Gift-boxed and ready to give",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "gmo-free, cruelty-free, and non-toxic": {
-        "name": "GMO-Free, Cruelty-Free, and Non-Toxic",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "yplb1cm9vge2dt9tcjmuvbus5t": {
-        "name": "Yplb1cm9Vge2DT9tcJmUvBUs5t",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "jxtxnhkqffs8jmk/edit": {
-        "name": "JXtXNhkqFFs8JMk/edit",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 1": {
-        "name": "Set 1",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "gift box (8&quot": {
-        "name": "Gift Box (8&quot",
-        "count": 7,
-        "approved": false,
-        "ignored": false
-    },
-    "occasion card (see pictures 2-3)": {
-        "name": "Occasion Card (see pictures 2-3)",
-        "count": 27,
-        "approved": false,
-        "ignored": false
-    },
-    "bath salt": {
-        "name": "Bath Salt",
-        "count": 9,
-        "approved": false,
-        "ignored": false
-    },
-    "set 2": {
-        "name": "Set 2",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "gift box (13&quot": {
-        "name": "Gift Box (13&quot",
-        "count": 20,
-        "approved": false,
-        "ignored": false
-    },
-    "blanket (60": {
-        "name": "Blanket (60",
-        "count": 17,
-        "approved": false,
-        "ignored": false
-    },
-    "glass tumbler (16 oz": {
-        "name": "Glass Tumbler (16 oz",
-        "count": 8,
-        "approved": false,
-        "ignored": false
-    },
-    "set 3": {
-        "name": "Set 3",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "stainless tumbler (15 oz": {
-        "name": "Stainless Tumbler (15 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "set 4": {
-        "name": "Set 4",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "mug (8 oz": {
-        "name": "Mug (8 oz",
-        "count": 6,
-        "approved": false,
-        "ignored": false
-    },
-    "set 5": {
-        "name": "Set 5",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 6": {
-        "name": "Set 6",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 7": {
-        "name": "Set 7",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "gift box (7&quot": {
-        "name": "Gift Box (7&quot",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "socks (uni-size)": {
-        "name": "Socks (uni-size)",
-        "count": 14,
-        "approved": false,
-        "ignored": false
-    },
-    "set 8": {
-        "name": "Set 8",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 9": {
-        "name": "Set 9",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "stainless tumbler (18 oz": {
-        "name": "Stainless Tumbler (18 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "set 10": {
-        "name": "Set 10",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "burlap bag (2": {
-        "name": "Burlap Bag (2",
-        "count": 10,
-        "approved": false,
-        "ignored": false
-    },
-    "nestle cocoa powder": {
-        "name": "Nestle Cocoa Powder",
-        "count": 10,
-        "approved": false,
-        "ignored": false
-    },
-    "set 11": {
-        "name": "Set 11",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 12": {
-        "name": "Set 12",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "blanket (40": {
-        "name": "Blanket (40",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "mug (16 oz": {
-        "name": "Mug (16 oz",
-        "count": 4,
-        "approved": false,
-        "ignored": false
-    },
-    "spoon (5": {
-        "name": "Spoon (5",
-        "count": 8,
-        "approved": false,
-        "ignored": false
-    },
-    "set 13": {
-        "name": "Set 13",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 14": {
-        "name": "Set 14",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "set 15": {
-        "name": "Set 15",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "acrylic blanket (50x60&quot": {
-        "name": "Acrylic blanket (50x60&quot",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "scented candle (4 oz)": {
-        "name": "Scented candle (4 oz)",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "blanket (acrylic, 50x60&quot": {
-        "name": "Blanket (acrylic, 50x60&quot",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "salted caramels (5 pcs)": {
-        "name": "Salted caramels (5 pcs)",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "berry herbal tea (5 sachets)": {
-        "name": "Berry herbal tea (5 sachets)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "room & linen spray (2 oz)": {
-        "name": "Room & linen spray (2 oz)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "chocolate chip cookies (2 oz)": {
-        "name": "Chocolate chip cookies (2 oz)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "spa tea (2 sachets)": {
-        "name": "Spa tea (2 sachets)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "fluffy socks (sizes 6-11)": {
-        "name": "Fluffy socks (sizes 6-11)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "honey jar (1 oz)": {
-        "name": "Honey jar (1 oz)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "dark chocolate bar (3 oz)": {
-        "name": "Dark chocolate bar (3 oz)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "rose cookies (3 oz)": {
-        "name": "Rose cookies (3 oz)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "premium fuzzy socks (fit sizes 6-10)": {
-        "name": "Premium fuzzy socks (fit sizes 6-10)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "ceramic mug (12 oz)": {
-        "name": "Ceramic mug (12 oz)",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "fuzzy socks (fits sizes 6-11)": {
-        "name": "Fuzzy socks (fits sizes 6-11)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "full-size products": {
-        "name": "Full-size products",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "reusable, farmhouse-style storage basket": {
-        "name": "Reusable, farmhouse-style storage basket",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "best to use within 1 year": {
-        "name": "Best to use within 1 year",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "blanket (50": {
-        "name": "Blanket (50",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "mug (11 oz": {
-        "name": "Mug (11 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "mug (15 oz": {
-        "name": "Mug (15 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "tumbler (16 oz": {
-        "name": "Tumbler (16 oz",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "moonstruck cocoa powder": {
-        "name": "Moonstruck Cocoa Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "tumbler (11 oz": {
-        "name": "Tumbler (11 oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "chirardelli cocoa powder": {
-        "name": "Chirardelli Cocoa Powder",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "sweet peppermint fragrance": {
-        "name": "Sweet peppermint fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "dark cocoa butter": {
-        "name": "Dark Cocoa Butter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "raw ghanaian shea butter": {
-        "name": "Raw Ghanaian Shea Butter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "will it make her mother-in-law nicer": {
-        "name": "Will it make her mother-in-law nicer",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "soft white throw blanket (50&quot": {
-        "name": "Soft white throw blanket (50&quot",
-        "count": 9,
-        "approved": false,
-        "ignored": false
-    },
-    "soft ivory throw blanket (50&quot": {
-        "name": "Soft ivory throw blanket (50&quot",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "white-beige ceramic mug": {
-        "name": "White-beige ceramic mug",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "relaxing bath salt": {
-        "name": "Relaxing bath salt",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "refillable faux leather notebook (a5, brown)": {
-        "name": "Refillable faux leather notebook (A5, brown)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "scented peony-shaped candle for calm ambiance": {
-        "name": "Scented peony-shaped candle for calm ambiance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "soy candle (8 oz)": {
-        "name": "Soy Candle (8 oz)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "eco-friendly packaging": {
-        "name": "Eco-friendly packaging",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "fruit & berry oolong (2 sachets)": {
-        "name": "Fruit & Berry Oolong (2 sachets)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "soft white blanket (50&quot": {
-        "name": "Soft white blanket (50&quot",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "sea salt caramels (5 pcs)": {
-        "name": "Sea salt caramels (5 pcs)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "rooibos chai (2 sachets)": {
-        "name": "Rooibos chai (2 sachets)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "beige notebook (a6)": {
-        "name": "Beige notebook (A6)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "soft beige throw blanket (50&quot": {
-        "name": "Soft Beige throw blanket (50&quot",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "rspo certified palm oil": {
-        "name": "RSPO Certified Palm Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "hemp oil": {
-        "name": "Hemp Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "perfect for gifting or self-care routines": {
-        "name": "Perfect for gifting or self-care routines",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "hand-poured and uniquely designed": {
-        "name": "Hand-poured and uniquely designed",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "grape seed oil": {
-        "name": "Grape Seed Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "each bar weighs at least 5oz": {
-        "name": "Each bar weighs at least 5oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "naturally colored with indigo powder": {
-        "name": "Naturally colored with indigo powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "organic cocoa butter": {
-        "name": "Organic Cocoa Butter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "titanium dioxide, eco-safe glitter": {
-        "name": "Titanium Dioxide, Eco-Safe Glitter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "eco-friendly handmade soap bundle": {
-        "name": "Eco-Friendly Handmade Soap Bundle",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "plastic-free alternative to bottled hand wash": {
-        "name": "Plastic-free alternative to bottled hand wash",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "self-care treats": {
-        "name": "Self-care treats",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "eco-conscious gifting": {
-        "name": "Eco-conscious gifting",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "natural rose kaolin clay": {
-        "name": "Natural Rose Kaolin Clay",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "product descriptions may include ai-assisted writing": {
-        "name": "Product descriptions may include AI-assisted writing",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "includes one (1) soap saver pouch": {
-        "name": "Includes ONE (1) soap saver pouch",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "pouch, 3 pouches, 1 pouch": {
-        "name": "Pouch, 3 Pouches, 1 Pouch",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "egyptian musk skin safe fragrance oil": {
-        "name": "Egyptian musk skin safe fragrance oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "perfect for gift-giving or party favors": {
-        "name": "Perfect for gift-giving or party favors",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "mango butter - richness": {
-        "name": "Mango butter - richness",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "argan oil - the silky finish": {
-        "name": "Argan oil - the silky finish",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "warm amber fragrance": {
-        "name": "Warm amber fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "this 1970s avon &quot": {
-        "name": "This 1970s Avon &quot",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "organic saponified bay laurel oil": {
-        "name": "Organic saponified Bay Laurel Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "oil, ground oats,  cinnamon powder": {
-        "name": "Oil, Ground Oats,  Cinnamon Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "geraniol, linalool, d-limonene)": {
-        "name": "Geraniol, Linalool, D-Limonene)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "prunus dulcis (sweet almond) nut oil": {
-        "name": "Prunus Dulcis (Sweet Almond) Nut Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "pogostemon cablin (patchouli) leaf oil": {
-        "name": "Pogostemon Cablin (Patchouli) Leaf Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "lavandula angustifolia (lavender) flower oil": {
-        "name": "Lavandula Angustifolia (Lavender) Flower Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "biodegradable and zero-waste packaging": {
-        "name": "Biodegradable and zero-waste packaging",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "kleensoaps are 100": {
-        "name": "KLEENSOAPS are 100",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "d-limonene, citral": {
-        "name": "D-Limonene, Citral",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "castor seed oil": {
-        "name": "Castor Seed Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "vegetable oil": {
-        "name": "Vegetable oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "pig) - (manteca) adeps suillus": {
-        "name": "PIG) - (Manteca) Adeps Suillus",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "soap slice (approx 100g)": {
-        "name": "Soap slice (approx 100g)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "orders ship within 1": {
-        "name": "Orders ship within 1",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "idea, self-care package, warm gift box": {
-        "name": "Idea, Self-Care Package, Warm Gift Box",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "gift box 1-3": {
-        "name": "GIFT BOX 1-3",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "california orange crisps (7-8 slices)": {
-        "name": "California Orange Crisps (7-8 slices)",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "gift box 4-6": {
-        "name": "GIFT BOX 4-6",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "personalized glass tumbler 16 fl": {
-        "name": "Personalized Glass Tumbler 16 fl",
-        "count": 4,
-        "approved": false,
-        "ignored": false
-    },
-    "scented candle 2": {
-        "name": "Scented candle 2",
-        "count": 3,
-        "approved": false,
-        "ignored": false
-    },
-    "himalayan bath salts 4 fl": {
-        "name": "Himalayan bath salts 4 fl",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "the 8oz candle measures 2 1/2": {
-        "name": "The 8oz candle measures 2 1/2",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "trim the wick to 1/8": {
-        "name": "Trim the wick to 1/8",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "funny self-care gift box for women": {
-        "name": "Funny Self-Care Gift Box for Women",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "bad ass bitch shower steamers (4-pack)": {
-        "name": "Bad Ass Bitch Shower Steamers (4-pack)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "optional add-on": {
-        "name": "Optional Add-On",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cruelty-free & handmade in small batches": {
-        "name": "Cruelty-Free & Handmade in Small Batches",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "processing typically takes 1-3 days": {
-        "name": "Processing typically takes 1-3 days",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "blanket, leaf mug, 1-1": {
-        "name": "Blanket, leaf mug, 1-1",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "water (aqua), glycerin, sorbitol, coconut-derived cleansers": {
-        "name": "Water (Aqua), Glycerin, Sorbitol, Coconut-Derived Cleansers",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "all our soaps have 20": {
-        "name": "All our soaps have 20",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "grass-fed beef tallow, lye (sodium hydroxide)": {
-        "name": "Grass-Fed Beef Tallow, Lye (Sodium Hydroxide)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "moringa oil": {
-        "name": "Moringa Oil",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "powder, shea butter": {
-        "name": "Powder, Shea Butter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "garcinia indica (kokum) butter": {
-        "name": "Garcinia indica (kokum) butter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "sodium lauryl sulfoacetate (slsa),coconut milk powder": {
-        "name": "Sodium Lauryl Sulfoacetate (SLSa),Coconut Milk Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "helps cleanse excess oil": {
-        "name": "Helps cleanse excess oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "dl-panthenol (pro-vitamin b5)": {
-        "name": "DL-Panthenol (pro-vitamin B5)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "shea nut (butyrospermum parkii) butter": {
-        "name": "Shea nut (Butyrospermum Parkii) butter",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "coco-glucoside (and)": {
-        "name": "Coco-Glucoside (and)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "ylang ylang (cananga odorata) oil": {
-        "name": "Ylang ylang (Cananga odorata) oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "patchouli oil": {
-        "name": "Patchouli oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "rosemary (rosmarinus officinalis) oil": {
-        "name": "Rosemary (rosmarinus officinalis) oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "hypo-allergenic and non-comedogenic": {
-        "name": "Hypo-Allergenic and Non-Comedogenic",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "pro-vitamin b5), essential oils": {
-        "name": "Pro-Vitamin B5), essential oils",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "multi-purpose massager": {
-        "name": "Multi-Purpose Massager",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "gentle damage-free design": {
-        "name": "Gentle Damage-Free Design",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "btms, vit e oil, and fragrance": {
-        "name": "BTMS, Vit E oil, and fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "unfiltered organic awapuhi extract": {
-        "name": "Unfiltered Organic Awapuhi Extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "neem oil": {
-        "name": "Neem oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "comes in a 8oz": {
-        "name": "Comes in a 8oz",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "anise essential oil, clove essential oil": {
-        "name": "Anise Essential Oil, Clove Essential Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "allergen-free": {
-        "name": "Allergen-free",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "available in 8oz or 16oz size": {
-        "name": "Available in 8oz or 16oz size",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "horsetail powder": {
-        "name": "Horsetail Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "rosemary powder": {
-        "name": "Rosemary Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "green clay": {
-        "name": "Green Clay",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "white kaolin clay": {
-        "name": "White Kaolin Clay",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "maqui berry powder": {
-        "name": "Maqui Berry Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "orac 27,600( oxygen radical absorbance capacity)": {
-        "name": "ORAC 27,600( Oxygen Radical Absorbance Capacity)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "french pink clay": {
-        "name": "French Pink Clay",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "geranium essential oil": {
-        "name": "Geranium Essential Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "sci & decyl glucoside": {
-        "name": "SCI & Decyl Glucoside",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "massage 1-2 minutes and rinse": {
-        "name": "Massage 1-2 minutes and rinse",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "b-5)  rhassoul & yellow clay": {
-        "name": "B-5)  Rhassoul & Yellow Clay",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "reetha (soapnut) berry extract": {
-        "name": "Reetha (Soapnut) berry extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "shikakai pod extract": {
-        "name": "Shikakai pod extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "amla (indian gooseberry) extract": {
-        "name": "Amla (Indian Gooseberry) extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "coco betaine and coco glucoside": {
-        "name": "Coco betaine and Coco glucoside",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "dl panthenol and vege-keratin": {
-        "name": "DL Panthenol and Vege-Keratin",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "peppermint essential oils, citric acid": {
-        "name": "Peppermint Essential Oils, Citric Acid",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "coconut oil, sodium lactate": {
-        "name": "Coconut Oil, Sodium Lactate",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "l-9cm   h-6cm   d-2cm": {
-        "name": "L-9cm   H-6cm   D-2cm",
-        "count": 4,
-        "approved": false,
-        "ignored": false
-    },
-    "l-6cm   h-4": {
-        "name": "L-6cm   H-4",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "d-2cm": {
-        "name": "D-2cm",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "l-6cm   h-3cm   d-2cm": {
-        "name": "L-6cm   H-3cm   D-2cm",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "c12-14, cl77019, cl77891, cl77510 benzyl salicylate": {
-        "name": "C12-14, Cl77019, Cl77891, Cl77510 Benzyl salicylate",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "pro-vitamin b5 conditions and boosts shine": {
-        "name": "Pro-Vitamin B5 conditions and boosts shine",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "cl77510, limonene": {
-        "name": "Cl77510, Limonene",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "alcohols c12-14, activated charcoal, limonene, linalol": {
-        "name": "Alcohols C12-14, Activated charcoal, Limonene, Linalol",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cwm-y-glo&": {
-        "name": "Cwm-y-Glo&",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "choose from 3 sizes": {
-        "name": "Choose from 3 sizes",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "all the shampoos have 2 variations": {
-        "name": "All the shampoos have 2 variations",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "nucifera (coconut) oil, polyglyceryl-4 oleate,  butyrospermum": {
-        "name": "Nucifera (Coconut) Oil, Polyglyceryl-4 Oleate,  Butyrospermum",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "arizona grass-fed tallow": {
-        "name": "Arizona Grass-Fed Tallow",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "sls & sulfate-free": {
-        "name": "SLS & Sulfate-Free",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cruelty-free & eco-friendly": {
-        "name": "Cruelty-Free & Eco-Friendly",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "pure cold-pressed oils, 100": {
-        "name": "Pure Cold-Pressed Oils, 100",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "oil, glycerin, raw honey, coconut oil": {
-        "name": "Oil, Glycerin, Raw Honey, Coconut Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "each soap bar weighs approximately 100g": {
-        "name": "Each soap bar weighs approximately 100g",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "size approx 50g a bar": {
-        "name": "Size approx 50g a bar",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "ci 42090": {
-        "name": "CI 42090",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "colour-safe": {
-        "name": "Colour-safe",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "phosphate-free and paraben-free": {
-        "name": "Phosphate-free and paraben-free",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "perfum, panthenol, phenoxyethanol, benzyl alcohol": {
-        "name": "PERFUM, PANTHENOL, PHENOXYETHANOL, BENZYL ALCOHOL",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "batana oil": {
-        "name": "Batana Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "plant-based oils & butters": {
-        "name": "Plant-Based Oils & Butters",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "skin-loving glycerin (naturally occurring)": {
-        "name": "Skin-Loving Glycerin (naturally occurring)",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "blue vervain extract": {
-        "name": "Blue Vervain Extract",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "sodium cocoyl isethionate (mb palm/coconut-derived surfactant": {
-        "name": "Sodium Cocoyl Isethionate (MB Palm/Coconut-Derived Surfactant",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "marshmallow root extract, argan oil, fragrance": {
-        "name": "Marshmallow Root Extract, Argan Oil, Fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "eco-chic packaging": {
-        "name": "Eco-Chic Packaging",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "long-lasting aroma": {
-        "name": "Long-Lasting Aroma",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "glycerin, skin safe fragrance, 100": {
-        "name": "Glycerin, skin safe Fragrance, 100",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "spirulina platensis powder": {
-        "name": "Spirulina Platensis Powder",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "lemongrass (cymbopogon flexuosus) oil": {
-        "name": "Lemongrass (Cymbopogon Flexuosus) Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "mentha spicata (spearmint) essential oil": {
-        "name": "Mentha spicata (Spearmint) Essential Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "infused with natural critter-repellent properties, it": {
-        "name": "Infused with natural critter-repellent properties, it",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "eco-friendly, plastic-free, travel-safe": {
-        "name": "Eco-friendly, plastic-free, travel-safe",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "spa-inspired bathroom setups": {
-        "name": "Spa-inspired bathroom setups",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "each bar is 4": {
-        "name": "Each bar is 4",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "spongebob-inspired kids bathroom organizer": {
-        "name": "SpongeBob-Inspired Kids Bathroom Organizer",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "spongebob-inspired bathroom organizer": {
-        "name": "SpongeBob-inspired bathroom organizer",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "d-printed organizer features spongebob": {
-        "name": "D-printed organizer features SpongeBob",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "spongebob-inspired design": {
-        "name": "SpongeBob-inspired design",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "fun and colorful 3d-printed design": {
-        "name": "Fun and colorful 3D-printed design",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "calendula infused oil": {
-        "name": "Calendula Infused Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "chamomile infused oil": {
-        "name": "Chamomile Infused Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "plantain leaf infused oil": {
-        "name": "Plantain Leaf Infused Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "weight  5": {
-        "name": "Weight  5",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "tbsp, 1tsp, 1/2 tsp, 1/4 tsp": {
-        "name": "TBSP, 1TSP, 1/2 TSP, 1/4 TSP",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "these spoons are made from 100": {
-        "name": "These spoons are made from 100",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "tin, 4": {
-        "name": "Tin, 4",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "halloween displays, or year-round spooky vibes": {
-        "name": "Halloween displays, or year-round spooky vibes",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "professionally 3d printed with high-quality pla": {
-        "name": "Professionally 3D printed with high-quality PLA",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "approximately 3": {
-        "name": "Approximately 3",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "lavender, jasmine, ocean, pomegranate, olive oil": {
-        "name": "Lavender, jasmine, ocean, pomegranate, olive oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "proposition 65": {
-        "name": "Proposition 65",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "dna-damaging substances": {
-        "name": "DNA-damaging substances",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "learn more at p65warnings": {
-        "name": "Learn more at P65Warnings",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "pink peony fragrance oil": {
-        "name": "Pink Peony Fragrance Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "hand-cut, small batch": {
-        "name": "Hand-cut, small batch",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "they weigh 3 oz each": {
-        "name": "They weigh 3 oz each",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "collagen, fragrance": {
-        "name": "Collagen, Fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "patchouli fragrance oil": {
-        "name": "Patchouli Fragrance Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "lavender fragrance oil": {
-        "name": "Lavender Fragrance Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "beautiful heart-shaped design": {
-        "name": "Beautiful heart-shaped design",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "shea, mango & cocoa butter": {
-        "name": "Shea, Mango & Cocoa Butter",
-        "count": 2,
-        "approved": false,
-        "ignored": false
-    },
-    "epsom salt": {
-        "name": "Epsom Salt",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "balsam essential oil": {
-        "name": "Balsam Essential Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "infused with rosemary essential oil": {
-        "name": "Infused with rosemary essential oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "botanical-inspired skincare": {
-        "name": "Botanical-inspired skincare",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "cada barra pesa aproximadamente 90": {
-        "name": "Cada barra pesa aproximadamente 90",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "our packaging is secure and high-quality": {
-        "name": "Our packaging is secure and high-quality",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "eco-friendly and made with vegetable oils": {
-        "name": "Eco-friendly and made with vegetable oils",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "honey & milk fragrance": {
-        "name": "Honey & Milk fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "calendula oil": {
-        "name": "Calendula oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "chamomile oil": {
-        "name": "Chamomile oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "beautiful bee-inspired design": {
-        "name": "Beautiful bee-inspired design",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "calendula-infused olive oil": {
-        "name": "Calendula-Infused Olive Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "generously sized (approximately 5": {
-        "name": "Generously Sized (Approximately 5",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "organic palm oil": {
-        "name": "Organic Palm Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "calendula infused organic olive oil": {
-        "name": "Calendula Infused Organic Olive Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "calendula-infused extra virgin olive oil": {
-        "name": "Calendula-Infused Extra Virgin Olive Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "organic unrefined coconut oil": {
-        "name": "Organic Unrefined Coconut Oil",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "clay, mica, fragrance": {
-        "name": "Clay, Mica, Fragrance",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "olympus emporium uses safe 100": {
-        "name": "Olympus Emporium uses safe 100",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "ships in 2 business days": {
-        "name": "SHIPS IN 2 BUSINESS DAYS",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "three 4": {
-        "name": "Three 4",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "made in vt, 100": {
-        "name": "Made in VT, 100",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "each soap is appropriately 1": {
-        "name": "Each soap is appropriately 1",
-        "count": 1,
-        "approved": false,
-        "ignored": false
-    },
-    "alcohol -91": {
-        "name": "Alcohol -91",
         "count": 1,
         "approved": false,
         "ignored": false
