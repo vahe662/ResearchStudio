@@ -205,7 +205,7 @@
     },
     "castor oil": {
         "name": "Castor Oil",
-        "count": 43,
+        "count": 44,
         "approved": false,
         "ignored": false
     },
@@ -307,7 +307,7 @@
     },
     "olive oil": {
         "name": "Olive Oil",
-        "count": 61,
+        "count": 63,
         "approved": false,
         "ignored": false
     },
@@ -481,7 +481,7 @@
     },
     "kaolin clay": {
         "name": "Kaolin Clay",
-        "count": 12,
+        "count": 13,
         "approved": false,
         "ignored": false
     },
@@ -523,7 +523,7 @@
     },
     "phthalate free fragrance": {
         "name": "Phthalate Free Fragrance",
-        "count": 17,
+        "count": 18,
         "approved": false,
         "ignored": false
     },
@@ -649,7 +649,7 @@
     },
     "cruelty-free": {
         "name": "Cruelty-Free",
-        "count": 23,
+        "count": 26,
         "approved": false,
         "ignored": false
     },
@@ -865,7 +865,7 @@
     },
     "baby powder": {
         "name": "BABY POWDER",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1123,7 +1123,7 @@
     },
     "organic coconut oil": {
         "name": "Organic Coconut oil",
-        "count": 115,
+        "count": 117,
         "approved": false,
         "ignored": false
     },
@@ -1759,19 +1759,19 @@
     },
     "saponified oils (organic palm oil": {
         "name": "Saponified Oils (Organic Palm Oil",
-        "count": 63,
+        "count": 65,
         "approved": false,
         "ignored": false
     },
     "iron oxide": {
         "name": "Iron Oxide",
-        "count": 15,
+        "count": 16,
         "approved": false,
         "ignored": false
     },
     "fair trade, sustainable-palm done right": {
         "name": "Fair Trade, Sustainable-Palm Done Right",
-        "count": 74,
+        "count": 75,
         "approved": false,
         "ignored": false
     },
@@ -2095,7 +2095,7 @@
     },
     "palm oil-free": {
         "name": "Palm oil-free",
-        "count": 8,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
@@ -2173,13 +2173,13 @@
     },
     "chemical, paraben, and preservative-free": {
         "name": "Chemical, paraben, and preservative-free",
-        "count": 13,
+        "count": 16,
         "approved": false,
         "ignored": false
     },
     "vegan-friendly": {
         "name": "Vegan-Friendly",
-        "count": 13,
+        "count": 16,
         "approved": false,
         "ignored": false
     },
@@ -2341,19 +2341,19 @@
     },
     "all of our soaps are palm-free": {
         "name": "All of our soaps are palm-free",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "our soaps are handfelted using 100": {
         "name": "Our soaps are handfelted using 100",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "states since 1839": {
         "name": "States since 1839",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -2605,7 +2605,7 @@
     },
     "fragrance oil blend (lemongrass essential oil": {
         "name": "Fragrance Oil Blend (Lemongrass Essential Oil",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -2707,7 +2707,7 @@
     },
     "raw goat milk (fof), 100": {
         "name": "Raw goat milk (FOF), 100",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -4075,13 +4075,13 @@
     },
     "proposition 65 list": {
         "name": "Proposition 65 list",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "prop 65 list": {
         "name": "Prop 65 list",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -4387,7 +4387,7 @@
     },
     "persimmon with dried persimmon powder": {
         "name": "Persimmon with dried persimmon powder",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -4579,7 +4579,7 @@
     },
     "cocos nucifera (coconut) oil": {
         "name": "Cocos Nucifera (Coconut) Oil",
-        "count": 5,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -5017,7 +5017,7 @@
     },
     "olea europaea (olive) oil": {
         "name": "Olea europaea (Olive) Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -5779,31 +5779,31 @@
     },
     "each bar is a 100gm bar": {
         "name": "Each bar is a 100gm bar",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "intention - protection, prosperity, passion": {
         "name": "Intention - Protection, Prosperity, Passion",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "intention - good luck, fortune, abundance": {
         "name": "Intention - Good Luck, Fortune, Abundance",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "happiness - love - protection": {
         "name": "Happiness - Love - Protection",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "purifying - cleansing - obstacle healing": {
         "name": "Purifying - Cleansing - Obstacle Healing",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -6283,7 +6283,7 @@
     },
     "coca butter, manuka honey 20": {
         "name": "Coca Butter, Manuka Honey 20",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -7993,7 +7993,7 @@
     },
     "tetrasodium etidronate, violet 2, red 33": {
         "name": "Tetrasodium Etidronate, Violet 2, Red 33",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -9295,19 +9295,19 @@
     },
     "scent- clean": {
         "name": "Scent- Clean",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "full bar- 3oz estimated": {
         "name": "Full Bar- 3oz estimated",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "moonlightvibes4you": {
         "name": "Moonlightvibes4you",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -9553,13 +9553,13 @@
     },
     "life size 3": {
         "name": "Life size 3",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "each brownie soap weighs between 2": {
         "name": "Each brownie soap weighs between 2",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -9607,13 +9607,13 @@
     },
     "regular bar (4 oz": {
         "name": "Regular Bar (4 oz",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "massage bar (5 oz": {
         "name": "Massage Bar (5 oz",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -9811,7 +9811,7 @@
     },
     "butter, mica, fragrance": {
         "name": "Butter, Mica, Fragrance",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -10261,7 +10261,7 @@
     },
     "e oil, grapefruit seed extract": {
         "name": "E oil, grapefruit seed extract",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -10981,6 +10981,234 @@
     },
     "each cameo is approximately 2": {
         "name": "Each cameo is approximately 2",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "this beautifully detailed 6&quot": {
+        "name": "This beautifully detailed 6&quot",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "complements traditional, vintage, farmhouse, and faith-inspir": {
+        "name": "Complements traditional, vintage, farmhouse, and faith-inspir",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "food-safe silicone mould": {
+        "name": "Food-safe silicone mould",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "complete series - 31 dvds": {
+        "name": "Complete Series - 31 DVDs",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "approx 7&quot": {
+        "name": "Approx 7&quot",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "w x 5&quot": {
+        "name": "W x 5&quot",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "approx 6&quot": {
+        "name": "Approx 6&quot",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sweet pumpkin foaming hand soap (17": {
+        "name": "Sweet Pumpkin Foaming Hand Soap (17",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "one-of-a-kind piece": {
+        "name": "One-of-a-kind piece",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "food-safe glaze (though intended for soap)": {
+        "name": "Food-safe glaze (though intended for soap)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "circa 1970s": {
+        "name": "Circa 1970s",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "approximately 10 inches tall": {
+        "name": "Approximately 10 inches tall",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "approximately 3 inches wide": {
+        "name": "Approximately 3 inches wide",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "retains a light original fragrance": {
+        "name": "Retains a light original fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "handmade cold-process soap": {
+        "name": "Handmade cold-process soap",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "elaeis guineensis( organic palm) oil": {
+        "name": "Elaeis guineensis( Organic palm) oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "macadamia ternifolia (macadamia) oil": {
+        "name": "Macadamia ternifolia (Macadamia) oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "prunus armeniaca (apricot) kernel oil": {
+        "name": "Prunus armeniaca (Apricot) kernel oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "prunus dulcis (sweet almond) oil": {
+        "name": "Prunus dulcis (Sweet almond) oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "indigofera tinctoria(indigo) powder": {
+        "name": "Indigofera tinctoria(indigo) powder",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "high-shine, hand-polished chrome plating": {
+        "name": "High-shine, hand-polished chrome plating",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "weighs approximately 4oz": {
+        "name": "Weighs Approximately 4oz",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "smells just like baby powder": {
+        "name": "Smells just like baby powder",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "with peppermint essential oil": {
+        "name": "With Peppermint Essential Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "peach-scented": {
+        "name": "Peach-scented",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "oleate, oat protein": {
+        "name": "Oleate, Oat Protein",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "approx  6 oz": {
+        "name": "Approx  6 oz",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "weight 488grams": {
+        "name": "Weight 488grams",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "stock id- 254": {
+        "name": "Stock ID- 254",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "professionally 3d printed with high-quality pla": {
+        "name": "Professionally 3D printed with high-quality PLA",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "free shipping, ships in 3-4 days": {
+        "name": "Free shipping, ships in 3-4 days",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "hand-painted design printed on 100": {
+        "name": "Hand-painted design printed on 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "printed on 15x20 inch 100": {
+        "name": "Printed on 15x20 inch 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "measures 2": {
+        "name": "Measures 2",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "shop more vintage treasures at just2girlsapickin": {
+        "name": "Shop more vintage treasures at just2girlsApickin",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "grape seed oil": {
+        "name": "Grape Seed Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "large two-tier porcelain centerpiece": {
+        "name": "Large two-tier porcelain centerpiece",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "elegant classical and french-style design": {
+        "name": "Elegant classical and French-style design",
         "count": 1,
         "approved": false,
         "ignored": false

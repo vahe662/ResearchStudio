@@ -224,7 +224,14 @@ class ListingLoader(QObject):
                 
                 from ui.debug.debug_manager import DebugManager
                 DebugManager.instance().signals().signal_emitted("ListingLoader.progress", {"listing_id": listing.listing_id, "index": index})
-                
+                logger.info(
+                    "DETAILS CHECK: listing=%s type=%s bool=%s keys=%s",
+                    listing.listing_id,
+                    type(details).__name__,
+                    bool(details),
+                    list(details.keys()) if isinstance(details, dict) else details,
+                )
+
                 if details:
                     self.tracker.listing_completed(listing.listing_id)
                 else:

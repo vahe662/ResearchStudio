@@ -17,6 +17,10 @@ class SearchController(QObject):
 
     def perform_search(self, keyword, pages, progress_callback=None):
         """Blocking part of search, intended to be run in a worker."""
+
+        from ui.debug.debug_manager import DebugManager
+        DebugManager.instance().clear()
+
         from ui.instrumentation import Instrumentation
         Instrumentation.record_search_timing("T1")
         import time
