@@ -91,7 +91,9 @@ class ListingLoader(QObject):
                 break
             
             # Record hydration started
+            # Record hydration started
             self.tracker.hydration_started([listing.listing_id])
+            hydration_finished = False
             
             try:
                 loop_start = time.time()
@@ -126,8 +128,9 @@ class ListingLoader(QObject):
                         "bestseller": listing.bestseller,
                         "etsy_pick": listing.etsy_pick,
                     }
-                    
+
                     self.tracker.hydration_finished([listing.listing_id])
+                    hydration_finished = True
                     TRACKER.record_timestamp(listing.listing_id, "Hydrated")
 
                 else:
@@ -155,8 +158,9 @@ class ListingLoader(QObject):
                         listing.listing_id,
                         time.time() - request_start,
                     )
-                    
+
                     self.tracker.hydration_finished([listing.listing_id])
+                    hydration_finished = True
                     TRACKER.record_timestamp(listing.listing_id, "Hydrated")
                     
                     download_finish = time.time()
@@ -264,10 +268,11 @@ class ListingLoader(QObject):
                 self.tracker.listing_failed(listing.listing_id, error=str(e))
                 self.progress.emit(index, {"listing_id": listing.listing_id}, self.stats.copy(), self.generation)
             finally:
-                try:
-                    self.tracker.hydration_finished([listing.listing_id])
-                except Exception:
-                    pass
+                if not hydration_finished:
+                    try:
+                        self.tracker.hydration_finished([listing.listing_id])
+                    except Exception:
+                        pass
 
         # Final hydration completed
         Instrumentation.update_pipeline("Hydration", "Completed", (time.time() - start_time) * 1000)
