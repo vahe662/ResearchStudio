@@ -459,7 +459,7 @@ class DeveloperDiagnosticsDock(StandardDock):
 
         # 3. Active Listings & Inspector Details
         report.append("--- ACTIVE LISTINGS ---")
-        listings = debug.listings().get_all_listings()
+        listings = debug.listings().get_active_listings()
         active = [l for l in listings.values() if l.get("current_stage") not in ("Completed", "Failed")]
         report.append(f"Count: {len(active)}")
         for l in active:

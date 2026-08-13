@@ -205,7 +205,7 @@
     },
     "castor oil": {
         "name": "Castor Oil",
-        "count": 49,
+        "count": 54,
         "approved": false,
         "ignored": false
     },
@@ -307,13 +307,13 @@
     },
     "olive oil": {
         "name": "Olive Oil",
-        "count": 70,
+        "count": 74,
         "approved": false,
         "ignored": false
     },
     "rosemary essential oil": {
         "name": "Rosemary Essential Oil",
-        "count": 15,
+        "count": 17,
         "approved": false,
         "ignored": false
     },
@@ -325,7 +325,7 @@
     },
     "peppermint essential oil": {
         "name": "Peppermint Essential Oil",
-        "count": 7,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
@@ -361,13 +361,13 @@
     },
     "eco-friendly": {
         "name": "Eco-friendly",
-        "count": 29,
+        "count": 31,
         "approved": false,
         "ignored": false
     },
     "travel-ready": {
         "name": "Travel-ready",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -493,7 +493,7 @@
     },
     "palm-free": {
         "name": "Palm-free",
-        "count": 62,
+        "count": 63,
         "approved": false,
         "ignored": false
     },
@@ -511,7 +511,7 @@
     },
     "rhassoul clay": {
         "name": "Rhassoul clay",
-        "count": 15,
+        "count": 16,
         "approved": false,
         "ignored": false
     },
@@ -613,13 +613,13 @@
     },
     "oatmeal, argan oil, brown iron oxide": {
         "name": "Oatmeal, Argan Oil, Brown Iron Oxide",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "cetearyl alcohol, behentrimonium methosulfate, cocoa butter": {
         "name": "Cetearyl Alcohol, Behentrimonium Methosulfate, Cocoa Butter",
-        "count": 12,
+        "count": 14,
         "approved": false,
         "ignored": false
     },
@@ -649,13 +649,13 @@
     },
     "cruelty-free": {
         "name": "Cruelty-Free",
-        "count": 34,
+        "count": 37,
         "approved": false,
         "ignored": false
     },
     "plastic-free shipping": {
         "name": "Plastic-Free Shipping",
-        "count": 4,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -913,13 +913,13 @@
     },
     "e, d-panthenol(vt": {
         "name": "E, D-Panthenol(Vt",
-        "count": 26,
+        "count": 29,
         "approved": false,
         "ignored": false
     },
     "vitamin e, e-panthenol (vt": {
         "name": "Vitamin E, E-panthenol (Vt",
-        "count": 52,
+        "count": 58,
         "approved": false,
         "ignored": false
     },
@@ -955,7 +955,7 @@
     },
     "coco glucoside": {
         "name": "Coco Glucoside",
-        "count": 4,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -997,19 +997,19 @@
     },
     "our generous 3": {
         "name": "Our generous 3",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "satsuma orange (orange)-a gorgeous orange scent": {
         "name": "Satsuma Orange (orange)-A gorgeous orange scent",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "may chang essential oil": {
         "name": "May Chang essential oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1021,7 +1021,7 @@
     },
     "made from 100": {
         "name": "Made from 100",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -1093,7 +1093,7 @@
     },
     "each bar weighs approximately 4 oz": {
         "name": "Each bar weighs approximately 4 oz",
-        "count": 9,
+        "count": 10,
         "approved": false,
         "ignored": false
     },
@@ -1117,13 +1117,13 @@
     },
     "silk protein": {
         "name": "Silk Protein",
-        "count": 9,
+        "count": 12,
         "approved": false,
         "ignored": false
     },
     "organic coconut oil": {
         "name": "Organic Coconut oil",
-        "count": 120,
+        "count": 121,
         "approved": false,
         "ignored": false
     },
@@ -1153,7 +1153,7 @@
     },
     "each bar/puk is approximately 2": {
         "name": "Each Bar/puk is approximately 2",
-        "count": 5,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -1177,19 +1177,19 @@
     },
     "cocoyl isethionate": {
         "name": "Cocoyl Isethionate",
-        "count": 3,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "vitamins b5 & e": {
         "name": "Vitamins B5 & E",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "vegetable glycerin, panthenol vitamin b5": {
         "name": "Vegetable Glycerin, Panthenol Vitamin B5",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1201,25 +1201,25 @@
     },
     "rspo certified cetyl alcohol": {
         "name": "RSPO Certified Cetyl Alcohol",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "certified organic babassu seed oil": {
         "name": "Certified Organic Babassu seed oil",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "rspo stearic acid": {
         "name": "RSPO Stearic Acid",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "butyrospermum parkii butter, polyglyceryl-4 oleate, glyceryl": {
         "name": "Butyrospermum Parkii Butter, Polyglyceryl-4 Oleate, Glyceryl",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -1231,19 +1231,19 @@
     },
     "saponified cocoa butter": {
         "name": "Saponified Cocoa Butter",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "camelina oil": {
         "name": "Camelina Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "cocoa powder": {
         "name": "Cocoa Powder",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1255,13 +1255,13 @@
     },
     "no animal by-products": {
         "name": "No animal by-products",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "oil, eucalyptus essential oil": {
         "name": "Oil, Eucalyptus Essential Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1303,13 +1303,13 @@
     },
     "travel-friendly, eco-friendly, plastic-free": {
         "name": "Travel-friendly, eco-friendly, plastic-free",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "each bar weighs approximately 4oz": {
         "name": "Each bar weighs approximately 4oz",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -1339,7 +1339,7 @@
     },
     "convenient and travel-friendly": {
         "name": "Convenient and Travel-Friendly",
-        "count": 18,
+        "count": 20,
         "approved": false,
         "ignored": false
     },
@@ -1351,13 +1351,13 @@
     },
     "b-5), oat protein, silk": {
         "name": "B-5), Oat Protein, Silk",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "alcohol, cocoa butter": {
         "name": "Alcohol, Cocoa Butter",
-        "count": 6,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
@@ -1393,19 +1393,19 @@
     },
     "made of 100": {
         "name": "Made of 100",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "approximately  3&quot": {
         "name": "Approximately  3&quot",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "diameter  x 1": {
         "name": "Diameter  x 1",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1423,7 +1423,7 @@
     },
     "fermented green tea extract": {
         "name": "Fermented Green Tea Extract",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -1447,7 +1447,7 @@
     },
     "platensis powder": {
         "name": "Platensis Powder",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1501,7 +1501,7 @@
     },
     "ei0b8": {
         "name": "EI0b8",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -1513,25 +1513,25 @@
     },
     "bottle-free, zero waste": {
         "name": "Bottle-free, zero waste",
-        "count": 6,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
     "almond, patchouli, benzoin), zinc oxide": {
         "name": "ALMOND, PATCHOULI, BENZOIN), ZINC OXIDE",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "sodium cocoyl isethionate (coconut oil": {
         "name": "Sodium Cocoyl Isethionate (Coconut Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "colza oil": {
         "name": "Colza Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1549,13 +1549,13 @@
     },
     "the fragrance": {
         "name": "The fragrance",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "e oil": {
         "name": "E oil",
-        "count": 3,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -1627,7 +1627,7 @@
     },
     "btms 50 and 25": {
         "name": "BTMS 50 and 25",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1651,7 +1651,7 @@
     },
     "pro-vitamin b 5), quinoa protein, mica": {
         "name": "Pro-Vitamin B 5), Quinoa Protein, Mica",
-        "count": 4,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -1663,7 +1663,7 @@
     },
     "quinoa protein": {
         "name": "Quinoa Protein",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -1693,7 +1693,7 @@
     },
     "plastic-free": {
         "name": "Plastic-Free",
-        "count": 5,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -1705,7 +1705,7 @@
     },
     "comes in a re-usable tin": {
         "name": "Comes in a re-usable tin",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -1969,7 +1969,7 @@
     },
     "water, sodium hydroxide": {
         "name": "Water, Sodium Hydroxide",
-        "count": 6,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
@@ -2023,7 +2023,7 @@
     },
     "rosemary extract": {
         "name": "Rosemary Extract",
-        "count": 4,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -2047,7 +2047,7 @@
     },
     "mango butter": {
         "name": "Mango Butter",
-        "count": 22,
+        "count": 23,
         "approved": false,
         "ignored": false
     },
@@ -2317,19 +2317,19 @@
     },
     "paraben-free": {
         "name": "Paraben-Free",
-        "count": 4,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
     "phthalate-free": {
         "name": "Phthalate-Free",
-        "count": 4,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
     "almond oil": {
         "name": "Almond Oil",
-        "count": 4,
+        "count": 10,
         "approved": false,
         "ignored": false
     },
@@ -2377,7 +2377,7 @@
     },
     "we are proud to be cruelty-free": {
         "name": "We are proud to be cruelty-free",
-        "count": 39,
+        "count": 40,
         "approved": false,
         "ignored": false
     },
@@ -2461,7 +2461,7 @@
     },
     "sunflower oil": {
         "name": "Sunflower Oil",
-        "count": 7,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
@@ -2809,7 +2809,7 @@
     },
     "essential oil or fragrance": {
         "name": "Essential Oil or Fragrance",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -2965,7 +2965,7 @@
     },
     "spa-style thank you gifts": {
         "name": "Spa-style thank you gifts",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3283,13 +3283,13 @@
     },
     "himalayan pink salt": {
         "name": "Himalayan Pink Salt",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "tussah silk (cruelty-free)": {
         "name": "Tussah Silk (cruelty-free)",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -3343,25 +3343,25 @@
     },
     "long-lasting & effective": {
         "name": "Long-Lasting & Effective",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "a compact 3": {
         "name": "A compact 3",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "eco-friendly & plastic-free": {
         "name": "Eco-Friendly & Plastic-Free",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
     "b5), and dimethicone": {
         "name": "B5), and dimethicone",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -3391,7 +3391,7 @@
     },
     "this listing is for one 0": {
         "name": "This listing is for one 0",
-        "count": 5,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -3445,19 +3445,19 @@
     },
     "shea butter & coconut oil": {
         "name": "Shea Butter & Coconut Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "h-balanced, non-irritating wash": {
         "name": "H-balanced, non-irritating wash",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "reiki-infused": {
         "name": "Reiki-Infused",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3469,13 +3469,13 @@
     },
     "plant extracts & natural essential oil": {
         "name": "Plant Extracts & Natural Essential Oil",
-        "count": 4,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
     "oils natural fragrance": {
         "name": "Oils Natural Fragrance",
-        "count": 4,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -3523,13 +3523,13 @@
     },
     "essential oil, citric acid": {
         "name": "Essential Oil, Citric Acid",
-        "count": 1,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "oil, fragrance/essential oil (phthalate-free), dimethicone (s": {
         "name": "Oil, Fragrance/Essential Oil (Phthalate-Free), Dimethicone (S",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3541,7 +3541,7 @@
     },
     "tallow, gentle surfactants, plant-based conditioners, nourish": {
         "name": "Tallow, gentle surfactants, plant-based conditioners, nourish",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3571,7 +3571,7 @@
     },
     "sodium hydroxide, tea tree essential oil": {
         "name": "Sodium Hydroxide, Tea Tree Essential Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -3613,7 +3613,7 @@
     },
     "i charge for my high-end shampoo": {
         "name": "I charge for my high-end shampoo",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -3709,7 +3709,7 @@
     },
     "patchouli essential oil": {
         "name": "Patchouli essential oil",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -3727,7 +3727,7 @@
     },
     "kalahari melon seed oil": {
         "name": "Kalahari Melon Seed oil",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -3739,7 +3739,7 @@
     },
     "sulfate-free": {
         "name": "Sulfate-Free",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -3799,31 +3799,31 @@
     },
     "asian secret--camellia seed oil": {
         "name": "Asian secret--camellia seed oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "sodium cocoyl isethionate (coconut-based surfactant cleanser": {
         "name": "Sodium cocoyl isethionate (coconut-based surfactant cleanser",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "dl panthenol (provitamin b-5)": {
         "name": "DL Panthenol (ProVitamin B-5)",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "cambrian blue clay": {
         "name": "Cambrian blue clay",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
     "these shampoo bars weigh 3": {
         "name": "These shampoo bars weigh 3",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -4057,7 +4057,7 @@
     },
     "no palm oil": {
         "name": "No Palm Oil",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -4075,13 +4075,13 @@
     },
     "proposition 65 list": {
         "name": "Proposition 65 list",
-        "count": 7,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
     "prop 65 list": {
         "name": "Prop 65 list",
-        "count": 7,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
@@ -4141,7 +4141,7 @@
     },
     "occurs naturally in essential oil": {
         "name": "Occurs naturally in essential oil",
-        "count": 23,
+        "count": 25,
         "approved": false,
         "ignored": false
     },
@@ -4159,7 +4159,7 @@
     },
     "ci 77007": {
         "name": "CI 77007",
-        "count": 7,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
@@ -4183,7 +4183,7 @@
     },
     "ci 77288": {
         "name": "CI 77288",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -4225,7 +4225,7 @@
     },
     "built-in loofah gently exfoliates": {
         "name": "Built-in loofah gently exfoliates",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -4579,7 +4579,7 @@
     },
     "cocos nucifera (coconut) oil": {
         "name": "Cocos Nucifera (Coconut) Oil",
-        "count": 7,
+        "count": 9,
         "approved": false,
         "ignored": false
     },
@@ -5209,13 +5209,13 @@
     },
     "black castor oil": {
         "name": "Black Castor Oil",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
     "no fragrance": {
         "name": "No Fragrance",
-        "count": 6,
+        "count": 7,
         "approved": false,
         "ignored": false
     },
@@ -5383,31 +5383,31 @@
     },
     "burdock oil": {
         "name": "Burdock Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "hydrolyzed wheat germ extract": {
         "name": "Hydrolyzed Wheat Germ Extract",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "nettle extract": {
         "name": "Nettle Extract",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "peppermint oil": {
         "name": "Peppermint Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "use within 6 moons": {
         "name": "Use within 6 moons",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -5419,7 +5419,7 @@
     },
     "zero waste shampoo - plastic-free shipping": {
         "name": "Zero waste Shampoo - Plastic-Free Shipping",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -5443,7 +5443,7 @@
     },
     "milk bar soap with fragrance": {
         "name": "Milk Bar Soap with fragrance",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -5485,7 +5485,7 @@
     },
     "tetrasodium iminodisuccinate, tetrasodium etidronate, red 33": {
         "name": "Tetrasodium Iminodisuccinate, Tetrasodium Etidronate, Red 33",
-        "count": 2,
+        "count": 3,
         "approved": false,
         "ignored": false
     },
@@ -5497,7 +5497,7 @@
     },
     "fragrance (phthalate-free)": {
         "name": "Fragrance (phthalate-free)",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -5869,7 +5869,7 @@
     },
     "weight varies from 3 to 3": {
         "name": "Weight varies from 3 to 3",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -5941,7 +5941,7 @@
     },
     "butter, mica,  fragrance": {
         "name": "Butter, Mica,  Fragrance",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -6271,13 +6271,13 @@
     },
     "these bars are 3": {
         "name": "These bars are 3",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "jamaican black castor oil": {
         "name": "Jamaican black castor oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -7495,7 +7495,7 @@
     },
     "black jamaican castor oil": {
         "name": "Black Jamaican Castor Oil",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -7603,7 +7603,7 @@
     },
     "seed oil": {
         "name": "Seed Oil",
-        "count": 2,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -7915,7 +7915,7 @@
     },
     "set of 15": {
         "name": "Set of 15",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8095,7 +8095,7 @@
     },
     "chemical-free": {
         "name": "Chemical-Free",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8671,7 +8671,7 @@
     },
     "pro-vitamin b5), fragrance, skin safe colorant": {
         "name": "Pro-Vitamin B5), fragrance, skin safe colorant",
-        "count": 3,
+        "count": 4,
         "approved": false,
         "ignored": false
     },
@@ -8755,7 +8755,7 @@
     },
     "s), finely ground oatmeal, alkanet powder": {
         "name": "S), FINELY GROUND OATMEAL, ALKANET POWDER",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8797,19 +8797,19 @@
     },
     "peg-150 distearate, polyquaternium-71, polyquaternium-80, acr": {
         "name": "PEG-150 Distearate, Polyquaternium-71, Polyquaternium-80, Acr",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "copolymer, glycol distearate, laureth-4, phenoxyethanol, hexy": {
         "name": "Copolymer, Glycol Distearate, Laureth-4, Phenoxyethanol, Hexy",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "glycol, caprylyl glycol, ethylhexylglycerin, fragrance": {
         "name": "Glycol, Caprylyl Glycol, Ethylhexylglycerin, Fragrance",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8851,7 +8851,7 @@
     },
     "panthenol provitamin b5 and honey": {
         "name": "Panthenol Provitamin B5 and Honey",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -8917,13 +8917,13 @@
     },
     "rosemary - supports scalp health": {
         "name": "Rosemary - Supports scalp health",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "mint - refreshes scalp": {
         "name": "Mint - Refreshes scalp",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -10159,19 +10159,19 @@
     },
     "rosemary verbenone, castor oil": {
         "name": "Rosemary Verbenone, Castor Oil",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "cedar shampoo bar, anti-aging facial bar": {
         "name": "Cedar Shampoo Bar, Anti-aging Facial Bar",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "bar sizes range for 4-8 oz": {
         "name": "Bar sizes range for 4-8 oz",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -10183,7 +10183,7 @@
     },
     "these shampoo bars are 100": {
         "name": "These shampoo bars are 100",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -11905,18 +11905,984 @@
     },
     "battle green pocket comb - it&": {
         "name": "Battle Green pocket comb - it&",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "same high-quality formula as individual bars": {
         "name": "Same high-quality formula as individual bars",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
     "h-balanced": {
         "name": "H-balanced",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "rice starch (15": {
+        "name": "Rice Starch (15",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "hydrolyzed rice protein (4": {
+        "name": "Hydrolyzed Rice Protein (4",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "camellia seed oil (5": {
+        "name": "Camellia Seed Oil (5",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "cocamidopropyl betaine (11": {
+        "name": "Cocamidopropyl Betaine (11",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "each bars weighs approximately 4": {
+        "name": "Each bars weighs approximately 4",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "bar 95g minimum": {
+        "name": "Bar 95g minimum",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "stick with it - you won&": {
+        "name": "Stick with it - you won&",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "manuka honey, dl-panthenol, optiphen": {
+        "name": "Manuka Honey, DL-Panthenol, Optiphen",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "bar is 2 oz": {
+        "name": "Bar is 2 oz",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "argon oil": {
+        "name": "Argon Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sweet almond oil, persimmon extract": {
+        "name": "Sweet Almond Oil, Persimmon Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "greek yogurt, honeyquat, silk, d-panthenol": {
+        "name": "Greek Yogurt, Honeyquat, Silk, d-Panthenol",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "encased in 100": {
+        "name": "Encased in 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "simmondsia chinensis seed (jojoba) oil": {
+        "name": "Simmondsia Chinensis Seed (Jojoba) Oil",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "d-panthenol, fragrance, phenoxyethanol, mica (for color)": {
+        "name": "D-Panthenol, Fragrance, Phenoxyethanol, Mica (For Color)",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "lactic acid": {
+        "name": "Lactic Acid",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "dfjinn0oi-3/": {
+        "name": "DFjInn0oi-3/",
+        "count": 4,
+        "approved": false,
+        "ignored": false
+    },
+    "safe for color-treated hair": {
+        "name": "Safe for color-treated hair",
+        "count": 4,
+        "approved": false,
+        "ignored": false
+    },
+    "hydrolyzed rice protein": {
+        "name": "HYDROLYZED RICE PROTEIN",
+        "count": 4,
+        "approved": false,
+        "ignored": false
+    },
+    "panthenol (vitamin b5)": {
+        "name": "PANTHENOL (VITAMIN B5)",
+        "count": 7,
+        "approved": false,
+        "ignored": false
+    },
+    "promotes fuller-feeling hair": {
+        "name": "Promotes fuller-feeling hair",
+        "count": 4,
+        "approved": false,
+        "ignored": false
+    },
+    "net wt 9 oz (255 g)": {
+        "name": "Net Wt 9 oz (255 g)",
+        "count": 4,
+        "approved": false,
+        "ignored": false
+    },
+    "cupuacu butter": {
+        "name": "Cupuacu butter",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "e oil, and wheat germ oil": {
+        "name": "E Oil, and Wheat Germ Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "b5, vitamin e oil": {
+        "name": "B5, Vitamin E Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "b5 and gentle cleansing agents": {
+        "name": "B5 and gentle cleansing agents",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "eco-friendly lifestyle": {
+        "name": "Eco-Friendly lifestyle",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "plant-based and earth-friendly": {
+        "name": "Plant-based and earth-friendly",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "potassium sorbate & fragrance oil": {
+        "name": "Potassium Sorbate & Fragrance oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "aloe vera gel, 100": {
+        "name": "Aloe Vera Gel, 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "includes 2 bamboo soap savers": {
+        "name": "INCLUDES 2 BAMBOO SOAP SAVERS",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "each bar will last 6-8 weeks": {
+        "name": "Each bar will last 6-8 weeks",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "just delightful and oh-so-summery": {
+        "name": "Just delightful and oh-so-summery",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "lemon powder": {
+        "name": "Lemon Powder",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "comes in 8oz or 16oz sizing": {
+        "name": "Comes in 8oz or 16oz sizing",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "hydrolyzed rice protein (1": {
+        "name": "Hydrolyzed Rice Protein (1",
+        "count": 3,
+        "approved": false,
+        "ignored": false
+    },
+    "silk protein (1": {
+        "name": "Silk Protein (1",
+        "count": 3,
+        "approved": false,
+        "ignored": false
+    },
+    "formulated with btms-25 & cetearyl alcohol": {
+        "name": "Formulated with BTMS-25 & Cetearyl Alcohol",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "support healthy-looking ends": {
+        "name": "Support healthy-looking ends",
+        "count": 3,
+        "approved": false,
+        "ignored": false
+    },
+    "net wt 8 oz (227 g)": {
+        "name": "Net Wt 8 oz (227 g)",
+        "count": 3,
+        "approved": false,
+        "ignored": false
+    },
+    "allergen-free": {
+        "name": "Allergen-free",
+        "count": 3,
+        "approved": false,
+        "ignored": false
+    },
+    "available in 8oz or 16oz size": {
+        "name": "Available in 8oz or 16oz size",
+        "count": 3,
+        "approved": false,
+        "ignored": false
+    },
+    "ium hydroxide, fragrance, himalayan salt": {
+        "name": "IUM HYDROXIDE, FRAGRANCE, HIMALAYAN SALT",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "enjoy a 100": {
+        "name": "Enjoy a 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "lavender fair herbal bath salt 8": {
+        "name": "Lavender Fair Herbal Bath Salt 8",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "see 4 bar soaps selection below": {
+        "name": "See 4 bar soaps selection below",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "the 50g features a shaker top": {
+        "name": "The 50g features a shaker top",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "lecithin,  paraben-free preservative": {
+        "name": "Lecithin,  Paraben-Free Preservative",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "garden mint), plant-based colorants": {
+        "name": "Garden Mint), Plant-Based Colorants",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "e oil, optiphen plus, citric acid": {
+        "name": "E oil, optiphen plus, citric acid",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "betaine, aloe vera, grapeseed oil": {
+        "name": "Betaine, Aloe Vera, Grapeseed Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "olive oil, castor oil": {
+        "name": "Olive Oil, Castor Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "no soapy build-up, no heavy residue": {
+        "name": "No soapy build-up, no heavy residue",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "eco-friendly packaging & a fun surprise": {
+        "name": "Eco-Friendly Packaging & A Fun Surprise",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "residue-free": {
+        "name": "Residue-Free",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "compact, lightweight, and mess-free": {
+        "name": "Compact, lightweight, and mess-free",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "long-lasting solid formula)": {
+        "name": "Long-lasting solid formula)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "let your dreads air-dry": {
+        "name": "Let your dreads air-dry",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "plastic-free, concentrated & long-lasting": {
+        "name": "Plastic-free, concentrated & long-lasting",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "natural/no added fragrance": {
+        "name": "Natural/No Added Fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "eco-conscious packaging": {
+        "name": "Eco-conscious packaging",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "extract, d-alpha-tocopherol (vitamin e), certified essential": {
+        "name": "Extract, D-Alpha-Tocopherol (Vitamin E), Certified Essential",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "mess-free & spill-proof": {
+        "name": "Mess-free & spill-proof",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "reusable & eco-friendly packaging": {
+        "name": "Reusable & eco-friendly packaging",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "depth 0": {
+        "name": "Depth 0",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "the finished product weight 1": {
+        "name": "The finished product weight 1",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "barber shoppe -top notes": {
+        "name": "BARBER SHOPPE -Top Notes",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "bottom - woody, vanilla, tonka bean": {
+        "name": "Bottom - Woody, Vanilla, Tonka Bean",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "top - lemon, herbal": {
+        "name": "Top - Lemon, Herbal",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "middle - neroli, lily, jasmine": {
+        "name": "Middle - Neroli, Lily, Jasmine",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "bottom - patchouli, musk, vetiver": {
+        "name": "Bottom - Patchouli, Musk, Vetiver",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "b-5)  rhassoul & yellow clay": {
+        "name": "B-5)  Rhassoul & Yellow Clay",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "travel-friendly, compact, and reduces plastic waste": {
+        "name": "Travel-friendly, compact, and reduces plastic waste",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "ocean / marine fragrance": {
+        "name": "Ocean / Marine Fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sulfate-free, paraben-free, color-safe, non-toxic, travel-siz": {
+        "name": "Sulfate-free, paraben-free, color-safe, non-toxic, travel-siz",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "anti-aging properties": {
+        "name": "Anti-aging properties",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "gan oil, and castor oil": {
+        "name": "GAN OIL, and CASTOR OIL",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "hair is made up of 90": {
+        "name": "Hair is made up of 90",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "hair growth oil": {
+        "name": "Hair Growth Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "and get 20": {
+        "name": "And get 20",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "aliceadditionaloff20": {
+        "name": "ALICEADDITIONALOFF20",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "salicylic acid": {
+        "name": "Salicylic Acid",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "rose hip powder": {
+        "name": "Rose Hip Powder",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "polyquaternium 7 (organic conditioner)": {
+        "name": "Polyquaternium 7 (organic conditioner)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "aloe barbadensis leaf juice powder": {
+        "name": "Aloe Barbadensis Leaf Juice Powder",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "soaps are vegan and cruelty-free": {
+        "name": "Soaps are vegan and cruelty-free",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "tea tree, peppermint, lavender-rosemary, love spell": {
+        "name": "Tea tree, peppermint, Lavender-Rosemary, Love Spell",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "lavender-rosemary, love spell": {
+        "name": "Lavender-Rosemary, Love Spell",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "h range between 5": {
+        "name": "H range between 5",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "net weight is 4": {
+        "name": "Net weight is 4",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sorbic acid": {
+        "name": "Sorbic Acid",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "b-5, also called pantothenic acid": {
+        "name": "B-5, also called pantothenic acid",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "olivem-1000 is a super product": {
+        "name": "Olivem-1000 is a super product",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "tsa-friendly, high lather shampoo bar": {
+        "name": "TSA-friendly, high lather shampoo bar",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "distearoylethyl dimonium chloride, cetyl alcohol": {
+        "name": "Distearoylethyl Dimonium Chloride, Cetyl Alcohol",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "shea nut (butyrospermum parkii) butter": {
+        "name": "Shea nut (Butyrospermum Parkii) butter",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "indigofera tinctoria (indigo) root extract": {
+        "name": "Indigofera Tinctoria (Indigo) Root Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "clitoria ternatea (butterfly pea) powder": {
+        "name": "Clitoria ternatea (Butterfly Pea) powder",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "citrus medica limonum (lemon) peel oil": {
+        "name": "Citrus Medica Limonum (Lemon) Peel Oil",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "lavandula angustifolia (lavender) flower oil": {
+        "name": "Lavandula angustifolia (Lavender) Flower Oil",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "pogostemon cablin (patchouli) oil": {
+        "name": "Pogostemon Cablin (Patchouli) Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "coco-glucoside (and)": {
+        "name": "Coco-Glucoside (and)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "patchouli) oil": {
+        "name": "Patchouli) Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "nettle and mustard oil": {
+        "name": "Nettle and Mustard Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "tone-correcting magic": {
+        "name": "Tone-Correcting Magic",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "eco-friendly choice": {
+        "name": "Eco-Friendly Choice",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "caa, fragrance, polysorbate 20, preservative, edta": {
+        "name": "CAA, fragrance, polysorbate 20, preservative, EDTA",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sulfate-free & color-safe": {
+        "name": "Sulfate-free & color-safe",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "nettle leaf extract": {
+        "name": "Nettle Leaf Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "saw palmetto extract": {
+        "name": "Saw Palmetto Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "fo-ti extract": {
+        "name": "Fo-Ti Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "burdock extract": {
+        "name": "Burdock Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "red panax ginseng extract": {
+        "name": "Red Panax Ginseng Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "brahmi extract": {
+        "name": "Brahmi Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "mulberry extract": {
+        "name": "Mulberry Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "thyme extract": {
+        "name": "Thyme Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "melissa leaf extract": {
+        "name": "Melissa Leaf Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "peppermint leaf extract": {
+        "name": "Peppermint Leaf Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "horsetail leaf extract": {
+        "name": "Horsetail Leaf Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "yucca leaf extract": {
+        "name": "Yucca Leaf Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "rosemary leaf extract": {
+        "name": "Rosemary Leaf Extract",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sodium benzoate": {
+        "name": "Sodium Benzoate",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "moroccan argan oil, vitamin e oil": {
+        "name": "Moroccan argan oil, vitamin E oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "betaine is a 100": {
+        "name": "Betaine is a 100",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "t, zincpt, or om-1563)": {
+        "name": "T, ZINCPT, or OM-1563)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "organic pure oil": {
+        "name": "Organic Pure Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "equisetum arvense), batana oil": {
+        "name": "Equisetum arvense), Batana Oil",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "it is a 5 ounce bar": {
+        "name": "It is a 5 ounce bar",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "usually lasts about 50 washes": {
+        "name": "Usually lasts about 50 washes",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "top - lavender and rose": {
+        "name": "Top - Lavender and Rose",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "middle - ivy and jasmine": {
+        "name": "Middle - Ivy and Jasmine",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "base - musk and white musk": {
+        "name": "Base - Musk and White musk",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "dl panthenol (provitamin b-5), are dynamite": {
+        "name": "DL Panthenol (ProVitamin B-5), are dynamite",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "root extract, quinoa protein": {
+        "name": "Root Extract, Quinoa Protein",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "clay and pro vitamin b5": {
+        "name": "Clay and Pro Vitamin B5",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "purple clay": {
+        "name": "Purple Clay",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "green clay": {
+        "name": "Green Clay",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "infused with ghk-cu copper peptides": {
+        "name": "Infused with GHK-Cu Copper Peptides",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "vegan fragrance": {
+        "name": "Vegan Fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "vitamin b5)": {
+        "name": "Vitamin B5)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sodium hydroxide (lye), sea salt, fragrance": {
+        "name": "Sodium Hydroxide (Lye), Sea Salt, Fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "youth-dew travel case": {
+        "name": "Youth-Dew travel case",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "this luxurious 3": {
+        "name": "This luxurious 3",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "soap base, cosmetic-grade colorants, fragrance": {
+        "name": "Soap base, cosmetic-grade colorants, fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "mandarin fragrance": {
+        "name": "Mandarin fragrance",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "minnesota goat milk and skin-loving oils": {
+        "name": "Minnesota goat milk and skin-loving oils",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "gift-ready packaging available": {
+        "name": "Gift-ready packaging available",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "gift-ready packaging": {
+        "name": "Gift-Ready Packaging",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "self-care rituals": {
+        "name": "Self-care rituals",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "spa-inspired bathroom d": {
+        "name": "Spa-inspired bathroom d",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "set of 4 handmade soap bars": {
+        "name": "Set of 4 handmade soap bars",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "generously sized, long-lasting bars": {
+        "name": "Generously sized, long-lasting bars",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "set of 2 personalized hand soap": {
+        "name": "SET OF 2 Personalized Hand Soap",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "plastic pump bottles - 6&quot": {
+        "name": "Plastic Pump Bottles - 6&quot",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "choice of 2 complimentary designs": {
+        "name": "Choice of 2 Complimentary Designs",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "business days are considered monday-friday": {
+        "name": "Business days are considered Monday-Friday",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    }
+}    "with over 28 hand-selected colors, you&": {
+        "name": "With over 28 hand-selected colors, you&",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "bag (16 oz)": {
+        "name": "Bag (16 oz)",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "packaged in eco-friendly drawstring bag": {
+        "name": "Packaged in eco-friendly drawstring bag",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "biodegradable, plastic-free, and sustainable": {
+        "name": "Biodegradable, plastic-free, and sustainable",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "hand-packed with care in the usa": {
+        "name": "Hand-packed with care in the USA",
         "count": 1,
         "approved": false,
         "ignored": false
