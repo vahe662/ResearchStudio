@@ -154,12 +154,11 @@ class EtsyHydrationScraper:
         })
 
         # 5. Execute via provider with Adaptive Retries
-        logger.info(f"Executing verified hydration request for {len(lc_args['listing_ids'])} listings")
+        logger.info(
+            f"Executing verified hydration request for "
+            f"{len(lc_args['listing_ids'])} listings"
+        )
         self._capture_request(api_url, post_payload, headers)
-
-        from ui.debug.debug_manager import DebugManager
-        tracker = DebugManager.instance().listings()
-        tracker.hydration_started(lc_args['listing_ids'])
 
         import time
         max_retries = 3
@@ -168,24 +167,38 @@ class EtsyHydrationScraper:
                 try:
                     if retry > 0:
                         self.stats["retries"] += 1
-                        wait = 2 ** retry # Exponential backoff
-                        logger.info(f"Retrying hydration ({retry}/{max_retries}) after {wait}s...")
+                        wait = 2 ** retry
+                        logger.info(
+                            f"Retrying hydration ({retry}/{max_retries}) "
+                            f"after {wait}s..."
+                        )
                         time.sleep(wait)
-                        
-                    response = self.provider.post(api_url, post_payload, headers=headers, session_id=session_id)
+
+                    response = self.provider.post(
+                        api_url,
+                        post_payload,
+                        headers=headers,
+                        session_id=session_id
+                    )
+
                     if response:
                         self.stats["successes"] += 1
                         return response
                     else:
-                        logger.warning(f"Empty response from hydration API (Retry {retry})")
+                        logger.warning(
+                            f"Empty response from hydration API (Retry {retry})"
+                        )
+
                 except Exception as e:
-                    logger.error(f"Hydration request error (Retry {retry}): {e}")
-        finally:
-            tracker.hydration_finished(lc_args['listing_ids'])
-                
+                    logger.error(
+                        f"Hydration request error (Retry {retry}): {e}"
+                    )
+
+        except Exception:
+            raise
+
         self.stats["failures"] += 1
         return None
-
     def _capture_request(self, url, body, headers, suffix=""):
         try:
             import os

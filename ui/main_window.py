@@ -414,99 +414,177 @@ class MainWindow(QMainWindow):
     def update_listing(self, row, details, stats, generation=None):
         if not self.etsy_page or not self.table:
             return
-            
+
+        # Reject stale callbacks BEFORE touching the debug tracker.
+        if (
+                generation is not None
+                and hasattr(self.etsy_page, "generation")
+                and self.etsy_page.generation != generation
+        ):
+            return
+
         from ui.debug.debug_manager import DebugManager
+
         tracker = DebugManager.instance().listings()
-        target_id = str(details.get("listing_id")) if details and "listing_id" in details else None
-        
+
+        target_id = (
+            str(details.get("listing_id"))
+            if details and "listing_id" in details
+            else None
+        )
+
         # INSTRUMENTATION
         import threading
-        print(f"[TIMELINE] {target_id} | Thread: {threading.current_thread().name} | Gen: {generation} | TS: {time.time()} | ACTION: MainWindow.update_listing ENTERED")
-        
+
+        print(
+            f"[TIMELINE] {target_id} | "
+            f"Thread: {threading.current_thread().name} | "
+            f"Gen: {generation} | "
+            f"TS: {time.time()} | "
+            f"ACTION: MainWindow.update_listing ENTERED"
+        )
+
+        start_update = None
+
         if target_id:
-            TRACKER.record_timestamp(target_id, "ResultsTable update START")
+            TRACKER.record_timestamp(
+                target_id,
+                "ResultsTable update START"
+            )
             TRACKER.increment_count("ui_row_updates")
             start_update = time.time()
             tracker.ui_update_started(target_id)
-            
-        try:
-            # Validate generation if provided
-            if generation is not None and hasattr(self.etsy_page, 'generation'):
-                if self.etsy_page.generation != generation:
-                    return
 
-            # -----------------------------------------------------------------
-            # Verify listing identity to prevent race conditions during list replacement
-            # -----------------------------------------------------------------
+        try:
+            # -------------------------------------------------------------
+            # Verify listing identity
+            # -------------------------------------------------------------
             listing = None
-            
-            # Use ID-based lookup primarily if ID is provided in details
+
             if target_id:
-                # First try the suggested row (O(1))
-                if 0 <= row < len(self.products) and self.products[row].listing_id == target_id:
+                if (
+                        0 <= row < len(self.products)
+                        and str(self.products[row].listing_id) == target_id
+                ):
                     listing = self.products[row]
                 else:
-                    # Look it up in O(1) via map
                     listing = self._product_map.get(target_id)
+
                     if listing:
-                        # Get row in O(1) via map
-                        row = self._product_row_map.get(target_id, row)
+                        row = self._product_row_map.get(
+                            target_id,
+                            row
+                        )
+
             elif 0 <= row < len(self.products):
-                # Fallback to row index if no ID provided (should not happen with new loader)
                 listing = self.products[row]
 
             if not listing:
                 logging.warning(
-                    "update_listing(): LISTING NOT FOUND | row=%s | listing_id=%s | total=%s",
+                    "update_listing(): LISTING NOT FOUND | "
+                    "row=%s | listing_id=%s | total=%s",
                     row,
                     target_id,
                     len(self.products),
                 )
                 return
 
-            # Update Progress Bar during detail loading phase (50% to 100%)
+            # -------------------------------------------------------------
+            # Update progress
+            # -------------------------------------------------------------
             total = len(self.products)
+
             if total > 0:
                 val = 50 + int(((row + 1) / total) * 50)
                 self.progress.setValue(min(100, val))
 
-            # Update Status Bar with Queue Statistics
-            msg = (f"Discovery: {stats['rendered']} Rendered, {stats['shadow']} Shadow | "
-                   f"Queue: {stats['queued']} Queued, {stats['downloaded']} Downloaded | "
-                   f"Results: {stats['succeeded']} Succeeded, {stats['failed']} Failed | "
-                   f"Coverage: {stats['coverage']:.1f}%")
+            # -------------------------------------------------------------
+            # Update status bar
+            # -------------------------------------------------------------
+            msg = (
+                f"Discovery: {stats['rendered']} Rendered, "
+                f"{stats['shadow']} Shadow | "
+                f"Queue: {stats['queued']} Queued, "
+                f"{stats['downloaded']} Downloaded | "
+                f"Results: {stats['succeeded']} Succeeded, "
+                f"{stats['failed']} Failed | "
+                f"Coverage: {stats['coverage']:.1f}%"
+            )
+
             self.statusBar().showMessage(msg)
 
+            # -------------------------------------------------------------
+            # Update Listing object
+            # -------------------------------------------------------------
             if details:
-                # Update the Listing object properties
                 for key, value in details.items():
                     if hasattr(listing, key):
                         setattr(listing, key, value)
             else:
                 if not listing.title.startswith("[Failed"):
-                    listing.title = f"[Failed to load details] {listing.title}"
+                    listing.title = (
+                        f"[Failed to load details] "
+                        f"{listing.title}"
+                    )
 
-            # Refresh the table via model
-            TRACKER.record_timestamp(target_id, "listingUpdated signal")
-            
-            # INSTRUMENTATION
-            print(f"[TIMELINE] {target_id} | Thread: {threading.current_thread().name} | Gen: {generation} | TS: {time.time()} | ACTION: Emitting listingUpdated (via update_row) | Who: MainWindow.update_listing")
-            
+            # -------------------------------------------------------------
+            # Refresh table
+            # -------------------------------------------------------------
+            if target_id:
+                TRACKER.record_timestamp(
+                    target_id,
+                    "listingUpdated signal"
+                )
+
+            print(
+                f"[TIMELINE] {target_id} | "
+                f"Thread: {threading.current_thread().name} | "
+                f"Gen: {generation} | "
+                f"TS: {time.time()} | "
+                f"ACTION: Emitting listingUpdated "
+                f"(via update_row) | "
+                f"Who: MainWindow.update_listing"
+            )
+
             self.table.source_model.update_row(row)
 
-            # Refresh details panel if this row is selected
+            # -------------------------------------------------------------
+            # Refresh details panel if selected
+            # -------------------------------------------------------------
             current_index = self.table.currentIndex()
+
             if current_index.isValid():
-                source_index = self.table.proxy_model.mapToSource(current_index)
+                source_index = self.table.proxy_model.mapToSource(
+                    current_index
+                )
+
                 if source_index.row() == row:
                     self.details.display_product(listing)
+
         except Exception as e:
-            logging.error(f"Error in update_listing: {e}")
+            logging.error(
+                f"Error in update_listing: {e}",
+                exc_info=True
+            )
+
         finally:
-            if target_id:
-                TRACKER.record_duration(target_id, "ResultsTable update", time.time() - start_update)
-                TRACKER.record_timestamp(target_id, "ResultsTable update END")
-                TRACKER.record_timestamp(target_id, "Completed")
+            if target_id and start_update is not None:
+                TRACKER.record_duration(
+                    target_id,
+                    "ResultsTable update",
+                    time.time() - start_update
+                )
+
+                TRACKER.record_timestamp(
+                    target_id,
+                    "ResultsTable update END"
+                )
+
+                TRACKER.record_timestamp(
+                    target_id,
+                    "Completed"
+                )
+
                 tracker.ui_update_finished(target_id)
 
     def _find_research_table_row(self, listing_id):
