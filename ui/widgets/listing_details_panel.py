@@ -14,8 +14,9 @@ from ui.workers.worker_manager import WorkerManager
 class ListingDetailsPanel(QWidget):
     _image_cache = {}
 
-    def __init__(self):
+    def __init__(self, repository):
         super().__init__()
+        self.repository = repository
         self.worker_manager = WorkerManager.instance()
         self.current_image_url = None
         self.generation = 0
@@ -56,7 +57,12 @@ class ListingDetailsPanel(QWidget):
     def display_product(self, product):
         self.generation += 1
         self.title.setText(f"Title: {product.title}")
-        self.price.setText(f"Price: ${product.price:.2f}")
+        if product.price_min and product.price_max and product.price_min != product.price_max:
+            self.price.setText(
+                f"Price: ${product.price_min:.2f} – ${product.price_max:.2f}"
+            )
+        else:
+            self.price.setText(f"Price: ${product.price:.2f}")
         self.shop.setText(f"Shop: {product.shop}")
         self.rating.setText(f"Rating: {product.rating}")
         self.reviews.setText(f"Reviews: {product.review_count}")

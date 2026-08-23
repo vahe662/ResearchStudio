@@ -154,8 +154,11 @@ class ListingsPage(BasePage):
                 sort_duration, 
                 total_duration
             )
-            
-            self.status.setText(f"{len(items)} listings loaded")
+
+            total_listings = self.repository.count()
+            self.status.setText(
+                f"Showing {len(items):,} of {total_listings:,} listings"
+            )
             self.logger.info("Finished _on_listings_loaded")
         finally:
             Instrumentation.mark_ui_update_end()

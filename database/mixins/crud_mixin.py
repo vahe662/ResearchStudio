@@ -158,25 +158,191 @@ class CrudMixin:
         return [self._row_to_listing(row) for row in rows]
 
     def save_batch(self, listings: list[Listing]) -> None:
-        """Persist multiple listings in a single transaction."""
+        """Persist multiple listings in a single transaction and track price history."""
         if not listings:
             return
+
         for l in listings:
             TRACKER.record_timestamp(l.listing_id, "Repository save START")
+
         start_time_all = time.time()
+
         from ui.debug.debug_manager import DebugManager
         db_tracker = DebugManager.instance().database()
+
         start_wait = time.perf_counter()
+
         try:
             cursor = self.connection.cursor()
+
+            # ---------------------------------------------------------
+            # 1. Read the existing price data before updating listings.
+            # ---------------------------------------------------------
+            listing_ids = [str(listing.listing_id) for listing in listings]
+            placeholders = ",".join(["?"] * len(listing_ids))
+
+            cursor.execute(
+                f"""
+                SELECT listing_id, price, price_min, price_max, currency
+                FROM listings
+                WHERE listing_id IN ({placeholders})
+                """,
+                listing_ids,
+            )
+
+            previous_prices = {
+                str(row[0]): {
+                    "price": row[1],
+                    "price_min": row[2],
+                    "price_max": row[3],
+                    "currency": row[4],
+                }
+                for row in cursor.fetchall()
+            }
+
+            # ---------------------------------------------------------
+            # 2. Determine which listings already have history.
+            # ---------------------------------------------------------
+            cursor.execute(
+                f"""
+                SELECT DISTINCT listing_id
+                FROM listing_price_history
+                WHERE listing_id IN ({placeholders})
+                """,
+                listing_ids,
+            )
+
+            history_listing_ids = {
+                str(row[0])
+                for row in cursor.fetchall()
+            }
+
+            # ---------------------------------------------------------
+            # 3. Build price-history rows.
+            #
+            # First observation:
+            #   - new listing, OR
+            #   - existing listing with no history yet
+            #
+            # Later observations:
+            #   - only record a row when the actual price/range changes
+            # ---------------------------------------------------------
+            price_history_rows = []
+
+            def normalize_price(value):
+                if value is None:
+                    return None
+
+                try:
+                    value = float(value)
+                except (TypeError, ValueError):
+                    return None
+
+                # 0 and negative prices are treated as missing data.
+                return None if value <= 0 else value
+
+            for listing in listings:
+                listing_id = str(listing.listing_id)
+
+                new_price = normalize_price(
+                    getattr(listing, "price", None)
+                )
+                new_price_min = normalize_price(
+                    getattr(listing, "price_min", None)
+                )
+                new_price_max = normalize_price(
+                    getattr(listing, "price_max", None)
+                )
+                new_currency = (
+                    getattr(listing, "currency", None) or ""
+                ).strip().upper()
+
+                # No usable price at all.
+                if (
+                    new_price is None
+                    and new_price_min is None
+                    and new_price_max is None
+                ):
+                    continue
+
+                # A single price is effectively a min/max price too.
+                effective_new_min = (
+                    new_price_min
+                    if new_price_min is not None
+                    else new_price
+                )
+                effective_new_max = (
+                    new_price_max
+                    if new_price_max is not None
+                    else new_price
+                )
+
+                old = previous_prices.get(listing_id)
+
+                # First-ever observation for this listing.
+                if (
+                    old is None
+                    or listing_id not in history_listing_ids
+                ):
+                    price_history_rows.append(
+                        (
+                            listing_id,
+                            new_price,
+                            effective_new_min,
+                            effective_new_max,
+                            new_currency,
+                        )
+                    )
+                    continue
+
+                # Normalize the previous database values.
+                old_price = normalize_price(old["price"])
+                old_min = normalize_price(old["price_min"])
+                old_max = normalize_price(old["price_max"])
+
+                effective_old_min = (
+                    old_min
+                    if old_min is not None
+                    else old_price
+                )
+                effective_old_max = (
+                    old_max
+                    if old_max is not None
+                    else old_price
+                )
+
+                # IMPORTANT:
+                # Currency/metadata changes alone are NOT price changes.
+                changed = (
+                    old_price != new_price
+                    or effective_old_min != effective_new_min
+                    or effective_old_max != effective_new_max
+                )
+
+                if changed:
+                    price_history_rows.append(
+                        (
+                            listing_id,
+                            new_price,
+                            effective_new_min,
+                            effective_new_max,
+                            new_currency
+                            or (old["currency"] or "").strip().upper(),
+                        )
+                    )
+
+            # ---------------------------------------------------------
+            # 4. Save the current listing data exactly as before.
+            # ---------------------------------------------------------
             sql = f"""
                 INSERT INTO listings (
-                    listing_id, title, description, shop, normalized_shop, price, price_min, price_max, 
-                    currency, rating, review_count, bestseller, etsy_pick, category,
-                    materials, ingredients, image_url, image_urls, listing_url, 
-                    ships_from_country
+                    listing_id, title, description, shop, normalized_shop,
+                    price, price_min, price_max, currency, rating,
+                    review_count, bestseller, etsy_pick, category,
+                    materials, ingredients, image_url, image_urls,
+                    listing_url, ships_from_country
                 )
-                VALUES ({','.join(['?']*20)})
+                VALUES ({','.join(['?'] * 20)})
                 ON CONFLICT(listing_id) DO UPDATE SET
                     title=excluded.title,
                     description=excluded.description,
@@ -199,38 +365,105 @@ class CrudMixin:
                     ships_from_country=excluded.ships_from_country,
                     last_updated=CURRENT_TIMESTAMP
             """
-            waiting_time = time.perf_counter() - start_wait
-            db_tracker.query_started(f"BATCH INSERT ({len(listings)} rows)", waiting_time=waiting_time)
-            cursor.executemany(sql, [self._listing_values(l) for l in listings])
-            db_tracker.query_finished()
-            
-            # Update structured extraction for all (using the same cursor, no intermediate commits)
-            for listing in listings:
-                self._update_ingredients_extraction(listing, cursor=cursor, commit=False)
 
+            waiting_time = time.perf_counter() - start_wait
+
+            db_tracker.query_started(
+                f"BATCH INSERT ({len(listings)} rows)",
+                waiting_time=waiting_time
+            )
+
+            cursor.executemany(
+                sql,
+                [self._listing_values(l) for l in listings]
+            )
+
+            db_tracker.query_finished()
+
+            # ---------------------------------------------------------
+            # 5. Save price-history rows in the SAME transaction.
+            # ---------------------------------------------------------
+            if price_history_rows:
+                history_sql = """
+                    INSERT INTO listing_price_history (
+                        listing_id,
+                        price,
+                        price_min,
+                        price_max,
+                        currency
+                    )
+                    VALUES (?, ?, ?, ?, ?)
+                """
+
+                cursor.executemany(
+                    history_sql,
+                    price_history_rows
+                )
+
+                logger.info(
+                    "Price history: recorded %d observation(s) "
+                    "for batch of %d listing(s)",
+                    len(price_history_rows),
+                    len(listings),
+                )
+
+            # ---------------------------------------------------------
+            # 6. Existing ingredient extraction behavior.
+            # ---------------------------------------------------------
+            for listing in listings:
+                self._update_ingredients_extraction(
+                    listing,
+                    cursor=cursor,
+                    commit=False
+                )
+
+            # ---------------------------------------------------------
+            # 7. Commit everything together.
+            # ---------------------------------------------------------
             start_commit = time.perf_counter()
             lid = listings[0].listing_id if listings else None
+
             if lid:
                 DebugManager.instance().listings().db_commit_started(lid)
+
             try:
                 TRACKER.increment_count("sqlite_commits")
                 self.connection.commit()
             finally:
                 if lid:
                     DebugManager.instance().listings().db_commit_finished(lid)
+
             duration = time.perf_counter() - start_commit
-            DebugManager.instance().performance().record_duration("Database Commit", duration)
+            DebugManager.instance().performance().record_duration(
+                "Database Commit",
+                duration
+            )
+
         except Exception as e:
-            logger.error(f"Error in CrudMixin.save_batch: {e}")
+            logger.error(
+                f"Error in CrudMixin.save_batch: {e}"
+            )
             raise
+
         finally:
             duration = time.perf_counter() - start_wait
             duration_total = time.time() - start_time_all
-            for l in listings:
-                TRACKER.record_duration(l.listing_id, "Repository save", duration_total / len(listings))
-                TRACKER.record_timestamp(l.listing_id, "Repository save END")
-            DebugManager.instance().performance().record_duration("Save Batch", duration)
 
+            for l in listings:
+                TRACKER.record_duration(
+                    l.listing_id,
+                    "Repository save",
+                    duration_total / len(listings)
+                )
+                TRACKER.record_timestamp(
+                    l.listing_id,
+                    "Repository save END"
+                )
+
+            DebugManager.instance().performance().record_duration(
+                "Save Batch",
+                duration
+            )
     def count(self) -> int:
         cursor = self.connection.cursor()
         TRACKER.increment_count("sqlite_selects")

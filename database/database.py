@@ -68,8 +68,88 @@ def create_database():
     cur.execute("CREATE INDEX IF NOT EXISTS idx_listings_price ON listings(price)")
     cur.execute("CREATE INDEX IF NOT EXISTS idx_listings_rating ON listings(rating)")
     cur.execute("CREATE INDEX IF NOT EXISTS idx_listings_last_updated ON listings(last_updated)")
+    # =====================================================
+    # Listing Price History
+    # =====================================================
+    # -----------------------------------------------------
+    # Migration: Add shop metric verification fields
+    # -----------------------------------------------------
+
+    cur.execute("PRAGMA table_info(shops)")
+    shop_columns = [row[1] for row in cur.fetchall()]
+
+    shop_verification_columns = {
+        "review_status": "TEXT",
+        "review_source": "TEXT",
+        "rating_status": "TEXT",
+        "rating_source": "TEXT",
+        "sales_status": "TEXT",
+        "sales_source": "TEXT",
+        "listings_status": "TEXT",
+        "listings_source": "TEXT",
+    }
+
+    for column_name, column_type in shop_verification_columns.items():
+        if column_name not in shop_columns:
+            logger.info(
+                "Migrating database: adding "
+                f"{column_name} column to shops table"
+            )
+
+            cur.execute(
+                f"ALTER TABLE shops "
+                f"ADD COLUMN {column_name} {column_type}"
+            )
+
+    cur.execute("PRAGMA table_info(shop_history)")
+    shop_history_columns = [
+        row[1]
+        for row in cur.fetchall()
+    ]
+
+    history_verification_columns = {
+        "review_status": "TEXT",
+        "review_source": "TEXT",
+        "rating_status": "TEXT",
+        "rating_source": "TEXT",
+        "sales_status": "TEXT",
+        "sales_source": "TEXT",
+        "listings_status": "TEXT",
+        "listings_source": "TEXT",
+    }
+
+    for column_name, column_type in history_verification_columns.items():
+        if column_name not in shop_history_columns:
+            logger.info(
+                "Migrating database: adding "
+                f"{column_name} column to shop_history table"
+            )
+
+            cur.execute(
+                f"ALTER TABLE shop_history "
+                f"ADD COLUMN {column_name} {column_type}"
+            )
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS listing_price_history (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            listing_id TEXT NOT NULL,
+            observed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            price REAL,
+            price_min REAL,
+            price_max REAL,
+            currency TEXT,
+            FOREIGN KEY (listing_id)
+                REFERENCES listings(listing_id)
+        )
+    """)
+
+    cur.execute("""
+        CREATE INDEX IF NOT EXISTS idx_listing_price_history_listing_time
+        ON listing_price_history(listing_id, observed_at)
+    """)
 
     # =====================================================
+
     # Ingredient Categories
     # =====================================================
     cur.execute("""
@@ -329,6 +409,73 @@ def create_database():
             result_json TEXT NOT NULL DEFAULT '{}',
             created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
         )
+    """)
+    # =====================================================
+    # Shop Intelligence
+    # =====================================================
+
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS shops (
+            shop_id TEXT PRIMARY KEY,
+            shop_name TEXT NOT NULL,
+            shop_url TEXT,
+            rating REAL,
+            review_count INTEGER DEFAULT 0,
+            sales_count INTEGER DEFAULT 0,
+            admirers_count INTEGER DEFAULT 0,
+            listings_total_count INTEGER DEFAULT 0,
+            first_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            last_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+
+            -- Candidate / tracking state:
+            -- candidate = automatically detected as interesting
+            -- tracked   = explicitly approved by the user
+            -- ignored   = explicitly rejected by the user
+            status TEXT NOT NULL DEFAULT 'candidate',
+
+            UNIQUE(shop_name COLLATE NOCASE)
+        )
+    """)
+
+    cur.execute("""
+        CREATE INDEX IF NOT EXISTS idx_shops_status
+        ON shops(status)
+    """)
+
+    cur.execute("""
+        CREATE INDEX IF NOT EXISTS idx_shops_review_count
+        ON shops(review_count DESC)
+    """)
+
+    cur.execute("""
+        CREATE INDEX IF NOT EXISTS idx_shops_last_seen
+        ON shops(last_seen DESC)
+    """)
+
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS shop_history (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            shop_id TEXT NOT NULL,
+            observed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            rating REAL,
+            review_count INTEGER,
+            sales_count INTEGER,
+            admirers_count INTEGER,
+            listings_total_count INTEGER,
+
+            FOREIGN KEY (shop_id)
+                REFERENCES shops(shop_id)
+        )
+    """)
+
+    cur.execute("""
+        CREATE INDEX IF NOT EXISTS idx_shop_history_shop_time
+        ON shop_history(shop_id, observed_at)
+    """)
+
+    cur.execute("""
+        CREATE INDEX IF NOT EXISTS idx_shop_history_review_time
+        ON shop_history(review_count, observed_at)
     """)
 
     conn.commit()

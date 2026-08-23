@@ -84,12 +84,14 @@ class EtsyListingParser:
                 "rating": 0.0,
                 "review_count": 0,
                 "shop": "",
+                "shop_url": "",
                 "bestseller": False,
                 "etsy_pick": False,
                 "description": "",
                 "image_url": "",
                 "ingredients": [],
                 "materials": []
+
             }
 
             scripts = soup.select('script[type="application/ld+json"]')
@@ -305,8 +307,41 @@ class EtsyListingParser:
                 except Exception as e:
                     logger.error(f"JSON ERROR in LD+JSON script: {e}")
 
+            # ---------------------------------
+            # DISCOVER REAL SHOP URL
+            # ---------------------------------
+            if not result.get("shop_url"):
+                shop_tag = soup.select_one(
+                    "a[href*='/shop/'] .wt-text-body-01, "
+                    "a[href*='/shop/']"
+                )
+
+                if shop_tag:
+                    shop_href = (
+                        shop_tag.get("href", "")
+                        .strip()
+                    )
+                    shop_href = shop_href.split("?", 1)[0]
+                    if shop_href:
+                        if shop_href.startswith("/"):
+                            result["shop_url"] = (
+                                "https://www.etsy.com"
+                                + shop_href
+                            )
+                        elif shop_href.startswith(
+                            "https://"
+                        ):
+                            result["shop_url"] = shop_href
+
+                    if not result.get("shop"):
+                        result["shop"] = self.clean_text(
+                            shop_tag.text
+                        )
+
             # FALLBACK PARSING if LD+JSON failed
             if not result.get("title"):
+
+
                 logger.info("LD+JSON parsing failed or incomplete, attempting DOM fallback")
                 
                 # Title Fallback

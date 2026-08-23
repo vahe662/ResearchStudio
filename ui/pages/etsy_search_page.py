@@ -15,8 +15,10 @@ from ui.widgets.results_table import ResultsTable
 
 
 class EtsySearchPage(BasePage):
-    def __init__(self):
+    def __init__(self, repository):
         super().__init__()
+
+        self.repository = repository
 
         #
         # Keyword
@@ -55,7 +57,9 @@ class EtsySearchPage(BasePage):
         #
         self.table = ResultsTable()
 
-        self.details = ListingDetailsPanel()
+        # One details panel only.
+        # It receives the existing shared repository.
+        self.details = ListingDetailsPanel(repository)
         self.details.setMinimumWidth(280)
 
         self.table.productSelected.connect(
@@ -78,12 +82,18 @@ class EtsySearchPage(BasePage):
         # Main Layout
         #
         layout = QVBoxLayout(self)
-        add_help_to_layout(layout, "etsy_search", "Etsy Search")
+
+        add_help_to_layout(
+            layout,
+            "etsy_search",
+            "Etsy Search",
+        )
 
         layout.addLayout(keyword_layout)
         layout.addLayout(pages_layout)
         layout.addWidget(self.search_button)
         layout.addWidget(splitter)
+
     def on_enter(self):
         super().on_enter()
         self.details._active = True
@@ -94,4 +104,5 @@ class EtsySearchPage(BasePage):
 
     def refresh(self):
         super().refresh()
-        # No automatic data load for search page, it's user triggered
+        # No automatic data load for search page,
+        # it's user triggered.

@@ -121,7 +121,7 @@ class MainWindow(QMainWindow):
         logger.info(f"Dashboard ({ (time.perf_counter() - dash_start) * 1000:.2f} ms)")
         
         research_start = time.perf_counter()
-        self.etsy_page = EtsySearchPage()
+        self.etsy_page = EtsySearchPage(self.service.repository)
         self.etsy_page.help_key = "etsy_search"
         self.etsy_page.pages.setValue(self.settings_service.get_search_pages())
         logger.info(f"Research ({ (time.perf_counter() - research_start) * 1000:.2f} ms)")

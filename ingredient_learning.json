@@ -121,7 +121,7 @@
     },
     "approximately 4": {
         "name": "Approximately 4",
-        "count": 14,
+        "count": 15,
         "approved": false,
         "ignored": false
     },
@@ -493,7 +493,7 @@
     },
     "palm-free": {
         "name": "Palm-free",
-        "count": 63,
+        "count": 64,
         "approved": false,
         "ignored": false
     },
@@ -649,7 +649,7 @@
     },
     "cruelty-free": {
         "name": "Cruelty-Free",
-        "count": 37,
+        "count": 39,
         "approved": false,
         "ignored": false
     },
@@ -1339,7 +1339,7 @@
     },
     "convenient and travel-friendly": {
         "name": "Convenient and Travel-Friendly",
-        "count": 20,
+        "count": 22,
         "approved": false,
         "ignored": false
     },
@@ -3469,13 +3469,13 @@
     },
     "plant extracts & natural essential oil": {
         "name": "Plant Extracts & Natural Essential Oil",
-        "count": 6,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
     "oils natural fragrance": {
         "name": "Oils Natural Fragrance",
-        "count": 6,
+        "count": 8,
         "approved": false,
         "ignored": false
     },
@@ -3817,7 +3817,7 @@
     },
     "cambrian blue clay": {
         "name": "Cambrian blue clay",
-        "count": 3,
+        "count": 5,
         "approved": false,
         "ignored": false
     },
@@ -5419,7 +5419,7 @@
     },
     "zero waste shampoo - plastic-free shipping": {
         "name": "Zero waste Shampoo - Plastic-Free Shipping",
-        "count": 4,
+        "count": 6,
         "approved": false,
         "ignored": false
     },
@@ -8833,7 +8833,7 @@
     },
     "vegan and cruelty-free": {
         "name": "Vegan and cruelty-free",
-        "count": 1,
+        "count": 2,
         "approved": false,
         "ignored": false
     },
@@ -12856,8 +12856,8 @@
         "count": 1,
         "approved": false,
         "ignored": false
-    }
-}    "with over 28 hand-selected colors, you&": {
+    },
+    "with over 28 hand-selected colors, you&": {
         "name": "With over 28 hand-selected colors, you&",
         "count": 1,
         "approved": false,
@@ -12883,6 +12883,96 @@
     },
     "hand-packed with care in the usa": {
         "name": "Hand-packed with care in the USA",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "plant-based / organic oils": {
+        "name": "Plant-Based / Organic Oils",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "beautiful for everyday self-care": {
+        "name": "Beautiful for everyday self-care",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "freepost40 at checkout": {
+        "name": "FREEPOST40 at checkout",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "shampoo bar, minimum weight 100g": {
+        "name": "Shampoo Bar, minimum weight 100g",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "solid conditioner bar, minimum weight 40g": {
+        "name": "Solid Conditioner Bar, minimum weight 40g",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "lip balm, minimum weight 8g": {
+        "name": "Lip Balm, minimum weight 8g",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "sodium cocoyl isethionate, sodium coco-sulfate, cocamidopropy": {
+        "name": "Sodium Cocoyl Isethionate, Sodium Coco-Sulfate, Cocamidopropy",
+        "count": 2,
+        "approved": false,
+        "ignored": false
+    },
+    "french pink clay": {
+        "name": "French Pink Clay",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "plastic-free/ sustainable packaging": {
+        "name": "Plastic-free/ Sustainable packaging",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "sodium cocoyl isethionate (sulphate-free coconut-based surfac": {
+        "name": "Sodium Cocoyl Isethionate (sulphate-free coconut-based surfac",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "large bar size is 4": {
+        "name": "Large bar size is 4",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "easy-to-hold solid bar for bath time": {
+        "name": "Easy-to-hold solid bar for bath time",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "bars are at least 4": {
+        "name": "Bars are at least 4",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "neutral ph 5": {
+        "name": "Neutral pH 5",
+        "count": 1,
+        "approved": false,
+        "ignored": false
+    },
+    "tree essential oil": {
+        "name": "Tree Essential Oil",
         "count": 1,
         "approved": false,
         "ignored": false
