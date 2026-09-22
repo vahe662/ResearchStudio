@@ -83,6 +83,163 @@ class ShopRepository:
             ).fetchall()
 
     # =========================================================
+    # Research search
+    # =========================================================
+
+    def search_shop_names(
+        self,
+        search_text: str = "",
+    ) -> set[str]:
+        """
+        Find shop names whose saved listing data matches all
+        search terms.
+
+        Searches:
+            shop
+            title
+            description
+            category
+            materials
+            ingredients
+
+        Each whitespace-separated term must match somewhere in
+        the combined searchable listing data.
+        """
+
+        terms = [
+            term.strip().lower()
+            for term in str(search_text or "").split()
+            if term.strip()
+        ]
+
+        if not terms:
+            return set()
+
+        searchable = """
+            LOWER(COALESCE(shop, '')) ||
+            ' ' ||
+            LOWER(COALESCE(title, '')) ||
+            ' ' ||
+            LOWER(COALESCE(description, '')) ||
+            ' ' ||
+            LOWER(COALESCE(category, '')) ||
+            ' ' ||
+            LOWER(COALESCE(materials, '')) ||
+            ' ' ||
+            LOWER(COALESCE(ingredients, ''))
+        """
+
+        conditions = []
+        parameters = []
+
+        for term in terms:
+            conditions.append(
+                f"({searchable}) LIKE ?"
+            )
+            parameters.append(
+                f"%{term}%"
+            )
+
+        query = f"""
+            SELECT DISTINCT
+                TRIM(shop) AS shop_name
+            FROM listings
+            WHERE TRIM(COALESCE(shop, '')) <> ''
+              AND {' AND '.join(conditions)}
+        """
+
+        with sqlite3.connect(
+            self.database_path
+        ) as connection:
+            rows = connection.execute(
+                query,
+                parameters,
+            ).fetchall()
+
+        return {
+            str(row[0]).strip().lower()
+            for row in rows
+            if row[0]
+        }
+
+    # =========================================================
+    # Research search
+    # =========================================================
+
+    def search_shop_names(
+        self,
+        search_text: str = "",
+    ) -> set[str]:
+        """
+        Return normalized shop names whose saved listing data
+        matches every whitespace-separated search term.
+
+        Search fields:
+            shop
+            title
+            description
+            category
+            materials
+            ingredients
+        """
+
+        terms = [
+            term.strip().casefold()
+            for term in str(search_text or "").split()
+            if term.strip()
+        ]
+
+        if not terms:
+            return set()
+
+        searchable = """
+            LOWER(COALESCE(shop, '')) ||
+            ' ' ||
+            LOWER(COALESCE(title, '')) ||
+            ' ' ||
+            LOWER(COALESCE(description, '')) ||
+            ' ' ||
+            LOWER(COALESCE(category, '')) ||
+            ' ' ||
+            LOWER(COALESCE(materials, '')) ||
+            ' ' ||
+            LOWER(COALESCE(ingredients, ''))
+        """
+
+        conditions = []
+        parameters = []
+
+        for term in terms:
+            conditions.append(
+                f"({searchable}) LIKE ?"
+            )
+            parameters.append(
+                f"%{term}%"
+            )
+
+        query = f"""
+            SELECT DISTINCT
+                TRIM(shop) AS shop_name
+            FROM listings
+            WHERE TRIM(COALESCE(shop, '')) <> ''
+              AND {' AND '.join(conditions)}
+        """
+
+        with sqlite3.connect(
+            self.database_path
+        ) as connection:
+            rows = connection.execute(
+                query,
+                parameters,
+            ).fetchall()
+
+        return {
+            str(row[0]).strip().casefold()
+            for row in rows
+            if row[0]
+        }
+
+    # =========================================================
     # Existing shop details
     # =========================================================
 

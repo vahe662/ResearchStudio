@@ -91,7 +91,7 @@ class AIContextBuilder:
                     "rows_returned": primary.rows_scanned,
                     "confidence": primary.confidence,
                     "execution_time_ms": primary.execution_time_ms,
-                    "evidence": primary.evidence_count
+                    "evidence": primary.evidence
                 }
                 LOGGER.info("Analysis Complete: %s, Rows: %d, Time: %s", 
                             primary.analyzer_name, primary.rows_scanned, f"{primary.execution_time_ms:.2f}ms")

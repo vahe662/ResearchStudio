@@ -1,100 +1,379 @@
+﻿import json
 import logging
 import os
 import sys
 
-# Ensure project root is in path
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+BASE_DIR = os.path.dirname(
+    os.path.dirname(
+        os.path.abspath(__file__)
+    )
+)
+
 if BASE_DIR not in sys.path:
     sys.path.append(BASE_DIR)
 
-from database.listing_repository import ListingRepository
-from parsers.etsy_hydration_parser import EtsyHydrationParser
-from providers.scrapedo import ScrapeDoProvider
-from scraper.etsy_hydration import EtsyHydrationScraper
 
-# Import DATABASE constant if available, else use default
-try:
-    from database.database import DATABASE
-except ImportError:
-    DATABASE = os.path.join(BASE_DIR, "data", "etsy.db")
+from database.database import DATABASE
+from database.listing_repository import ListingRepository
+from services.etsy_service import EtsyService
+from workers.listing_loader import ListingLoader
+
 
 logger = logging.getLogger(__name__)
 
+
+FAILURE_FILE = os.path.join(
+    BASE_DIR,
+    "data",
+    "listing_repair_failures.json",
+)
+
+
 class ListingRepairTool:
-    def __init__(self, repository: ListingRepository, provider: ScrapeDoProvider):
+    """
+    Rehydrate listings that clearly appear to be unhydrated.
+
+    A listing is considered unhydrated when both title and shop are blank.
+    A rating or review count of zero alone is valid Etsy data and does not
+    make a listing incomplete.
+
+    Failed listing IDs are recorded in a JSON file so repeated repair runs
+    do not continually retry the same known failures.
+    """
+
+    def __init__(self, repository, service):
         self.repository = repository
-        self.scraper = EtsyHydrationScraper(provider)
-        self.parser = EtsyHydrationParser()
-        self.provider = provider
+        self.service = service
 
-    def repair_incomplete(self, batch_size=38):
-        """
-        Finds listings in the DB with missing critical info and updates them.
-        """
-        incomplete_ids = self._get_incomplete_ids()
-        if not incomplete_ids:
-            logger.info("No incomplete listings found in database.")
-            return 0
-        
-        logger.info(f"Found {len(incomplete_ids)} incomplete listings. Starting repair...")
-        
-        # 1. Get a CSRF token from a fresh search page
-        dummy_url = "https://www.etsy.com/search?q=soap"
-        logger.info(f"Fetching fresh Etsy page for CSRF token: {dummy_url}")
-        html = self.provider.get(dummy_url)
-        if not html:
-            logger.error("Failed to get fresh Etsy page for CSRF token")
-            return 0
+    def _load_failures(self):
+        if not os.path.exists(FAILURE_FILE):
+            return {}
 
-        total_repaired = 0
-        for i in range(0, len(incomplete_ids), batch_size):
-            batch = incomplete_ids[i:i + batch_size]
-            logger.info(f"Repairing batch {i//batch_size + 1} ({len(batch)} IDs)...")
-            
-            # 2. Fetch hydrated data
-            json_resp = self.scraper.hydrate_ids(batch, html, dummy_url)
-            if not json_resp:
-                logger.warning(f"Failed to hydrate batch starting with {batch[0]}")
-                continue
-                
-            # 3. Parse and Save
-            listings = self.parser.parse(json_resp)
-            if not listings:
-                logger.warning(f"No listings parsed from hydration response for batch starting with {batch[0]}")
-                continue
+        try:
+            with open(
+                FAILURE_FILE,
+                "r",
+                encoding="utf-8",
+            ) as f:
+                data = json.load(f)
 
-            for listing in listings:
-                self.repository.save(listing)
-                total_repaired += 1
-                
-        logger.info(f"Repair complete. Updated {total_repaired} listings.")
-        return total_repaired
+            if not isinstance(data, dict):
+                logger.warning(
+                    "Failure file does not contain a JSON object. "
+                    "Starting with an empty failure list."
+                )
+                return {}
 
-    def _get_incomplete_ids(self):
-        """
-        Query DB for listings missing title, price, or shop.
-        """
+            return data
+
+        except Exception as e:
+            logger.warning(
+                "Could not read failure file %s: %s",
+                FAILURE_FILE,
+                e,
+            )
+            return {}
+
+    def _save_failures(self, failures):
+        temp_file = FAILURE_FILE + ".tmp"
+
+        with open(
+            temp_file,
+            "w",
+            encoding="utf-8",
+        ) as f:
+            json.dump(
+                failures,
+                f,
+                indent=2,
+                ensure_ascii=False,
+            )
+
+        os.replace(
+            temp_file,
+            FAILURE_FILE,
+        )
+
+    def _record_failure(
+        self,
+        listing_id,
+        reason=None,
+    ):
+        failures = self._load_failures()
+
+        listing_id = str(listing_id)
+
+        existing = failures.get(
+            listing_id,
+            {},
+        )
+
+        failures[listing_id] = {
+            "listing_id": listing_id,
+            "reason": reason,
+            "attempts": int(
+                existing.get("attempts", 0)
+            ) + 1,
+        }
+
+        self._save_failures(failures)
+
+    def _get_failed_ids(self):
+        failures = self._load_failures()
+        return {
+            str(listing_id)
+            for listing_id in failures.keys()
+        }
+
+    def _get_incomplete_ids(
+        self,
+        limit=None,
+    ):
         cursor = self.repository.connection.cursor()
-        # We consider a listing incomplete if it lacks title, price, shop, or rating info.
-        # Note: some legitimate listings might have 0 price or rating, but in search context
-        # these are usually signs of missing hydration data.
-        query = """
-            SELECT listing_id FROM listings 
-            WHERE title IS NULL OR title = '' 
-               OR price = 0 
-               OR shop IS NULL OR shop = ''
-               OR rating = 0
-               OR review_count = 0
-        """
-        cursor.execute(query)
-        return [row[0] for row in cursor.fetchall()]
 
-if __name__ == "__main__":
+        failed_ids = self._get_failed_ids()
+
+        query = """
+            SELECT listing_id
+            FROM listings
+            WHERE (
+                    title IS NULL
+                    OR trim(title) = ''
+                  )
+              AND (
+                    shop IS NULL
+                    OR trim(shop) = ''
+                  )
+        """
+
+        parameters = []
+
+        if failed_ids:
+            placeholders = ",".join(
+                "?" for _ in failed_ids
+            )
+
+            query += (
+                f" AND listing_id NOT IN "
+                f"({placeholders})"
+            )
+
+            parameters.extend(
+                sorted(failed_ids)
+            )
+
+        query += """
+            ORDER BY last_updated ASC
+        """
+
+        if limit is not None:
+            query += " LIMIT ?"
+            parameters.append(
+                int(limit)
+            )
+
+        cursor.execute(
+            query,
+            parameters,
+        )
+
+        return [
+            row[0]
+            for row in cursor.fetchall()
+        ]
+
+    def repair_batch(
+        self,
+        batch_size=10,
+    ):
+        ids = self._get_incomplete_ids(
+            limit=batch_size
+        )
+
+        if not ids:
+            logger.info(
+                "No unhydrated listings available "
+                "for repair."
+            )
+
+            return {
+                "processed": 0,
+                "successful": 0,
+                "failed": 0,
+                "skipped_known_failures": len(
+                    self._get_failed_ids()
+                ),
+            }
+
+        listings = []
+
+        for listing_id in ids:
+            listing = (
+                self.repository
+                .get_by_listing_id(
+                    listing_id
+                )
+            )
+
+            if listing is None:
+                logger.warning(
+                    "Listing %s was not found.",
+                    listing_id,
+                )
+
+                self._record_failure(
+                    listing_id,
+                    "Listing not found in database",
+                )
+
+                continue
+
+            listings.append(listing)
+
+        if not listings:
+            return {
+                "processed": 0,
+                "successful": 0,
+                "failed": 0,
+                "skipped_known_failures": len(
+                    self._get_failed_ids()
+                ),
+            }
+
+        logger.info(
+            "Starting repair batch with %d listings.",
+            len(listings),
+        )
+
+        loader = ListingLoader(
+            self.service,
+            listings,
+            keyword="repair",
+            search_stats={},
+        )
+
+        loader.run()
+
+        successful = loader.stats.get(
+            "succeeded",
+            0,
+        )
+
+        failed = loader.stats.get(
+            "failed",
+            0,
+        )
+
+        # Identify listings that are still unhydrated
+        # after the loader finishes.
+        newly_failed = []
+
+        for listing in listings:
+            current = (
+                self.repository
+                .get_by_listing_id(
+                    listing.listing_id
+                )
+            )
+
+            if (
+                current is None
+                or not current.title
+                or not current.shop
+            ):
+                newly_failed.append(
+                    str(listing.listing_id)
+                )
+
+        for listing_id in newly_failed:
+            self._record_failure(
+                listing_id,
+                "Hydration did not produce title/shop",
+            )
+
+        logger.info(
+            "Repair batch finished: "
+            "processed=%d successful=%d failed=%d",
+            len(listings),
+            successful,
+            failed,
+        )
+
+        return {
+            "processed": len(listings),
+            "successful": successful,
+            "failed": failed,
+            "skipped_known_failures": len(
+                self._get_failed_ids()
+            ),
+        }
+
+
+def main():
     logging.basicConfig(
         level=logging.INFO,
-        format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+        format=(
+            "%(asctime)s - "
+            "%(name)s - "
+            "%(levelname)s - "
+            "%(message)s"
+        ),
     )
-    repo = ListingRepository(DATABASE)
-    provider = ScrapeDoProvider()
-    tool = ListingRepairTool(repo, provider)
-    tool.repair_incomplete()
+
+    repository = ListingRepository(
+        DATABASE
+    )
+
+    service = EtsyService()
+
+    try:
+        tool = ListingRepairTool(
+            repository,
+            service,
+        )
+
+        result = tool.repair_batch(
+            batch_size=25,
+        )
+
+        print()
+        print(
+            "========== REPAIR BATCH COMPLETE =========="
+        )
+
+        print(
+            "Processed:",
+            result["processed"],
+        )
+
+        print(
+            "Successful:",
+            result["successful"],
+        )
+
+        print(
+            "Failed:",
+            result["failed"],
+        )
+
+        print(
+            "Known failures skipped:",
+            result["skipped_known_failures"],
+        )
+
+        print(
+            "Failure file:",
+            FAILURE_FILE,
+        )
+
+        print(
+            "============================================"
+        )
+
+    finally:
+        repository.close()
+
+
+if __name__ == "__main__":
+    main()

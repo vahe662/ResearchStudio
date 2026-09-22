@@ -48,8 +48,8 @@ class OllamaProvider(AIProvider):
             "system": system_prompt,
             "prompt": user_prompt,
             "stream": False,
+            "format": "json",
         }
-
         try:
             response = requests.post(
                 self._url_for(self._GENERATE_ENDPOINT),

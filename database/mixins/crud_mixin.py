@@ -470,8 +470,94 @@ class CrudMixin:
         cursor.execute("SELECT COUNT(*) FROM listings")
         return cursor.fetchone()[0]
 
+    def get_cleanup_candidates(self) -> list[dict]:
+        """
+        Return high-confidence manual cleanup candidates.
+
+        This method is read-only. It never deletes listings.
+        """
+        query = """
+            SELECT
+                listing_id,
+                title,
+                shop,
+                price,
+                rating,
+                review_count,
+                listing_url
+            FROM listings
+            WHERE
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%soap%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%mold%'
+                )
+                OR
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%soap%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%mould%'
+                )
+                OR
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%soap%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%stamp%'
+                )
+                OR
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%soap%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%embosser%'
+                )
+                OR
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%bath bomb%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%mold%'
+                )
+                OR
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%bath bomb%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%press%'
+                )
+                OR
+                (
+                    LOWER(COALESCE(title, '')) LIKE '%soap%'
+                    AND LOWER(COALESCE(title, '')) LIKE '%machine%'
+                )
+                OR
+                LOWER(COALESCE(title, '')) LIKE '%soap making kit%'
+                OR
+                LOWER(COALESCE(title, '')) LIKE '%soap supplies%'
+            ORDER BY title COLLATE NOCASE
+        """
+
+        cursor = self.connection.cursor()
+        cursor.execute(query)
+
+        columns = [
+            description[0]
+            for description in cursor.description
+        ]
+
+        return [
+            dict(zip(columns, row))
+            for row in cursor.fetchall()
+        ]
+
     def delete(self, listing_id: str) -> None:
         cursor = self.connection.cursor()
-        cursor.execute("DELETE FROM listings WHERE listing_id = ?", (listing_id,))
-        cursor.execute("DELETE FROM listing_ingredients WHERE listing_id = ?", (listing_id,))
+
+        cursor.execute(
+            "DELETE FROM listing_price_history WHERE listing_id = ?",
+            (listing_id,),
+        )
+
+        cursor.execute(
+            "DELETE FROM listing_ingredients WHERE listing_id = ?",
+            (listing_id,),
+        )
+
+        cursor.execute(
+            "DELETE FROM listings WHERE listing_id = ?",
+            (listing_id,),
+        )
+
         self.connection.commit()
+

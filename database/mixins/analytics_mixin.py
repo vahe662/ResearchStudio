@@ -287,3 +287,105 @@ class AnalyticsMixin:
                 "reviews": row["total_reviews"] or 0
             })
         return results
+    def get_global_stats(self) -> dict:
+        """Return the global database statistics expected by SystemAnalyzer."""
+        cursor = self.connection.cursor()
+
+        cursor.execute("SELECT COUNT(*) FROM listings")
+        listing_count = cursor.fetchone()[0] or 0
+
+        cursor.execute("SELECT COUNT(DISTINCT shop) FROM listings WHERE shop IS NOT NULL AND shop != ''")
+        shop_count = cursor.fetchone()[0] or 0
+
+        cursor.execute("SELECT COUNT(DISTINCT ingredient_name) FROM listing_ingredients")
+        ingredient_count = cursor.fetchone()[0] or 0
+
+        cursor.execute("SELECT MAX(last_updated) FROM listings")
+        last_scrape = cursor.fetchone()[0] or "Never"
+
+        return {
+            "listing_count": listing_count,
+            "ingredient_count": ingredient_count,
+            "shop_count": shop_count,
+            "last_scrape": last_scrape,
+        }
+    def get_ai_audit_pending_count(self) -> int:
+        """Return the number of listings that have not been AI audited."""
+        cursor = self.connection.cursor()
+
+        cursor.execute("""
+            SELECT COUNT(*)
+            FROM listings AS l
+            LEFT JOIN listing_ai_audit AS a
+                ON a.listing_id = l.listing_id
+            WHERE a.listing_id IS NULL
+        """)
+
+        return cursor.fetchone()[0] or 0
+
+    def get_next_ai_audit_batch(self, limit=5) -> list[dict]:
+        """Return the next batch of listings that have no AI audit record."""
+        cursor = self.connection.cursor()
+
+        cursor.execute("""
+            SELECT
+                l.listing_id,
+                l.title,
+                l.description,
+                l.shop,
+                l.price,
+                l.rating,
+                l.review_count,
+                l.category,
+                l.materials,
+                l.ingredients,
+                l.listing_url
+            FROM listings AS l
+            LEFT JOIN listing_ai_audit AS a
+                ON a.listing_id = l.listing_id
+            WHERE a.listing_id IS NULL
+            ORDER BY l.last_updated ASC, l.listing_id ASC
+            LIMIT ?
+        """, (int(limit),))
+
+        return [dict(row) for row in cursor.fetchall()]
+
+    def save_ai_audit_result(
+        self,
+        listing_id,
+        classification,
+        confidence,
+        reason,
+        model,
+        status="COMPLETED",
+    ):
+        """Save an AI audit result without modifying the listing itself."""
+        cursor = self.connection.cursor()
+
+        cursor.execute("""
+            INSERT INTO listing_ai_audit (
+                listing_id,
+                classification,
+                confidence,
+                reason,
+                model,
+                status
+            )
+            VALUES (?, ?, ?, ?, ?, ?)
+            ON CONFLICT(listing_id) DO UPDATE SET
+                classification = excluded.classification,
+                confidence = excluded.confidence,
+                reason = excluded.reason,
+                model = excluded.model,
+                audited_at = CURRENT_TIMESTAMP,
+                status = excluded.status
+        """, (
+            str(listing_id),
+            classification,
+            confidence,
+            reason,
+            model,
+            status,
+        ))
+
+        self.connection.commit()
